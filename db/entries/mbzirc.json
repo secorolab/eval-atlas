@@ -1,0 +1,19 @@
+{
+ "id": "mbzirc",
+ "name": "MBZIRC",
+ "kind": "competition",
+ "status": "in_paper",
+ "url": "https://www.mbzirc.com/",
+ "cite": "MBZIRC",
+ "venue": "2024",
+ "summary": "Aerial and surface missions. Protocol: Competition.",
+ "numbers": "Task completion; points; time; penalties",
+ "domain": ["aerial_maritime"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["task"],
+ "measures": ["success", "time", "cost", "score"],
+ "criterion": "soft",
+ "props": {"safety": "proxy", "reliability": "proxy", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "", "reliability": "", "robustness": "", "resilience": ""}
+}

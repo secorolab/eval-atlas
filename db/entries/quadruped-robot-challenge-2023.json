@@ -1,0 +1,19 @@
+{
+ "id": "quadruped-robot-challenge-2023",
+ "name": "Quadruped Robot Challenge 2023 (QRC)",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/MRA.2023.3293296",
+ "cite": "",
+ "venue": "Adam Jacoff, Jeongmin Jeon, Oliver Huke, Dimitrios Kanoulas, Seehoon Ha, Donghyun Kim, Hyungpil Moon; IEEE Robotics & Automation Magazine 30(3), pp. 154-158; 2023-09",
+ "summary": "Standardized competition with arena sections, reconfigurable terrain, flat/easier and sloped/harder settings, rules, 10-minute trial allocation, as-many-trials-as-possible attempts, scoring multiplier for autonomy, resets and penalties.",
+ "numbers": "PDF p. 3 defines obstacles, negative steps and terrain sections; p. 4 gives reset and 2-minute penalty rules after a team member declares a reset. No injury/damage criterion is scored.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "environment", "scenario"],
+ "measures": ["collisions", "recovery", "statistics", "time", "score"],
+ "criterion": "hard",
+ "props": {"safety": "indirect (Failure/reset handling constrains safe completion…)", "reliability": "indirect (Repeated success/failure events are recorded, but…)", "robustness": "explicit (Conditions are deliberately changed and success is…)", "resilience": "proxy (Recovery is qualitative; no recovery…)"},
+ "why": {"safety": "PDF p. 3 defines obstacles, negative steps and terrain sections; p. 4 gives reset and 2-minute penalty rules after a team member declares a reset. No injury/damage criterion is scored. Failure/reset handling constrains safe completion but is not a harm metric.", "reliability": "PDF p. 4: each team gets 10 minutes and may run as many trials as possible; one point is awarded per successful start-to-end section run; resets conclude a trial. Repeated success/failure events are recorded, but no statistical reliability target is set.", "robustness": "PDF p. 3 and Figure 3 show reconfigurable flat/easier and sloped/harder lane settings, adjustable slopes, narrower passages and additional obstacles; qualification settings changed during the event. Conditions are deliberately changed and success is observed.", "resilience": "PDF p. 4: lack of recovery motion necessitated resets, while the champion team's 'recovery motion enabled the robot to successfully navigate the terrain in most cases'. Recovery is qualitative; no recovery time/restored-service score is reported."}
+}

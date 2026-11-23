@@ -1,0 +1,19 @@
+{
+ "id": "libero",
+ "name": "LIBERO",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/8c3c666820ea055a77726d66fc7d447f-Abstract-Datasets_and_Benchmarks.html",
+ "cite": "Liu2023LIBERO",
+ "venue": "Advances in Neural Information Processing Systems, 2023",
+ "summary": "Language-conditioned robot manipulation. Protocol: Simulation; 20 rollouts per checkpoint.",
+ "numbers": "Task success rate; forward transfer; negative backward transfer; AUC",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["objects", "environment", "task"],
+ "measures": ["success"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "proxy", "resilience": "absent"},
+ "why": {"safety": "Completion predicates do not separately characterize harmful execution", "reliability": "A defined rollout success event supplies bounded-task evidence. The current blanket absent rating overlooks it. Best-checkpoint and transfer aggregates should not be described as deployment reliability estimates", "robustness": "Transfer across tasks informs generalization, but changing the task or learned policy differs from preserving one service under an operational disturbance", "resilience": "Negative backward transfer measures forgetting during learning. It does not measure autonomous recovery of a deployed robot following failure"}
+}

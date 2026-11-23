@@ -1,0 +1,19 @@
+{
+ "id": "barkour",
+ "name": "Barkour",
+ "kind": "competition",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/IROS58592.2024.10801377",
+ "cite": "",
+ "venue": "Wenhao Yu, Ken Caluwaerts, Atil Iscen, J. Chase Kew, Tingnan Zhang, Daniel Freeman, Lisa Lee, Stefano Saliceti, Vincent Zhuang, Nathan Batchelor, Steven Bohez, Federico Casarini, Jose Enrique Chen, Erwin Coumans, Adil…",
+ "summary": "Fixed 5 m x 5 m obstacle course with weave poles, A-frame, broad jump and pause tables, time-based score, 0.1 penalty per failed obstacle and 70 hardware trials; §III and §VI.",
+ "numbers": "Companion preprint §III-A gives a 0.1 penalty per failed or skipped obstacle and terminates at zero score; collisions are failure events, not harm metrics.",
+ "domain": ["control"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["disturbance", "environment", "task"],
+ "measures": ["collisions", "recovery", "statistics", "time", "score"],
+ "criterion": "soft",
+ "props": {"safety": "indirect (Obstacle failures support safety indirectly.)", "reliability": "indirect (Repeated timed trials bound reliability.)", "robustness": "indirect (Same agility task under varied course conditions.)", "resilience": "proxy (Automated recovery is related to resilience with…)"},
+ "why": {"safety": "Companion preprint §III-A gives a 0.1 penalty per failed or skipped obstacle and terminates at zero score; collisions are failure events, not harm metrics. Obstacle failures support safety indirectly.", "reliability": "§VI-B reports 70 hardware trials with timing resolution to at least 0.01 s. Repeated timed trials bound reliability.", "robustness": "The course combines four obstacle types and is stated to be adaptable to different obstacle counts and areas. Same agility task under varied course conditions.", "resilience": "Appendix C describes an automated recovery policy that repositions a tipped robot, but recovery success/time is not a scored outcome. Automated recovery is related to resilience with extra assumptions."}
+}

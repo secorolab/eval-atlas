@@ -1,0 +1,19 @@
+{
+ "id": "arena-3",
+ "name": "Arena 3.0 benchmark task mode",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.15607/rss.2024.xx.074",
+ "cite": "",
+ "venue": "Linh Kästner, Volodymyir Shcherbyna, Huajian Zeng, Tuan Anh Le, Maximilian Ho-Kyoung Schreff, Halid Osmaev, Nam Truong Tran, Diego Diaz, Jan Golebiowski, Harold Soh, Jens Lambrecht; Robotics: Science and Systems 2024…",
+ "summary": "Task generator, benchmark task mode with shareable config file, map/world generators, social force model APIs, planner/robot suites and three simulator backends.",
+ "numbers": "Sec. VII-A, Table V: success rate = 'Runs with < 2 collisions'; p. 9 says collision rates were monitored 'as a measure of safety'; Table V also defines 0.5 m private-zone time and time facing pedestrians.",
+ "domain": ["control"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["disturbance", "weather", "human", "environment"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "time"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Collisions, clearance-like private space and…)", "reliability": "indirect (Repeated outcomes support bounded reliability but…)", "robustness": "indirect (Same navigation service under specified changed…)", "resilience": "absent (No autonomous restoration after an identified…)"},
+ "why": {"safety": "Sec. VII-A, Table V: success rate = 'Runs with < 2 collisions'; p. 9 says collision rates were monitored 'as a measure of safety'; Table V also defines 0.5 m private-zone time and time facing pedestrians. Collisions, clearance-like private space and social-comfort constraints are intended evaluation targets.", "reliability": "Sec. VII-B: 100 random episodes plus 10 episodes each in canteen, industrial hall, indoor/outdoor office and corridor environments; averages are plotted over episodes. Repeated outcomes support bounded reliability but no statistical reliability target is defined.", "robustness": "Sec. III integrates multiple social force models, social states and randomized canteen/office/industrial maps; Sec. VII-B uses up to 30 pedestrians. Same navigation service under specified changed social/environmental conditions.", "resilience": "Sec. VII scores collisions, path length, time, velocity/acceleration and social-zone metrics; no disruption-recovery outcome. No autonomous restoration after an identified failure is measured."}
+}

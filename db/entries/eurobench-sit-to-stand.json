@@ -1,0 +1,19 @@
+{
+ "id": "eurobench-sit-to-stand",
+ "name": "EUROBENCH Sit-to-Stand benchmark",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.3389/frobt.2022.898696",
+ "cite": "",
+ "venue": "Felix Aller, Monika Harant, Katja Mombaur; Frontiers in Robotics and AI 9, 898696; 2022-06-28",
+ "summary": "Instrumented chair, two increasing-difficulty protocols, three repetitions per parameter set, unified data format, Docker PI computation and URDF applicability across robots; §2.",
+ "numbers": "§2.2 uses three repetitions per parameter set and increases difficulty until motion execution fails.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "human", "environment", "task"],
+ "measures": ["collisions", "recovery", "statistics", "distance", "score"],
+ "criterion": "soft",
+ "props": {"safety": "absent (Safety is controlled rather than evaluated.)", "reliability": "indirect (Repeated outcomes bound reliability.)", "robustness": "proxy (Task variation is proxy robustness.)", "resilience": "absent (No recovery outcome.)"},
+ "why": {"safety": "A patient lifter prevents an actual fall; no fall or harm outcome is measured. Safety is controlled rather than evaluated.", "reliability": "§2.2 uses three repetitions per parameter set and increases difficulty until motion execution fails. Repeated outcomes bound reliability.", "robustness": "Difficulty is increased through chair-height and ankle-distance settings, but no disturbance or distribution shift is applied. Task variation is proxy robustness.", "resilience": "No disruption and autonomous restoration are scored. No recovery outcome."}
+}

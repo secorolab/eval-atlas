@@ -1,0 +1,19 @@
+{
+ "id": "roep",
+ "name": "ROEP",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.3390/s26154757",
+ "cite": "",
+ "venue": "Sangwoo Han, Hyunguk Choi; Sensors 26(15), 4757; 2026-07-27",
+ "summary": "Reusable claim-level evaluation protocol covering clean-condition evaluability, runtime-interface fidelity, controlled visual perturbations, repeated-run variability, timeout-dominant failures and recovery/shield support; §§3.1-3.7, §§4.2-4.4, §§5.2-5.4.",
+ "numbers": "§3.6 records recovery/shield support, but the paper explicitly does not certify open-world deployment safety or recovery success.",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "sensing", "task"],
+ "measures": ["recovery", "statistics", "time", "score", "success"],
+ "criterion": "soft",
+ "props": {"safety": "proxy (Safety is inferred from deployment-relevant…)", "reliability": "explicit (Defined failure events, repeated exposure and…)", "robustness": "explicit (Deliberate perturbations with measured sensitivity.)", "resilience": "proxy (Recovery evidence is provisional.)"},
+ "why": {"safety": "§3.6 records recovery/shield support, but the paper explicitly does not certify open-world deployment safety or recovery success. Safety is inferred from deployment-relevant evidence with extra assumptions.", "reliability": "§§3.4-3.5 and §5 report repeated-run reference variability, timeout-dominant failure semantics and a 24-row claim-level matrix for three policies. Defined failure events, repeated exposure and statistical claim evidence support explicit reliability coding.", "robustness": "§3.4 defines repeatable controlled visual perturbations and §5.4 reports clean-to-perturbation performance drops. Deliberate perturbations with measured sensitivity.", "resilience": "§3.6 records recovery/shield support but does not score autonomous restoration success or time. Recovery evidence is provisional."}
+}

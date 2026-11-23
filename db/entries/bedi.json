@@ -1,0 +1,19 @@
+{
+ "id": "bedi",
+ "name": "BEDI",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1016/j.isprsjprs.2026.01.013",
+ "cite": "",
+ "venue": "Mingning Guo et al.; ISPRS Journal of Photogrammetry and Remote Sensing; 2026",
+ "summary": "Static real, dynamic real and dynamic virtual settings; Unreal/AirSim interaction interface; step-, loop- and task-level metrics; open evaluation interface.",
+ "numbers": "§I/§3 describe bright/dim/dark real imagery and static versus dynamic virtual tasks; performance is compared across these changed conditions.",
+ "domain": ["aerial_maritime"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["weather", "sensing", "environment", "task"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "score"],
+ "criterion": "hard",
+ "props": {"safety": "absent (No collision, damage, harm or constraint-safety…)", "reliability": "indirect (§I says dynamic interactive testing evaluates 'the…)", "robustness": "explicit (§I/§3 describe bright/dim/dark real imagery and…)", "resilience": "absent (No disruption followed by autonomous restoration of…)"},
+ "why": {"safety": "No collision, damage, harm or constraint-safety criterion is defined as a BEDI outcome.", "reliability": "§I says dynamic interactive testing evaluates 'the stability and reliability of UAV agents'; task-level scores aggregate repeated perception-decision-action loops.", "robustness": "§I/§3 describe bright/dim/dark real imagery and static versus dynamic virtual tasks; performance is compared across these changed conditions.", "resilience": "No disruption followed by autonomous restoration of service is measured."}
+}

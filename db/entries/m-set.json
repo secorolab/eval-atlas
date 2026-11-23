@@ -1,0 +1,19 @@
+{
+ "id": "m-set",
+ "name": "M-SET",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/LCN60385.2024.10639825",
+ "cite": "",
+ "venue": "Chuhao Qin, Alexander Robins, Callum Lillywhite-Roake et al.; IEEE LCN 2024, pp. 1–7; 2024-09-09",
+ "summary": "Reusable physical Crazyflie 2.1 testbed and virtual traffic-sensing environment with crossing, parallel and occupied-destination scenarios.",
+ "numbers": "Reusable physical Crazyflie 2.1 testbed and virtual traffic-sensing environment with crossing, parallel and occupied-destination scenarios.",
+ "domain": ["aerial_maritime"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["disturbance", "robot", "environment", "scenario"],
+ "measures": ["collisions", "recovery", "statistics", "score", "cost"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Collision-risk ratio r_d is an explicit evaluation…)", "reliability": "indirect (Repeated physical swarm trials and baseline…)", "robustness": "explicit (Crossing, parallel and occupied-destination…)", "resilience": "absent (No post-collision autonomous service restoration is…)"},
+ "why": {"safety": "Collision-risk ratio r_d is an explicit evaluation measure.", "reliability": "Repeated physical swarm trials and baseline comparisons support bounded reliability but no failure-rate target.", "robustness": "Crossing, parallel and occupied-destination collision scenarios are deliberate changed conditions.", "resilience": "No post-collision autonomous service restoration is scored."}
+}

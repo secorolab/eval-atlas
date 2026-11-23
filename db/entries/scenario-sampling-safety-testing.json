@@ -1,0 +1,19 @@
+{
+ "id": "scenario-sampling-safety-testing",
+ "name": "Scenario-sampling safety-testing framework",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/IROS47612.2022.9981359",
+ "cite": "",
+ "venue": "Bowen Weng, Guillermo A. Castillo, Wei Zhang, Ayonga Hereid; IROS 2022, pp. 5179-5186; 2022-10-23",
+ "summary": "Python SDQ tools, random seeds, velocity transitions, sloped surfaces and periodic pushes; intended for certification and cross-robot comparison; §IV.",
+ "numbers": "§IV defines falling over as the unsafe event and reports 3/10 falls for 0.2 to 0.8 m/s transitions and 5/10 for 25 N right-side pushes.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["scenario"],
+ "measures": ["collisions", "recovery", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (Falls are intended safety outcomes.)", "reliability": "indirect (Repeated sampled trials bound reliability.)", "robustness": "explicit (Deliberate scenario changes with measured fall…)", "resilience": "absent (Falls are terminal unsafe events.)"},
+ "why": {"safety": "§IV defines falling over as the unsafe event and reports 3/10 falls for 0.2 to 0.8 m/s transitions and 5/10 for 25 N right-side pushes. Falls are intended safety outcomes.", "reliability": "Five random seeds per case and 100-trial/20-run examples report no-fall outcomes. Repeated sampled trials bound reliability.", "robustness": "§IV-C/D changes surface slope and applies sagittal/transverse pushes at 0.5 Hz. Deliberate scenario changes with measured fall rates.", "resilience": "No restoration after a fall is measured. Falls are terminal unsafe events."}
+}

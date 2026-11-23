@@ -1,0 +1,19 @@
+{
+ "id": "grab-clutter",
+ "name": "GRAB: Real-World Grasping-in-Clutter Benchmark for Food Waste Sorting",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2602.18835",
+ "cite": "",
+ "venue": "Thilakarathna et al., arXiv:2602.18835, 2026",
+ "summary": "Physical grasping benchmark for deformable food-waste objects with graspability metrics and explicit failure-mode analysis under randomised clutter and different gripper modalities.",
+ "numbers": "1,750 real grasp attempts; three gripper modalities; four randomized clutter levels; 21 objects in seven contaminant categories; success, stability, efficiency and failure-mode analysis.",
+ "domain": ["manipulation"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["objects", "environment", "robot"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "indirect (collision-related failure modes)", "reliability": "indirect (1,750 grasp attempts)", "robustness": "indirect (four clutter levels)", "resilience": "absent (adaptability, not recovery)"},
+ "why": {"safety": "Base collisions and off-axis contact appear in the failure-mode analysis and collision-free planning is enforced, but no harm, injury or constraint-violation outcome is scored.", "reliability": "Repeated grasp attempts are recorded with binary success for each gripper and object, supporting bounded component-level grasp reliability; this is not a complete service task.", "robustness": "Clutter level, object deformation, grasp pose quality and gripper modality are varied and success, stability and efficiency are measured across them, but conditions are randomized rather than perturbed within a trial.", "resilience": "The paper uses resilient to describe gripper adaptability across object categories; no disruption followed by autonomous restoration of service is measured."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "erl-sc-iros",
+ "name": "ERL-SciRoc",
+ "kind": "competition",
+ "status": "in_paper",
+ "url": "https://doi.org/10.5772/intechopen.108583",
+ "cite": "Studley2023",
+ "venue": "Human-Robot Interaction -- Perspectives and Applications, 2023",
+ "summary": "Smart-city service. Protocol: Competition.",
+ "numbers": "Episode scores; task points; penalties",
+ "domain": ["service"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["environment", "human"],
+ "measures": ["cost", "score"],
+ "criterion": "soft",
+ "props": {"safety": "proxy", "reliability": "proxy", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "", "reliability": "", "robustness": "", "resilience": ""}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "behavior-robot-suite",
+ "name": "BEHAVIOR Robot Suite (BRS)",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.5555/3721488.3721616",
+ "cite": "",
+ "venue": "Yunfan Jiang et al.; CoRL 2025, PMLR volume 305; 2025",
+ "summary": "Sec. 4 defines five real-world household tasks with 'Initial randomization', sub-task reset after failure, end-to-end success, 'Success rates over 15 runs' and 'Number of safety violations'; tasks, assets and data interface are released.",
+ "numbers": "Fig. 5: 'Number of safety violations'; Sec. 4: 'DP3 colliding with tables, RGB-DP losing arm power from excessive force, and ACT hitting doorframes during trash disposal'.",
+ "domain": ["manipulation"],
+ "setting": "field",
+ "fidelity": ["field"],
+ "variation": ["disturbance", "task"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "score"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Harmful contacts and unsafe force are intended…)", "reliability": "indirect (Repeated success/failure outcomes support bounded…)", "robustness": "indirect (Same tasks under specified changed initial…)", "resilience": "absent (No disruption followed by measured autonomous…)"},
+ "why": {"safety": "Fig. 5: 'Number of safety violations'; Sec. 4: 'DP3 colliding with tables, RGB-DP losing arm power from excessive force, and ACT hitting doorframes during trash disposal'. Harmful contacts and unsafe force are intended evaluation targets.", "reliability": "Fig. 5: 'Success rates over 15 runs' for sub-task and entire-task completion. Repeated success/failure outcomes support bounded reliability.", "robustness": "Sec. 4: 'Each task covers at least two types of randomization' and 'Initial randomization'. Same tasks under specified changed initial conditions.", "resilience": "Sec. 4 mentions failure recovery only in supplementary videos, not as a scored restoration measure. No disruption followed by measured autonomous restoration."}
+}

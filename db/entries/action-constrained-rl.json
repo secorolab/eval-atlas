@@ -1,0 +1,19 @@
+{
+ "id": "action-constrained-rl",
+ "name": "Benchmarking Actor-Critic RL Algorithms for Robotics Control with Action Constraints",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/LRA.2023.3284378",
+ "cite": "",
+ "venue": "Kasaura et al., IEEE Robotics and Automation Letters 8(8), 4449-4456, 2023",
+ "summary": "Reusable algorithm benchmark on simulated robotics-control tasks with box, linear, elliptical and state-dependent action constraints.",
+ "numbers": "Reacher, HalfCheetah, Hopper and Walker2d; thirteen algorithms; ten seeds; 300k and 1M timesteps; five evaluation episodes every 5k steps and fifty final episodes; public implementation.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task", "environment"],
+ "measures": ["reward", "constraints", "score", "statistics"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (action feasibility and safety constraints)", "reliability": "proxy (seed means and evaluation averages)", "robustness": "indirect (multiple constraint types)", "resilience": "absent"},
+ "why": {"safety": "The paper states that action constraints are crucial for feasibility and safety, with examples such as preventing arms from hitting obstacles or moving beyond designated boundaries; no separate collision-rate metric is reported.", "reliability": "Algorithms are run with ten seeds and averaged over evaluation episodes, which supports repeatable aggregate comparison but not a defined service failure rate.", "robustness": "The same control tasks are evaluated under several action-constraint types, providing changed conditions without injected faults or degradation.", "resilience": "Solver squashing handles optimization failures as implementation hardening; no disruption-to-autonomous-restoration task outcome is measured."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "mixed-sense",
+ "name": "MIXED-SENSE",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/IROS58592.2024.10802327",
+ "cite": "",
+ "venue": "Kartik A. Pant, Li-Yu Lin, Jaehyeok Kim, Worawis Sribunma, James M. Goppert, Inseok Hwang; IROS 2024, pp. 12414-12419; 2024-10-14",
+ "summary": "Open-source mixed-reality sensor-emulation framework for UAV false-data-injection testing, attack-detector benchmarking and mitigation/reconfiguration validation in single-UAV and swarm operations; §III, §IV, §§V-A-V-C.",
+ "numbers": "",
+ "domain": ["aerial_maritime"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["fault", "disturbance", "sensing", "task"],
+ "measures": ["collisions", "recovery", "statistics", "score", "success"],
+ "criterion": "soft",
+ "props": {"safety": "indirect (Security failures support a safety conclusion…)", "reliability": "indirect (Repeated detection outcomes bound reliability.)", "robustness": "explicit (Deliberate sensor attacks with measured sensitivity.)", "resilience": "explicit (Autonomous mitigation after an injected disruption…)"},
+ "why": {"safety": "§V evaluates GNSS meaconing and camera-network attacks against UAV operation; detector/mitigation outcomes are safety-relevant but harm is not scored. Security failures support a safety conclusion indirectly.", "reliability": "§§V-A-V-C report repeated attack-detection and mitigation experiments; no reliability target is prescribed. Repeated detection outcomes bound reliability.", "robustness": "§§V-A-V-C inject false sensor data in hardware-in-the-loop mixed reality and measure detector behaviour. Deliberate sensor attacks with measured sensitivity.", "resilience": "§V-C validates an offboard attack detector and mitigation/reconfiguration strategies that restore correct UAV operation after injected attacks. Autonomous mitigation after an injected disruption is evaluated."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "darpa-subt",
+ "name": "DARPA SubT",
+ "kind": "competition",
+ "status": "in_paper",
+ "url": "https://www.darpa.mil/program/darpa-subterranean-challenge",
+ "cite": "DarpaSubT",
+ "venue": "2021",
+ "summary": "Subterranean search and rescue. Protocol: Competition; best-run scoring.",
+ "numbers": "Artifact reports; localization accuracy; time; best-run score",
+ "domain": ["rescue"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["environment", "sensing", "fault"],
+ "measures": ["success", "time", "distance", "score"],
+ "criterion": "hard",
+ "props": {"safety": "absent", "reliability": "proxy", "robustness": "indirect", "resilience": "indirect"},
+ "why": {"safety": "", "reliability": "", "robustness": "", "resilience": ""}
+}

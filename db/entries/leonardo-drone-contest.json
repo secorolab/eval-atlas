@@ -1,0 +1,19 @@
+{
+ "id": "leonardo-drone-contest",
+ "name": "Leonardo Drone Contest",
+ "kind": "competition",
+ "status": "candidate",
+ "url": "https://doi.org/10.1007/s10846-023-01855-w",
+ "cite": "",
+ "venue": "Gabriele Roggi, Salvatore Meraglia, Marco Lovera; Journal of Intelligent & Robotic Systems 108:23; 2023-06-13",
+ "summary": "Published rules for two editions, scoring, landing validation and map/robot uncertainty conditions.",
+ "numbers": "§1 p.2 and §3 pp.6–7 require collision-free trajectories; valid landing requires all contact points inside a 1 m × 1 m pad.",
+ "domain": ["aerial_maritime"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["robot", "task"],
+ "measures": ["collisions", "recovery", "statistics", "reward", "score"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Unsafe flight and landing outcomes are explicit…)", "reliability": "indirect (Repeated task outcomes support bounded reliability.)", "robustness": "explicit (Deliberate changed conditions are applied and…)", "resilience": "indirect (Retries touch continued operation but do not score…)"},
+ "why": {"safety": "§1 p.2 and §3 pp.6–7 require collision-free trajectories; valid landing requires all contact points inside a 1 m × 1 m pad. Unsafe flight and landing outcomes are explicit evaluation targets.", "reliability": "§3 pp.6–7 defines four rounds, best three count, a 30-min limit and consecutive valid-landing scoring. Repeated task outcomes support bounded reliability.", "robustness": "§3 pp.6–7 defines GNSS-denied flight, partial initial map, different takeoff positions, varied reward string and moving ground robots. Deliberate changed conditions are applied and scored.", "resilience": "Repeated/best-three rounds provide retries; §4.3 p.10 replanning/safety radius is a team solution rather than a contest rule. Retries touch continued operation but do not score autonomous restoration."}
+}

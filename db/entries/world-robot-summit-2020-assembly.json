@@ -1,0 +1,19 @@
+{
+ "id": "world-robot-summit-2020-assembly",
+ "name": "World Robot Summit 2020 Assembly Challenge",
+ "kind": "competition",
+ "status": "candidate",
+ "url": "https://doi.org/10.1080/01691864.2022.2101348",
+ "cite": "",
+ "venue": "Yasuyoshi Yokokohji, Yoshihiro Kawai, Mizuho Shibata, Yasumichi Aiyama, Shinya Kotosaka, et al.; Advanced Robotics 36(22), 1174–1193; 2022-08-10",
+ "summary": "Published rulebook reference, reproducible task-board templates, defined scoring, reset and safety-reset rules.",
+ "numbers": "§4.4 p.1187 defines safety/health management and a Safety Award; p.1177 defines a 2-min suspension for safe reset.",
+ "domain": ["manipulation"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["disturbance", "scenario", "task"],
+ "measures": ["recovery", "statistics", "score", "success"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Safety is an intended evaluation target.)", "reliability": "indirect (Repeated task outcomes support bounded reliability.)", "robustness": "explicit (Changed conditions are deliberately applied and…)", "resilience": "explicit (Recovery after failure is explicitly handled.)"},
+ "why": {"safety": "§4.4 p.1187 defines safety/health management and a Safety Award; p.1177 defines a 2-min suspension for safe reset. Safety is an intended evaluation target.", "reliability": "§4 p.1178 defines two tries, reproducible task templates and scored success reporting. Repeated task outcomes support bounded reliability.", "robustness": "§4 p.1176 withholds part placement; p.1179 adds surprise product, parts and placement variation. Changed conditions are deliberately applied and scored.", "resilience": "§4 p.1177 defines reset/skip rules, bonus loss/partial penalty and safe reset; p.1178 allows a second try. Recovery after failure is explicitly handled."}
+}

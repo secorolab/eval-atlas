@@ -1,0 +1,19 @@
+{
+ "id": "robocup-logistics-league-2023",
+ "name": "RoboCup Logistics League 2023",
+ "kind": "competition",
+ "status": "candidate",
+ "url": "https://doi.org/10.1007/978-3-031-55015-7_30",
+ "cite": "",
+ "venue": "David Beikircher, Marco De Bortoli, Leo Fürbaß, Thomas Kernbauer, Peter Kohout, et al.; RoboCup 2023, LNCS 14140, 362–373; 2024-03-14",
+ "summary": "Published competition-system paper with real-field testing and simulation; full competition protocol text was unavailable.",
+ "numbers": "Abstract reports real-field testing and simulations of the winning 2023 system; no repeated-run metric was verified.",
+ "domain": ["sport"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["fault", "disturbance", "environment"],
+ "measures": ["recovery", "statistics", "score", "success"],
+ "criterion": "soft",
+ "props": {"safety": "absent (No safety-related behaviour is measured.)", "reliability": "indirect (Testing supports bounded reliability without a…)", "robustness": "indirect (Changed operating conditions are described but not…)", "resilience": "indirect (Recovery is mentioned without a scored restoration…)"},
+ "why": {"safety": "No safety evidence was found in the available abstract. No safety-related behaviour is measured.", "reliability": "Abstract reports real-field testing and simulations of the winning 2023 system; no repeated-run metric was verified. Testing supports bounded reliability without a defined failure target.", "robustness": "Abstract describes a dynamic flexible-production setting and robust integration; no degradation protocol was verified. Changed operating conditions are described but not scored.", "resilience": "Abstract explicitly mentions robust recovery strategies; no protocol section or restoration metric was verified. Recovery is mentioned without a scored restoration outcome."}
+}

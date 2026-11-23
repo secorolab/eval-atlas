@@ -1,0 +1,19 @@
+{
+ "id": "robomimic",
+ "name": "robomimic task suite",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://proceedings.mlr.press/v164/mandlekar22a.html",
+ "cite": "Mandlekar2022Robomimic",
+ "venue": "Proceedings of the 5th Conference on Robot Learning, 2022",
+ "summary": "Lift, Can, Square, Transport, and Tool Hang manipulation. Protocol: Simulation; 50 rollouts per checkpoint; three training seeds.",
+ "numbers": "Task success rate; best checkpoint averaged over seeds",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["objects", "task"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "absent", "resilience": "absent"},
+ "why": {"safety": "Task completion does not separately score harmful contact or damage", "reliability": "The original proxy label was motivated by best-checkpoint reporting. It should not obscure the more informative underlying repeated success/failure evaluations", "robustness": "Changing training data or observations changes the learned system. Ordinary object resets are insufficient evidence of a distinct operating-condition robustness test. The previous proxy inference was too permissive", "resilience": "No disruption-and-recovery measure is specified in this task protocol"}
+}

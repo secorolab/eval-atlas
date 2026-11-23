@@ -1,0 +1,19 @@
+{
+ "id": "uav-on",
+ "name": "UAV-ON",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1145/3746027.3758251",
+ "cite": "",
+ "venue": "Jianqiang Xiao et al.; ACM International Conference on Multimedia 2025; 2025-10-25",
+ "summary": "Standardized UAV simulator, four metrics, open-world novelty levels and baseline policies for aerial ObjectNav.",
+ "numbers": "Results: 'all methods exhibit collision rates exceeding 30%' and the paper frames this as a safety risk for physical UAV deployments.",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "objects", "environment", "scenario"],
+ "measures": ["collisions", "recovery", "statistics", "success"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (Results: 'all methods exhibit collision rates…)", "reliability": "indirect (Success rate, oracle success rate and SPL over…)", "robustness": "explicit (Benchmark varies levels of environmental and…)", "resilience": "absent (No autonomous recovery after collision or goal…)"},
+ "why": {"safety": "Results: 'all methods exhibit collision rates exceeding 30%' and the paper frames this as a safety risk for physical UAV deployments.", "reliability": "Success rate, oracle success rate and SPL over varied outdoor episodes support bounded repeatable task delivery.", "robustness": "Benchmark varies levels of environmental and semantic novelty to assess generalisation.", "resilience": "No autonomous recovery after collision or goal failure is measured."}
+}

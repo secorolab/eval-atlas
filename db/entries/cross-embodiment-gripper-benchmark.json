@@ -1,0 +1,19 @@
+{
+ "id": "cross-embodiment-gripper-benchmark",
+ "name": "Cross-Embodiment Gripper Benchmark (CEGB)",
+ "kind": "benchmark",
+ "status": "borderline",
+ "url": "https://doi.org/10.1109/lra.2026.3677707",
+ "cite": "",
+ "venue": "Marek Vagaš et al.; IEEE Robotics and Automation Letters; 2026-03-25",
+ "summary": "MANUAL REVIEW — proxy-only dependability evidence. Reproducible suite extending YCB/NIST metrics with transfer time, energy consumption and ideal payload assessment; validated on two grippers with unified statistical reporting.",
+ "numbers": "",
+ "domain": ["aerial_maritime"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["disturbance", "weather", "objects", "robot"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "time"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent (No harm, collision, constraint or unsafe-state…)", "reliability": "proxy (Repeated grasp/holding measurements are related to…)", "robustness": "proxy (Cross-embodiment transferability is generalisation…)", "resilience": "absent (No disruption followed by autonomous restoration is…)"},
+ "why": {"safety": "No harm, collision, constraint or unsafe-state measure is reported.", "reliability": "Repeated grasp/holding measurements are related to repeatable service but no failure event or reliability target is defined.", "robustness": "Cross-embodiment transferability is generalisation evidence, not a deliberate perturbation test.", "resilience": "No disruption followed by autonomous restoration is measured."}
+}

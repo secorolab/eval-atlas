@@ -1,0 +1,19 @@
+{
+ "id": "linear-impactor-disturbance-test",
+ "name": "Standardized linear-impactor disturbance test",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/ICRA57147.2024.10610064",
+ "cite": "",
+ "venue": "Bowen Weng, Guillermo A. Castillo, Yun-Seok Kang, Ayonga Hereid; ICRA 2024, pp. 9946-9952; 2024-05-13",
+ "summary": "Pneumatic 6.4 kg impactor, 50-95 PSI, 36 impact tests across controllers and gait phases, with repeated staged pressure increases; §§III-IV.",
+ "numbers": "36 impacts across controllers and gait phases with staged pressure increases; no reliability target.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance"],
+ "measures": ["recovery", "statistics", "score", "success"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Fallover is an intended failure outcome.)", "reliability": "indirect (Repeated disturbance trials bound reliability.)", "robustness": "explicit (Deliberate disturbances with measured sensitivity.)", "resilience": "absent (No restored-service measure.)"},
+ "why": {"safety": "§IV-B/C classifies fallover after impacts and stops after two consecutive fallovers. Fallover is an intended failure outcome.", "reliability": "36 impacts across controllers and gait phases with staged pressure increases; no reliability target. Repeated disturbance trials bound reliability.", "robustness": "§III/§IV apply controlled impact momentum at varied pressures and gait phases. Deliberate disturbances with measured sensitivity.", "resilience": "A tether prevents ground contact and no post-failure autonomous restoration is scored. No restored-service measure."}
+}

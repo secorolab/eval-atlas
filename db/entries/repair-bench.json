@@ -1,0 +1,19 @@
+{
+ "id": "repair-bench",
+ "name": "REPAIR-Bench",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2606.29937",
+ "cite": "",
+ "venue": "Pioldi et al., arXiv:2606.29937, 2026",
+ "summary": "A human-robot interaction benchmark built from 214 interaction trials with 41 participants, covering four induced failure types and tasks for failure detection, localisation and user-centred recovery prediction.",
+ "numbers": "214 interaction trials from 41 participants, 184 usable; four induced failure types; strict F1 0.80 for detection and Hit@5 0.76 for recovery prediction.",
+ "domain": ["service"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["fault", "human"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent (no harm measure)", "reliability": "absent (observer metrics)", "robustness": "proxy (failure-type classification)", "resilience": "proxy (recovery prediction only)"},
+ "why": {"safety": "Induced interaction failures and user affect are recorded, but harmful or prohibited physical behaviour is not measured.", "reliability": "Detection and classification scores characterise the observing model, not repeated delivery of a robot service.", "robustness": "Induced failure types are relevant operating conditions, but the tested system is a model reading user behaviour rather than the robot preserving its task.", "resilience": "Recovery preference is predicted from transcripts; no model or robot executes the recovery and measures restored service."}
+}

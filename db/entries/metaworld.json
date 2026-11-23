@@ -1,0 +1,19 @@
+{
+ "id": "metaworld",
+ "name": "Meta-World (MT50 / ML45)",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://proceedings.mlr.press/v100/yu20a.html",
+ "cite": "Yu2020MetaWorld",
+ "venue": "Proceedings of the Conference on Robot Learning, 2020",
+ "summary": "Multi-task and meta-learning for robot-arm manipulation. Protocol: Simulation; 50-task suite; train/test task splits.",
+ "numbers": "Per-task success trials; maximum mean success; meta-test success after adaptation",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["objects", "task"],
+ "measures": ["success", "distance", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "proxy (ML45: proxy; MT50: absent)", "resilience": "absent"},
+ "why": {"safety": "Goal achievement does not separately assess collisions, excessive forces, or damage", "reliability": "Maximum success across learning and multiple trained systems does not directly characterize one deployed system. Underlying fixed-policy success trials can provide indirect bounded-task evidence", "robustness": "Held-out-task adaptation is related to generalization. It does not establish preservation of service under perturbation. Task breadth or ordinary resets alone do not justify the same label for MT50", "resilience": "Meta-adaptation to a new task does not measure recovery from a service interruption"}
+}

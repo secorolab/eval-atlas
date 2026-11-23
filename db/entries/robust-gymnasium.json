@@ -1,0 +1,19 @@
+{
+ "id": "robust-gymnasium",
+ "name": "Robust Gymnasium: A Unified Modular Benchmark for Robust Reinforcement Learning",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://openreview.net/forum?id=2uQBSa2X4R",
+ "cite": "",
+ "venue": "Gu et al., ICLR 2025",
+ "summary": "Modular robust-RL benchmark that applies disruptions to observed state, reward, actions and the environment across standard control, robotics, safe-RL and multi-agent tasks.",
+ "numbers": "Over sixty task environments; Safety MuJoCo with nine control tasks and safety constraints; disruptions to observations, actions, rewards and environmental shifts; standard and robust RL baselines.",
+ "domain": ["control", "manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "fault", "sensing", "environment"],
+ "measures": ["success", "reward", "constraints", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (Safety MuJoCo constraints and costs)", "reliability": "indirect (repeated degraded performance)", "robustness": "explicit (modular disruptions)", "resilience": "absent"},
+ "why": {"safety": "Safety MuJoCo adds constraints such as limiting velocity and preventing falls, and outcomes include safety costs, so safety constraints are intended evaluation targets.", "reliability": "Repeated evaluations show performance degradation under perturbations, supporting bounded reliability of policies under stated disruptions but not a deployment failure-rate target.", "robustness": "The benchmark is explicitly designed for robust RL and disrupts observations, actions, rewards and environmental shifts with measured sensitivity.", "resilience": "The authors use the word resilience for broad disruption performance, but no disruption is followed by a scored autonomous restoration of task service, so the catalogue rubric codes it absent."}
+}

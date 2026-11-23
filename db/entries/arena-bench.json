@@ -1,0 +1,19 @@
+{
+ "id": "arena-bench",
+ "name": "Arena-Bench",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://doi.org/10.1109/LRA.2022.3190086",
+ "cite": "Kastner2022",
+ "venue": "IEEE Robotics and Automation Letters, 2022",
+ "summary": "Dynamic obstacle avoidance. Protocol: Simulation; physical; 15 runs.",
+ "numbers": "Success; collisions; time; path length; velocity; jerk; clearance",
+ "domain": ["navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["environment", "robot", "human"],
+ "measures": ["success", "time", "collisions", "distance"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit", "reliability": "indirect", "robustness": "explicit", "resilience": "absent"},
+ "why": {"safety": "The reviewed scoring does not establish a damage or hazard measure. A failed or dropped pick is not automatically evidence of harm", "reliability": "Repeated execution with explicit failure accounting supports bounded-task reliability. Three runs give limited statistical evidence, but the relevant outcome is measured", "robustness": "Performance across prescribed object and clutter conditions informs tolerance to those variations. It does not cover arbitrary disturbances or wear", "resilience": "Stopping on system failure does not measure restoration of service. Disallowing intervention also does not imply that recovery is evaluated"}
+}

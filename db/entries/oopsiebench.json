@@ -1,0 +1,19 @@
+{
+ "id": "oopsiebench",
+ "name": "OopsieBench / DamageSim",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.15607/rss.2026.xxii.098",
+ "cite": "",
+ "venue": "Arnav Balaji, Arpit Bahety, Sriniket Ambatipudi, Daniel Lam, Junhong Xu, Roberto Martín-Martín; Robotics: Science and Systems 2026; 2026-07-13",
+ "summary": "32 household manipulation tasks; damage-aware POMDP; reusable plugin in OmniGibson and RoboCasa; task completion versus safe task completion metrics.",
+ "numbers": "Abstract and §III define damage as a 'physically-grounded ... task-agnostic signal'; §V reports Safe Task Completion requiring object health above 95%.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "objects", "scenario", "task"],
+ "measures": ["collisions", "recovery", "statistics", "score", "cost"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Abstract and §III define damage as a…)", "reliability": "explicit (§V reports task completion over 30 rollouts per…)", "robustness": "explicit (Appendix C introduces random perturbations to…)", "resilience": "absent (Damage is penalised or filtered; no autonomous…)"},
+ "why": {"safety": "Abstract and §III define damage as a 'physically-grounded ... task-agnostic signal'; §V reports Safe Task Completion requiring object health above 95%.", "reliability": "§V reports task completion over 30 rollouts per task with explicit unsafe/safe completion accounting; real-robot transfer uses 10 trials per method per task.", "robustness": "Appendix C introduces random perturbations to initial object poses and scales over 30 episodes per model.", "resilience": "Damage is penalised or filtered; no autonomous restoration after damage is scored."}
+}

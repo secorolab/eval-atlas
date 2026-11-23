@@ -1,0 +1,19 @@
+{
+ "id": "bench2drive",
+ "name": "Bench2Drive (2024)",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/017761f94a1cd66d01c041aff85492c4-Abstract-Datasets_and_Benchmarks_Track.html",
+ "cite": "Jia2024Bench2Drive",
+ "venue": "Advances in Neural Information Processing Systems, 2024",
+ "summary": "End-to-end autonomous driving; five driving-ability groups. Protocol: Closed-loop simulation; 220 short routes, 44 scenarios.",
+ "numbers": "Driving score; overall and per-ability success; efficiency; comfort",
+ "domain": ["driving"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["weather", "scenario"],
+ "measures": ["success", "time", "collisions", "score"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit", "reliability": "indirect (routes)", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "The reviewed scoring does not establish a damage or hazard measure. A failed or dropped pick is not automatically evidence of harm", "reliability": "Repeated execution with explicit failure accounting supports bounded-task reliability. Three runs give limited statistical evidence, but the relevant outcome is measured", "robustness": "Performance across prescribed object and clutter conditions informs tolerance to those variations. It does not cover arbitrary disturbances or wear", "resilience": "Stopping on system failure does not measure restoration of service. Disallowing intervention also does not imply that recovery is evaluated"}
+}

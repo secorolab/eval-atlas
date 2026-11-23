@@ -1,0 +1,19 @@
+{
+ "id": "remroc",
+ "name": "REMROC",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/ICRA57147.2024.10611005",
+ "cite": "",
+ "venue": "Lukas Heuer, Luigi Palmieri, Anna Mannucci, Sven Koenig, Martin Magnusson; 2024 IEEE International Conference on Robotics and Automation (ICRA), pp. 14541-14547; 2024-05-13",
+ "summary": "Modular open-source framework using ROS 2, Navigation2 and Gazebo Ignition; supports different robots, environments and human motion models; includes one-shot CBS, iterative CBS and continuous precedence-based coordination.",
+ "numbers": "Sec. V-B sets n=20 samples for basic scenarios and n=10 for depot; Tables I-II report mean and standard deviation of time-to-goal over samples and robots.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["human", "sensing", "robot", "environment"],
+ "measures": ["collisions", "recovery", "statistics", "time", "score"],
+ "criterion": "soft",
+ "props": {"safety": "proxy (Safety is assumed through collision-free…)", "reliability": "indirect (Repeated task-completion outcomes support bounded…)", "robustness": "explicit (Human density and map conditions are deliberately…)", "resilience": "proxy (Replanning/continued operation is read as recovery…)"},
+ "why": {"safety": "Sec. III says human actors have no collision box; Sec. IV-B says 'The local planner always performs collision avoidance'; paths are collision-free on the navigation graph. No execution collision count is reported. Safety is assumed through collision-free planning/local avoidance, not measured.", "reliability": "Sec. V-B sets n=20 samples for basic scenarios and n=10 for depot; Tables I-II report mean and standard deviation of time-to-goal over samples and robots. Repeated task-completion outcomes support bounded reliability.", "robustness": "Sec. V-B varies humans 0/5/10 in the basic environment and 0/10/20 in the depot; a final experiment blocks the busy high-density area; Tables I-II report sensitivity. Human density and map conditions are deliberately changed.", "resilience": "Sec. III defines iterative CBS with replanning; Sec. VI-A says iterative methods have more 'opportunities to recover from delays', but no restoration metric is scored. Replanning/continued operation is read as recovery with extra assumptions."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ssad-safety-driving",
+ "name": "SSAD/SSDA: Safety and Robustness Benchmark for Autonomous Driving",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/TIP.2026.3722453",
+ "cite": "",
+ "venue": "Li et al., IEEE Transactions on Image Processing 35, 9071-9083, 2026",
+ "summary": "Autonomous-driving safety testbed with component-level and system-level evaluation, static adversarial and corruption scenarios, and dynamic accident-prone scenarios.",
+ "numbers": "Collision rate, out-of-road distance, route deviation and route-completion metrics; weather, noise and blur perturbations in sections III-A and IV-B.",
+ "domain": ["driving"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["environment", "sensing", "traffic", "scenario"],
+ "measures": ["collisions", "distance", "success", "score"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (collision and route metrics)", "reliability": "absent", "robustness": "explicit (weather noise and distribution shift)", "resilience": "absent"},
+ "why": {"safety": "Section V-C defines collision rate, average distance out of road, distance to route and route completion as evaluation measures, so prohibited driving behaviour is an intended target.", "reliability": "No repeated-exposure, seed, failure-accounting or probabilistic reliability protocol was found in the inspected precursor text.", "robustness": "Section III-A lists snow, rain, fog, sunlight, uniform and Gaussian and impulse noise, scale, shear, rotation and blur; section IV-B evaluates nuScenes-N distribution shifts.", "resilience": "No post-failure autonomous restoration, recovery-time or restored-task-completion measure was found."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "nuplan",
+ "name": "nuPlan (closed-loop tracks)",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://arxiv.org/abs/2403.04133",
+ "cite": "Karnchanachari2024NuPlan,NuPlanMetrics",
+ "venue": "IEEE International Conference on Robotics and Automation (ICRA), 2024",
+ "summary": "Autonomous driving planners with supplied tracks and maps. Protocol: Simulated ego execution; reactive and non-reactive traffic.",
+ "numbers": "At-fault collisions; drivable-area compliance; TTC; progress; speed; comfort; score",
+ "domain": ["driving"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["environment", "traffic", "scenario"],
+ "measures": ["time", "collisions", "score"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit", "reliability": "proxy (score)", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Safety-related behaviors have specified measures and scoring rules", "reliability": "Frequencies of stated constraint failures or service failures can inform bounded execution. The aggregate driving-quality score does not itself define the probability of correct mission service. Identify the service event before making the stronger interpretation", "robustness": "Scene diversity and other-agent response models vary conditions. Optional detection-noise experiments would strengthen coverage only if included in the assessed protocol", "resilience": "Reactive traffic is not a recovery test, and the score does not separately measure restoration after a fault"}
+}

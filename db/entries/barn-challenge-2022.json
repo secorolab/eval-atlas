@@ -1,0 +1,19 @@
+{
+ "id": "barn-challenge-2022",
+ "name": "BARN Challenge at ICRA 2022",
+ "kind": "competition",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/mra.2022.3213466",
+ "cite": "",
+ "venue": "Xuesu Xiao, Zifan Xu, Zizhao Wang, Yunlong Song, Garrett Warnell, Peter Stone, et al.; IEEE Robotics & Automation Magazine 29(4), 148–156; 2022-12-07",
+ "summary": "Standardized simulation qualifier with 300 public BARN environments, 50 hidden test environments, 10 trials per environment, six baselines, a common metric, submission pipeline, rankings, and three physical final obstacle courses.",
+ "numbers": "Challenge rules: task is to navigate 'as quickly as possible without any collision'; success indicator is 1 only if the robot reaches the goal 'without any collisions', otherwise 0.",
+ "domain": ["navigation"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["fault", "disturbance", "weather", "environment"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "score"],
+ "criterion": "probabilistic",
+ "props": {"safety": "explicit (Collision-free completion is an intended evaluation…)", "reliability": "indirect (Repeated success/failure outcomes support bounded…)", "robustness": "indirect (The same navigation service is evaluated under…)", "resilience": "absent (Penalizing failure is not scoring recovery.)"},
+ "why": {"safety": "Challenge rules: task is to navigate 'as quickly as possible without any collision'; success indicator is 1 only if the robot reaches the goal 'without any collisions', otherwise 0. Collision-free completion is an intended evaluation target with an explicit criterion.", "reliability": "§II: overall score is averaged over 'all 50 unseen test BARN environments, with 10 trials in each environment', with success/failure accounting. Repeated success/failure outcomes support bounded navigation reliability but no probabilistic target is stated.", "robustness": "§II: environments range from 'relatively open spaces' to 'highly dense fields' with minimal clearance; hidden environments and three physical courses add specified changed conditions. The same navigation service is evaluated under varied conditions, not deliberate fault injection.", "resilience": "A collision or failure to reach the goal ends the trial; no autonomous restoration after failure is measured. Penalizing failure is not scoring recovery."}
+}

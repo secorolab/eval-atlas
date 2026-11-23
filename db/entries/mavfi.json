@@ -1,0 +1,19 @@
+{
+ "id": "mavfi",
+ "name": "MAVFI",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.23919/DATE56975.2023.10137246",
+ "cite": "",
+ "venue": "Yu-Shun Hsiao, Zishen Wan, Tianyu Jia, Radhika Ghosal, Abdulrahman Mahmoud, Arijit Raychowdhury, David Brooks, Gu-Yeon Wei, Vijay Janapa Reddi; DATE 2023, pp. 1-6; 2023-04",
+ "summary": "ROS-based fault-injection and end-to-end fault-analysis framework spanning perception/planning/control kernels, with QoF metrics, error-propagation analysis, anomaly detection and recovery; §§II-A-II-B, §§III-A-III-B, §§IV-A-IV-E, §§VI-A-VI-D.",
+ "numbers": "§§IV-VI report 100-run experiments and success-rate effects under injected faults; no deployment reliability target is specified.",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["fault", "disturbance", "sensing", "task"],
+ "measures": ["recovery", "statistics", "success"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (Flight-safety and mission-critical failures are…)", "reliability": "indirect (Repeated faulted missions bound reliability.)", "robustness": "explicit (Deliberate fault injection with measured…)", "resilience": "explicit (Autonomous detection and recovery with measured…)"},
+ "why": {"safety": "§§V-VI use flight-safety QoF metrics and mission success/failure outcomes under silent data corruption. Flight-safety and mission-critical failures are intended targets.", "reliability": "§§IV-VI report 100-run experiments and success-rate effects under injected faults; no deployment reliability target is specified. Repeated faulted missions bound reliability.", "robustness": "§§II-III define SDC fault injection across ROS kernels; §VI measures propagation and mission impact. Deliberate fault injection with measured sensitivity.", "resilience": "§V evaluates Gaussian and autoencoder anomaly-detection/recovery methods; the autoencoder recovers up to all studied failure cases with 0.0062% overhead. Autonomous detection and recovery with measured restored mission outcomes."}
+}

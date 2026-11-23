@@ -1,0 +1,19 @@
+{
+ "id": "quadrupedal-offline-rl-benchmark",
+ "name": "Real-world quadrupedal offline-RL benchmark",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/IJCNN60899.2024.10650813",
+ "cite": "",
+ "venue": "Hongyin Zhang, Shuyu Yang, Donglin Wang; IJCNN 2024, pp. 1-7; 2024-06-30",
+ "summary": "30 tasks, five real terrains, six velocity command sets, return/COT/COV metrics and 11 offline-RL algorithms; §§IV-VI.",
+ "numbers": "Six command sets per environment and 11 algorithms are compared with repeated return and COV reporting.",
+ "domain": ["control"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["disturbance", "weather", "environment", "task"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "reward"],
+ "criterion": "soft",
+ "props": {"safety": "absent (No direct safety outcome.)", "reliability": "indirect (Repeated task outcomes bound reliability.)", "robustness": "indirect (Same service under specified changed terrains.)", "resilience": "absent (No recovery outcome.)"},
+ "why": {"safety": "No collision, fall or constraint-safety metric is defined; slope danger is discussed narratively. No direct safety outcome.", "reliability": "Six command sets per environment and 11 algorithms are compared with repeated return and COV reporting. Repeated task outcomes bound reliability.", "robustness": "§IV-B uses indoor floor, asphalt, marble slope, marble floor and grassland under the same locomotion task. Same service under specified changed terrains.", "resilience": "No post-failure autonomous restoration is scored. No recovery outcome."}
+}

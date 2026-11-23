@@ -1,0 +1,19 @@
+{
+ "id": "robocasa365",
+ "name": "RoboCasa365 (task and perturbation tests)",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a05003fdb1e9562ab0c0a9719ea4de10-Abstract-Conference.html",
+ "cite": "Nasiriany2026RoboCasa365",
+ "venue": "International Conference on Learning Representations, 2026",
+ "summary": "Household manipulation and long-horizon tasks. Protocol: Simulation; 30 trials per task; perturbation tests.",
+ "numbers": "Task completion rate; performance under perturbations",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["objects", "environment", "task", "sensing", "disturbance"],
+ "measures": ["success"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "explicit", "resilience": "absent"},
+ "why": {"safety": "Household completion is not a separate assessment of harmful behavior", "reliability": "The specified checkpoint trials measure repeatable bounded-task completion. An absent rating is too strong", "robustness": "Unseen task compositions are a proxy for operational robustness. Same-task environment transfer can support indirect robustness. The explicit perturbation study supports **explicit** robustness if included in the row", "resilience": "Long-horizon tasks and lifelong learning do not themselves measure post-failure recovery"}
+}

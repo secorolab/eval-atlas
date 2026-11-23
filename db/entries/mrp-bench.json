@@ -1,0 +1,19 @@
+{
+ "id": "mrp-bench",
+ "name": "MRP-Bench",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/ICRA48891.2023.10161005",
+ "cite": "",
+ "venue": "Simon Schaefer, Luigi Palmieri, Lukas Heuer, Ruediger Dillmann, Sven Koenig, Alexander Kleiner; 2023 IEEE International Conference on Robotics and Automation (ICRA), pp. 9231-9237; 2023-05-29",
+ "summary": "Open-source suite with office/warehouse/airport maps, robot models, ROS 2/Gazebo/Nav2/RMF integration, planner interfaces, configurable starts/goals/seed, performance metrics and report generation.",
+ "numbers": "Sec. VI-A repeats scenarios 100 times and reports success; Sec. VI-B uses 54 seeds and 864 experiments with planning/execution timeouts.",
+ "domain": ["navigation"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["disturbance", "objects", "robot", "environment"],
+ "measures": ["collisions", "recovery", "statistics", "time", "distance"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Inter-agent collision/proximity is an explicit…)", "reliability": "indirect (Repeated success/failure accounting supports…)", "robustness": "indirect (Same multi-robot planning service under specified…)", "resilience": "proxy (Continued execution after recovery attempts is not…)"},
+ "why": {"safety": "Sec. V-B: minimum distance between agents checks 'whether some agents ran into each other, and if not, how close they got'; Sec. IV describes local collision avoidance and recovery. Inter-agent collision/proximity is an explicit measured outcome.", "reliability": "Sec. VI-A repeats scenarios 100 times and reports success; Sec. VI-B uses 54 seeds and 864 experiments with planning/execution timeouts. Repeated success/failure accounting supports bounded reliability but no target rate is prescribed.", "robustness": "Sec. V-A defines three environments; Sec. VI-B varies map, robot count (5/9), seed and planning algorithm. Same multi-robot planning service under specified changed conditions.", "resilience": "Sec. IV says Nav2 attempts recovery when stuck; Sec. VI-A says recovery 'sometimes is successful, but often fails', but no separate restoration success/time is scored. Continued execution after recovery attempts is not a measured restoration outcome."}
+}

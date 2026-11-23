@@ -1,0 +1,19 @@
+{
+ "id": "composable-scenario-testing",
+ "name": "Composable and executable scenario testing framework",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.3389/frobt.2024.1363281",
+ "cite": "",
+ "venue": "Argentina Ortega, Samuel Parra, Sven Schneider, Nico Hochgeschwender; Frontiers in Robotics and AI 11:1363281; 2024-08-02",
+ "summary": "Domain feature model, composable FloorPlan/Variation DSL models, dynamic-object extensions, three Gazebo plugins, task generator, explicit test oracles and a replication package.",
+ "numbers": "Sec. 4.2.3 defines a collision from robot/object distances and a minimum safety distance condition; Sec. 4.4.1 sets ds = 0.2 m and minimum-coordinate conditions.",
+ "domain": ["navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["objects", "environment", "scenario", "task"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "time"],
+ "criterion": "probabilistic",
+ "props": {"safety": "explicit (Collision and clearance are formal test-oracle…)", "reliability": "indirect (Repeated pass/fail outcomes are reported, but no…)", "robustness": "explicit (Dynamic and adversarial changes are deliberately…)", "resilience": "proxy (Time in the safety buffer is a recovery-related…)"},
+ "why": {"safety": "Sec. 4.2.3 defines a collision from robot/object distances and a minimum safety distance condition; Sec. 4.4.1 sets ds = 0.2 m and minimum-coordinate conditions. Collision and clearance are formal test-oracle criteria.", "reliability": "Sec. 5: 'we execute each scenario 5 times in Gazebo'; Sec. 4.2 uses five runs per sub-scenario and 20 runs total; Sec. 5.1 reports per-run completion and confidence. Repeated pass/fail outcomes are reported, but no probabilistic reliability target is defined.", "robustness": "Sec. 4.2 uses doors opening/closing at random intervals with independent key-frame sequences; Sec. 4.3 triggers door closure when the robot is within 1.3 m; Sec. 4.2 adds four task-scale variations. Dynamic and adversarial changes are deliberately injected and outcomes measured.", "resilience": "Sec. 4.4.1 expects the robot to move away until it reaches a safe distance; Sec. 5 measures time the minimum safety distance is violated as a way to assess how the robot 'recovers' after door closure. Time in the safety buffer is a recovery-related measure, not a clean restored-service event."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "world-robot-summit-2020-task-board",
+ "name": "World Robot Summit 2020 task board",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1080/01691864.2022.2130711",
+ "cite": "",
+ "venue": "Mizuho Shibata, Hiroki Dobashi, Wataru Uemura, Shinya Kotosaka, Yusuke Maeda, et al.; Advanced Robotics 36(22), 1194–1212; 2022-10-10",
+ "summary": "Benchmark-design paper defining task-board and parts design with competition-result validation.",
+ "numbers": "Abstract reports a larger unit than 2018 and validation through the model competition; no degradation protocol was verified.",
+ "domain": ["sport"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["fault", "disturbance", "task"],
+ "measures": ["recovery", "statistics", "success"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent (No safety-related behaviour is measured.)", "reliability": "indirect (Repeated success outcomes support bounded…)", "robustness": "indirect (The same task is evaluated under changed scale.)", "resilience": "absent (No recovery outcome.)"},
+ "why": {"safety": "No verified safety rule or metric was found in the available abstract. No safety-related behaviour is measured.", "reliability": "Abstract reports success rate per part and correlation with competition results. Repeated success outcomes support bounded reliability.", "robustness": "Abstract reports a larger unit than 2018 and validation through the model competition; no degradation protocol was verified. The same task is evaluated under changed scale.", "resilience": "No verified failure/recovery rule was found. No recovery outcome."}
+}

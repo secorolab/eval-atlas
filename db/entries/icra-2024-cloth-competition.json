@@ -1,0 +1,19 @@
+{
+ "id": "icra-2024-cloth-competition",
+ "name": "ICRA 2024 Cloth Competition benchmark",
+ "kind": "competition",
+ "status": "candidate",
+ "url": "https://doi.org/10.1177/02783649251414885",
+ "cite": "",
+ "venue": "Victor-Louis De Gusseme et al.; The International Journal of Robotics Research; 2025-08-22 online; 2026 issue",
+ "summary": "Public dataset of 500 attempts expanded to 679 demonstrations across 34 garments; 11 competition teams; 176 evaluation trials; grasp success and coverage metrics.",
+ "numbers": "176 competition evaluation trials define grasp success and coverage with aggregate repeated-trial reporting.",
+ "domain": ["manipulation"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["fault", "disturbance", "objects", "task"],
+ "measures": ["collisions", "recovery", "statistics", "score", "success"],
+ "criterion": "soft",
+ "props": {"safety": "indirect (Execution uses a collision-free pregrasp pose to…)", "reliability": "explicit (176 competition evaluation trials define grasp…)", "robustness": "indirect (34 garments and independent out-of-the-lab…)", "resilience": "absent (No post-failure autonomous restoration is scored.)"},
+ "why": {"safety": "Execution uses a collision-free pregrasp pose to avoid premature collisions, but collisions are not a scored outcome.", "reliability": "176 competition evaluation trials define grasp success and coverage with aggregate repeated-trial reporting.", "robustness": "34 garments and independent out-of-the-lab evaluation vary task instances; no deliberate fault injection is applied.", "resilience": "No post-failure autonomous restoration is scored."}
+}

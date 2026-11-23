@@ -1,0 +1,19 @@
+{
+ "id": "robocup-spl",
+ "name": "RoboCup SPL",
+ "kind": "competition",
+ "status": "in_paper",
+ "url": "https://spl.robocup.org/rules/",
+ "cite": "RoboCupSPL",
+ "venue": "2026",
+ "summary": "Robot soccer. Protocol: Competition; repeated matches.",
+ "numbers": "Goals; match points; rule violations",
+ "domain": ["sport"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["traffic"],
+ "measures": ["success", "collisions", "cost", "score"],
+ "criterion": "hard",
+ "props": {"safety": "indirect", "reliability": "proxy", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "", "reliability": "", "robustness": "", "resilience": ""}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "igibson-challenge",
+ "name": "iGibson Challenge (2022)",
+ "kind": "challenge",
+ "status": "in_paper",
+ "url": "https://svl.stanford.edu/igibson/challenge.html",
+ "cite": "IGibsonChallenge",
+ "venue": "2022",
+ "summary": "Interactive and social navigation. Protocol: Simulation; leaderboard.",
+ "numbers": "INS; STL; personal-space compliance; success; collisions",
+ "domain": ["social_navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["objects", "environment", "human", "scenario"],
+ "measures": ["success", "collisions"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (social: explicit; interactive: proxy)", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Social distance rules directly assess prohibited proximity. The interactive track should not inherit that rating automatically", "reliability": "The bounded trial supplies a defined outcome. Efficiency and personal-space terms change the meaning of an aggregate score", "robustness": "Held-out scenes and objects test service under environment variation", "resilience": "Episode termination and simulator resets do not establish autonomous recovery"}
+}

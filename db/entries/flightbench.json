@@ -1,0 +1,19 @@
+{
+ "id": "flightbench",
+ "name": "FlightBench",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/LRA.2025.3573167",
+ "cite": "",
+ "venue": "Fei Gao et al.; IEEE Robotics and Automation Letters; 2025-05-23",
+ "summary": "Open benchmark with code, documentation, eight tests across Forest, Maze and Multi-Waypoint scenarios, plus hardware-in-the-loop validation.",
+ "numbers": "10 independent runs per test with success-rate reporting and explicit crash failure.",
+ "domain": ["aerial_maritime"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["disturbance", "sensing", "robot", "environment"],
+ "measures": ["collisions", "recovery", "statistics", "time", "success"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (Crashing is a failure condition; obstacle/crash…)", "reliability": "explicit (10 independent runs per test with success-rate…)", "robustness": "explicit (Speed variation, randomized latency and difficult…)", "resilience": "absent (No autonomous recovery after a crash is measured.)"},
+ "why": {"safety": "Crashing is a failure condition; obstacle/crash outcomes are part of the benchmark.", "reliability": "10 independent runs per test with success-rate reporting and explicit crash failure.", "robustness": "Speed variation, randomized latency and difficult scenarios are deliberate perturbations.", "resilience": "No autonomous recovery after a crash is measured."}
+}

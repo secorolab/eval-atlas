@@ -1,0 +1,19 @@
+{
+ "id": "robust-saw",
+ "name": "Robust SaW benchmarking framework",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/IROS58592.2024.10802680",
+ "cite": "",
+ "venue": "Bart van Marum, Aayam Shrestha, Helei Duan, Pranay Dugar, Jeremy Dao, Alan Fern; IROS 2024, pp. 11256-11263; 2024-10-14",
+ "summary": "Low-cost impulse fixture applicable to any standing-and-walking controller, forces 79-214 N and durations 200-500 ms, five trials per impulse and Standing Fall Percentage; §III and §V.",
+ "numbers": "Low-cost impulse fixture applicable to any standing-and-walking controller, forces 79-214 N and durations 200-500 ms, five trials per impulse and Standing Fall Percentage; §III…",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "human", "task"],
+ "measures": ["recovery", "statistics", "time", "score", "cost"],
+ "criterion": "probabilistic",
+ "props": {"safety": "explicit (Fall events are intended outcomes.)", "reliability": "indirect (Repeated fall/no-fall outcomes bound reliability.)", "robustness": "explicit (Deliberate perturbations with measured sensitivity.)", "resilience": "absent (Avoidance is not post-failure restoration.)"},
+ "why": {"safety": "§V: success is no fall and 'Standing Fall Percentage' is reported after controlled impulses. Fall events are intended outcomes.", "reliability": "§III/§V use five trials per impulse and stop at first failure; no probabilistic target is set. Repeated fall/no-fall outcomes bound reliability.", "robustness": "§III-A and §V-A apply fixed-magnitude, fixed-duration force impulses and measure disturbance recovery. Deliberate perturbations with measured sensitivity.", "resilience": "Recovery after impulses is task success; no autonomous restoration after an identified failure is scored. Avoidance is not post-failure restoration."}
+}

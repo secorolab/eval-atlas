@@ -1,0 +1,19 @@
+{
+ "id": "nist-deformable-object-assembly",
+ "name": "NIST deformable-object assembly benchmarks",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.3389/frobt.2022.999348",
+ "cite": "",
+ "venue": "Kenneth Kimble, Justin Albrecht, Megan Zimmerman, Joe Falco; Frontiers in Robotics and AI 9:999348; 2022-11-21",
+ "summary": "§3 and §3.1 define four primary task boards plus competition boards, scoring metrics, repeatable fixed and random protocols, and human-time comparison.",
+ "numbers": "§3 and §5 define scoring and repeatability; no collision, constraint or unsafe-state measure is evaluated.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "human", "objects"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "time"],
+ "criterion": "soft",
+ "props": {"safety": "absent (No safety-related behaviour is scored.)", "reliability": "indirect (Repeated success/failure outcomes support bounded…)", "robustness": "explicit (Deliberate variation of operating conditions is…)", "resilience": "absent (No recovery outcome.)"},
+ "why": {"safety": "§3 and §5 define scoring and repeatability; no collision, constraint or unsafe-state measure is evaluated. No safety-related behaviour is scored.", "reliability": "§3/§3.1 define repeatable fixed/random protocols with N trials; §9 reports repeatable apparatus and scored outcomes. Repeated success/failure outcomes support bounded reliability.", "robustness": "§5 p.7 varies board and part positions, includes unknown part positions, CAD files and deformable components. Deliberate variation of operating conditions is applied and scored.", "resilience": "Time limits and per-part/subtask scoring are defined; no autonomous restoration after disruption is scored. No recovery outcome."}
+}

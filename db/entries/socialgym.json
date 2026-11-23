@@ -1,0 +1,19 @@
+{
+ "id": "socialgym",
+ "name": "SocialGym",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/iros47612.2022.9982021",
+ "cite": "",
+ "venue": "Jarrett Holtz et al.; IEEE IROS 2022; 2022-10",
+ "summary": "Gym-based scenario generator, human and environment simulation, benchmark scenarios, success/failure runs and multiple metrics; 100-trial evaluations are reported.",
+ "numbers": "Scenarios are repeated N_r times until success/failure and results report success rate over 100 trials.",
+ "domain": ["social_navigation", "service"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "human", "environment", "scenario"],
+ "measures": ["collisions", "recovery", "statistics", "time", "success"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (Metrics list includes human collision count and…)", "reliability": "indirect (Scenarios are repeated N_r times until…)", "robustness": "indirect (Randomly generated scenarios and environment…)", "resilience": "absent (No measured autonomous recovery after a collision…)"},
+ "why": {"safety": "Metrics list includes human collision count and static obstacle collision count, plus blame attribution.", "reliability": "Scenarios are repeated N_r times until success/failure and results report success rate over 100 trials.", "robustness": "Randomly generated scenarios and environment transfer experiments test the same navigation service under changed conditions.", "resilience": "No measured autonomous recovery after a collision or failure is defined."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "harp-bench",
+ "name": "HARP-Bench",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2611.11123",
+ "cite": "",
+ "venue": "Qinhong Zhou et al.; CoRL 2026 accepted paper 89; 2026",
+ "summary": "Sec. 3: '37 benchmark tasks organized around four human-present conditions', 'closed-loop avatar-driven evaluation', 'safety-aware metrics, and data-generation interfaces'; Sec. 4.1 defines a common evaluation protocol, seeds and metrics.",
+ "numbers": "Sec. 3.2: 'a robot-avatar collision makes the episode a failure'; 'Collision, the fraction of episodes with a robot-avatar collision ... Min. Dist. ... Violat.'; Table 3 reports all three.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "human", "objects"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "distance"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Unsafe contact and proximity are intended…)", "reliability": "indirect (Repeated success/failure outcomes support bounded…)", "robustness": "indirect (Same manipulation service evaluated under specified…)", "resilience": "indirect (Observations touch continued operation after…)"},
+ "why": {"safety": "Sec. 3.2: 'a robot-avatar collision makes the episode a failure'; 'Collision, the fraction of episodes with a robot-avatar collision ... Min. Dist. ... Violat.'; Table 3 reports all three. Unsafe contact and proximity are intended evaluation targets with explicit criteria.", "reliability": "Sec. 4.1: 'All policies are evaluated with closed-loop avatar events under the same task initialization and success criteria'; Table 3 reports success over 37 tasks. Repeated success/failure outcomes support bounded reliability.", "robustness": "Sec. 3.1: conditions 'Cueing', 'Contribution', 'Interruption', and 'Co-presence' 'capture changes to the goal, remaining subtasks, action availability or timing, and motion constraints'. Same manipulation service evaluated under specified changed human-activity conditions.", "resilience": "Sec. 4.2 failure analysis: 'fail to adapt when a human changes an object's state'; 'Manipulation/recovery' is a scored failure category. Observations touch continued operation after disruption but do not score autonomous restoration."}
+}

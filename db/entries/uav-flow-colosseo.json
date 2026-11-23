@@ -1,0 +1,19 @@
+{
+ "id": "uav-flow-colosseo",
+ "name": "UAV-Flow Colosseo",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.52202/085713-3391",
+ "cite": "",
+ "venue": "Xiangyu Wang, Donglin Yang, Yue Liao et al.; NeurIPS 2025 poster / proceedings; 2025",
+ "summary": "Real-world expert trajectory dataset, closed-loop simulator, deployment framework and 273-trajectory simulation test set.",
+ "numbers": "Success is defined from recorded predicted/reference trajectories over a 273-trajectory test set.",
+ "domain": ["aerial_maritime"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["robot", "task"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "time"],
+ "criterion": "soft",
+ "props": {"safety": "absent (No quantitative safety or collision outcome is…)", "reliability": "explicit (Success is defined from recorded…)", "robustness": "indirect (Real-world trajectories and varied outdoor…)", "resilience": "absent (No disruption followed by autonomous restoration is…)"},
+ "why": {"safety": "No quantitative safety or collision outcome is reported.", "reliability": "Success is defined from recorded predicted/reference trajectories over a 273-trajectory test set.", "robustness": "Real-world trajectories and varied outdoor conditions support changed-condition evaluation.", "resilience": "No disruption followed by autonomous restoration is scored."}
+}

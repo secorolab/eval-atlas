@@ -1,0 +1,19 @@
+{
+ "id": "robocup-at-work",
+ "name": "RoboCup@Work",
+ "kind": "competition",
+ "status": "in_paper",
+ "url": "https://doi.org/10.1007/978-3-319-18615-3_14",
+ "cite": "Kraetzschmar2015",
+ "venue": "RoboCup 2014: Robot World Cup XVIII, 2015",
+ "summary": "Mobile manipulation and transport. Protocol: Competition.",
+ "numbers": "Task success; penalties; completion time; in the 2016 draft rulebook, object loss -100, collision -50 and restart -200, with at most one restart.",
+ "domain": ["manipulation"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["objects", "task"],
+ "measures": ["success", "time", "cost"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (safety rules, collisions, object loss)", "reliability": "proxy (run scores)", "robustness": "indirect (objects and task variants)", "resilience": "absent (human restart)"},
+ "why": {"safety": "The 2016 draft rulebook requires robots neither to harm humans nor damage the environment, requires an emergency stop, and penalises object loss and robot-caused collisions; this is arena rule compliance, not a deployment safety case.", "reliability": "Run scores, penalties, time and occasional restarts describe performance, but are not a failure probability for one fixed system over defined exposure.", "robustness": "Objects, service areas, placements and task variants change the manipulation service across runs without a systematic within-run disturbance test.", "resilience": "Restarts are team/referee resets that zero the score and incur -200; the robot does not autonomously restore service."}
+}

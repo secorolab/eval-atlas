@@ -1,0 +1,19 @@
+{
+ "id": "neuronsgym",
+ "name": "NeuronsGym sim2real navigation benchmark / CoG RoboMaster sim2real challenge",
+ "kind": "challenge",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/tetci.2024.3488732",
+ "cite": "",
+ "venue": "Haoran Li et al.; IEEE Transactions on Emerging Topics in Computational Intelligence; 2024-11-11",
+ "summary": "Abstract: 'we build a new benchmark for navigation tasks under this platform by comparing the current mainstream sim2real methods, and hold the 2022 IEEE Conference on Games (CoG) RoboMaster sim2real challenge'; code is released.",
+ "numbers": "Abstract: benchmark compares 'mainstream sim2real methods' on navigation tasks.",
+ "domain": ["navigation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["weather", "robot", "scenario", "task"],
+ "measures": ["recovery", "statistics", "distance", "success"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (Safety is an intended evaluation target with an…)", "reliability": "indirect (Repeated navigation task outcomes support bounded…)", "robustness": "indirect (Same navigation service evaluated under changed sim…)", "resilience": "absent (Not present.)"},
+ "why": {"safety": "Abstract: 'in order to evaluate the safety of robot navigation, we propose a safety-weighted path length (SFPL)'. Safety is an intended evaluation target with an explicit path-based safety metric.", "reliability": "Abstract: benchmark compares 'mainstream sim2real methods' on navigation tasks. Repeated navigation task outcomes support bounded reliability.", "robustness": "Abstract: 'a simulation platform for training policy, and a physical system for studying sim2real problems'. Same navigation service evaluated under changed sim versus physical conditions.", "resilience": "No disruption followed by measured autonomous restoration of service. Not present."}
+}

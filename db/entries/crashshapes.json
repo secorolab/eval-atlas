@@ -1,0 +1,19 @@
+{
+ "id": "crashshapes",
+ "name": "CrashShapes / geometric red-teaming framework",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://proceedings.mlr.press/v305/goel25a.html",
+ "cite": "",
+ "venue": "Divyam Goel, Yufei Wang, Tiancheng Wu, Guixiu Qiao, Pavel Piliptchak, David Held, Zackory Erickson; CoRL 2025 / PMLR 305, 41-67; 2025-10-07",
+ "summary": "Reusable simulator-in-the-loop, constraint-aware mesh-deformation framework for probing manipulation-policy robustness through object-centric geometric perturbations; §§4-6, Appendices C-E and I.",
+ "numbers": "§6 reports manipulation success rates for multiple policies across generated shapes and real-robot validation.",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "objects", "task"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "time"],
+ "criterion": "soft",
+ "props": {"safety": "indirect (Safety-relevant physical failures support but are…)", "reliability": "indirect (Repeated success/failure outcomes bound reliability.)", "robustness": "explicit (Deliberate perturbations with measured sensitivity.)", "resilience": "proxy (Recovery is training-time rather than service…)"},
+ "why": {"safety": "Appendix D reports real-robot trials where perturbed objects cause failures/crashes; collisions or damage are not the primary scored construct. Safety-relevant physical failures support but are not the main target.", "reliability": "§6 reports manipulation success rates for multiple policies across generated shapes and real-robot validation. Repeated success/failure outcomes bound reliability.", "robustness": "§§4-6 apply object-centric geometric perturbations and report a real-robot success drop from 90% to 22.5%. Deliberate perturbations with measured sensitivity.", "resilience": "Blue-teaming fine-tuning recovers performance on CrashShapes after failures are found; this is post-hoc adaptation, not autonomous in-task restoration. Recovery is training-time rather than service restoration."}
+}

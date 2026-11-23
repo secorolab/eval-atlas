@@ -1,0 +1,19 @@
+{
+ "id": "robocup-at-home",
+ "name": "RoboCup@Home",
+ "kind": "competition",
+ "status": "in_paper",
+ "url": "https://doi.org/10.1609/aaai.v29i1.9350",
+ "cite": "Wachsmuth2015",
+ "venue": "Proceedings of the AAAI Conference on Artificial Intelligence, 2015",
+ "summary": "Domestic service. Protocol: Competition; annual rules.",
+ "numbers": "Task points; penalties; time limits; safety violations",
+ "domain": ["service"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["objects", "environment", "task", "human"],
+ "measures": ["time", "collisions", "cost", "score"],
+ "criterion": "hard",
+ "props": {"safety": "explicit", "reliability": "proxy", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "", "reliability": "", "robustness": "", "resilience": ""}
+}

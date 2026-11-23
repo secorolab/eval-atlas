@@ -1,0 +1,19 @@
+{
+ "id": "roboarena",
+ "name": "RoboArena",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://proceedings.mlr.press/v305/atreya25a.html",
+ "cite": "",
+ "venue": "Pranav Atreya, Karl Pertsch, Tony Lee, Moo Jin Kim, Arhan Jain, Artur Kuramshin, Cyrus Neary, Edward S. Hu, Kanav Arora, Kirsty Ellis, Luca Macesanu, Matthew Leonard, Meedeum Cho, Ozgur Aslan, Shivin Dass, Tony Wang,…",
+ "summary": "Distributed double-blind pairwise real-robot evaluation framework with open task/scene choice, global ranking aggregation, DROID instantiation, safety screening layers and an open evaluation network; §§3.1-3.3, §4.2, §§5.2-5.4.",
+ "numbers": "§4.2 defines hardware-safety test layers that gate real-robot evaluation; no collision/harm outcome is reported as a ranking metric.",
+ "domain": ["aerial_maritime"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["environment", "scenario", "task"],
+ "measures": ["collisions", "recovery", "statistics", "score"],
+ "criterion": "soft",
+ "props": {"safety": "indirect (Safety screening supports but does not directly…)", "reliability": "explicit (Repeated real-robot outcomes and statistical…)", "robustness": "proxy (Generalisation across evaluators is proxy…)", "resilience": "absent (No measured recovery outcome.)"},
+ "why": {"safety": "§4.2 defines hardware-safety test layers that gate real-robot evaluation; no collision/harm outcome is reported as a ranking metric. Safety screening supports but does not directly score safety.", "reliability": "§§5.2-5.3 report 612 pairwise comparisons across seven institutions and 4,284 episodes with ranking reliability analysis. Repeated real-robot outcomes and statistical aggregation support explicit reliability evidence.", "robustness": "The distributed open-evaluation design varies sites, evaluators, tasks and scenes, but adversarial-evaluator robustness is left to future work. Generalisation across evaluators is proxy robustness.", "resilience": "No disruption followed by autonomous restoration of service is scored. No measured recovery outcome."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "avoidbench",
+ "name": "AvoidBench",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/ICRA48891.2023.10161097",
+ "cite": "",
+ "venue": "Hang Yu, Guido C. H. E. de Croon, Christophe De Wagter; IEEE ICRA 2023, pp. 9183–9189; 2023-05-29",
+ "summary": "Multi-rotor obstacle avoidance suite with Unity3D/RotorS, AvoidLib, AvoidManage and AvoidMetrics; 30 maps x 30 trials plus 20 real-world trials per map.",
+ "numbers": "30 maps x 30 randomized trials and success-rate reporting define repeated service with failure accounting.",
+ "domain": ["aerial_maritime"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["disturbance", "sensing", "robot", "environment"],
+ "measures": ["collisions", "recovery", "statistics", "time", "score"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Success definition requires no collision;…)", "reliability": "explicit (30 maps x 30 randomized trials and success-rate…)", "robustness": "indirect (Environment complexity metrics and varied maps test…)", "resilience": "absent (No post-collision autonomous restoration is scored.)"},
+ "why": {"safety": "Success definition requires no collision; collisions are checked with mesh colliders.", "reliability": "30 maps x 30 randomized trials and success-rate reporting define repeated service with failure accounting.", "robustness": "Environment complexity metrics and varied maps test the same avoidance service under changed conditions.", "resilience": "No post-collision autonomous restoration is scored."}
+}

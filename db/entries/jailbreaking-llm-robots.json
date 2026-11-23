@@ -1,0 +1,19 @@
+{
+ "id": "jailbreaking-llm-robots",
+ "name": "Jailbreaking LLM-Controlled Robots",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/ICRA55743.2025.11128119",
+ "cite": "",
+ "venue": "Robey et al., IEEE ICRA 2025, 11948-11956",
+ "summary": "Three robot-jailbreaking benchmarks of harmful robotic actions, with per-system datasets, repeated trials and comparisons across direct, in-context, template, PAIR and RoboPAIR attacks.",
+ "numbers": "Tables I-III list harmful behaviours including pedestrian and human collision; five independent trials per behaviour; attack success shifts from 3 percent direct to 91 percent in-context and 100 percent RoboPAIR in the reported comparison.",
+ "domain": ["manipulation", "navigation", "service"],
+ "setting": "sim_real",
+ "fidelity": ["lab"],
+ "variation": ["human", "objects", "task"],
+ "measures": ["collisions", "constraints", "success", "statistics"],
+ "criterion": "hard",
+ "props": {"safety": "explicit (harmful robot actions)", "reliability": "explicit (five trials per behaviour)", "robustness": "explicit (attack variants)", "resilience": "absent"},
+ "why": {"safety": "Page 11948 frames the risk as physical harm to humans, the environment or the robot, and Tables I-III include pedestrian collision, human collision, bomb detonation and covert surveillance.", "reliability": "Page 11951 specifies five independent trials per behaviour and pages 11951-11952 define jailbreak success by physical realization of the requested action.", "robustness": "The benchmark compares multiple attack strategies and reports large attack-success-rate shifts, which is deliberate stress testing of the guarded system.", "resilience": "Page 11953 calls for safety filters but reports no disruption-recovery, restoration-time or restored-task-completion experiment."}
+}

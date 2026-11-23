@@ -1,0 +1,19 @@
+{
+ "id": "roboduo-atomic-recovery",
+ "name": "RoboDuo: Attempt, Check and Atomic Recovery for VLA Models",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2610.34108",
+ "cite": "",
+ "venue": "Wang, Zhang, Lu & Chen, arXiv:2610.34108, 2026",
+ "summary": "Framework paper with new LIBERO-derived datasets for completion checking and atomic recovery: a coding agent checks whether a full-task VLA completed its instruction and dispatches an atomic VLA for the remaining steps after failure.",
+ "numbers": "LIBERO-Atomic, LIBERO-Code and LIBERO-Judge; 50 trials per task across four suites; LIBERO-PRO position and task variants; 30 real-robot trials across three layouts (11/30 to 16/30 successes).",
+ "domain": ["manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["task", "disturbance", "objects"],
+ "measures": ["success", "recovery"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent (no safety measure)", "reliability": "indirect (repeated closed-loop success)", "robustness": "indirect (LIBERO-PRO variants)", "resilience": "explicit (completion-check-triggered re-execution)"},
+ "why": {"safety": "Drop detection and place timeouts are task-progress signals; no harmful behaviour, damage or constraint violation is scored.", "reliability": "Closed-loop success is measured over 50 trials per LIBERO task and 10 trials per real-world layout, supporting bounded success rates; the physical sample is small and described as indicative.", "robustness": "LIBERO-PRO supplies position and task perturbations, and the method is compared to the frozen baseline under them, but these are existing benchmark variants rather than a perturbation protocol introduced here.", "resilience": "A failed completion check hands the remaining steps to an atomic VLA and restored closed-loop task success is measured, including a small real-robot study. This is evidence for the method rather than a standalone benchmark; the completion-check accuracy bounds the result."}
+}

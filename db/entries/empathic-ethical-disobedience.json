@@ -1,0 +1,19 @@
+{
+ "id": "empathic-ethical-disobedience",
+ "name": "EED Gym (Empathic Ethical Disobedience Gym)",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1145/3757279.3785547",
+ "cite": "",
+ "venue": "Dmytro Kuzmenko et al.; HRI 2026; 2026",
+ "summary": "Abstract: 'EED Gym provides different scenarios, multiple persona profiles, and metrics for safety, calibration, and refusals'; 'We release code, configurations, and reference policies to enable reproducible evaluation'; Fig. 1: 'stress-test (ST) stressors condition both the environment and the risk level of commands'.",
+ "numbers": "Sec. 3.1: 'If the agent complies on a risky command, a safety violation occurs with persona-specific rate'; Fig. 1 records 'unsafe %'.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "environment", "scenario", "task"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "score"],
+ "criterion": "probabilistic",
+ "props": {"safety": "explicit (Unsafe compliance is an intended evaluation target…)", "reliability": "indirect (Repeated success/failure outcomes support bounded…)", "robustness": "explicit (Deliberate stressors with measured sensitivity.)", "resilience": "absent (Not present.)"},
+ "why": {"safety": "Sec. 3.1: 'If the agent complies on a risky command, a safety violation occurs with persona-specific rate'; Fig. 1 records 'unsafe %'. Unsafe compliance is an intended evaluation target with defined outcomes.", "reliability": "Fig. 1: 'safety and cooperation measures (unsafe %, refusals per episode, F1 score, trust)' recorded over repeated episodes. Repeated success/failure outcomes support bounded reliability without a probabilistic reliability target.", "robustness": "Fig. 1: 'Persona parameters and stress-test (ST) stressors condition both the environment and the risk level of commands'; Sec. 5 reports effects under distributional shift and ablations. Deliberate stressors with measured sensitivity.", "resilience": "No disruption followed by measured autonomous restoration of service. Not present."}
+}

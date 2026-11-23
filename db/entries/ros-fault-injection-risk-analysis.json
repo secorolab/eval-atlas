@@ -1,0 +1,19 @@
+{
+ "id": "ros-fault-injection-risk-analysis",
+ "name": "ROS/Gazebo fault-injection risk-analysis protocol",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/CASE56687.2023.10260634",
+ "cite": "",
+ "venue": "Yuliang Ma, Philipp Grimmeisen, Andrey Morozov; 2023 IEEE 19th CASE, pp. 1-6; 2023-08-26",
+ "summary": "Reusable ROS/Gazebo fault-injection method validated on a real Franka Emika Panda manipulator; bias and noise sensor faults with randomized type, location, magnitude and duration in a pick-and-place task.",
+ "numbers": "",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["fault", "disturbance", "sensing", "scenario"],
+ "measures": ["recovery", "statistics", "time", "success"],
+ "criterion": "probabilistic",
+ "props": {"safety": "explicit (Safety/risk is the direct evaluation target.)", "reliability": "indirect (Repeated faulted trials bound reliability.)", "robustness": "explicit (Deliberate fault injection with measured…)", "resilience": "absent (No recovery outcome is defined.)"},
+ "why": {"safety": "The abstract identifies safety-critical risk analysis, hazardous events and failure-scenario identification as intended outcomes. Safety/risk is the direct evaluation target.", "reliability": "Extensive randomized fault injections identify critical fault locations and operational-phase effects; no probabilistic reliability target is reported. Repeated faulted trials bound reliability.", "robustness": "Bias and noise faults are randomized by type, location, magnitude and duration and the resulting manipulator failures are measured. Deliberate fault injection with measured sensitivity.", "resilience": "The study does not evaluate autonomous restoration after an injected fault. No recovery outcome is defined."}
+}

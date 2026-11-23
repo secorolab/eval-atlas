@@ -1,0 +1,19 @@
+{
+ "id": "hunavsim",
+ "name": "HuNavSim",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/lra.2023.3316072",
+ "cite": "",
+ "venue": "Noé Pérez-Higueras, Roberto Otero et al.; IEEE Robotics and Automation Letters 8(11), 7130–7137; 2023-11",
+ "summary": "ROS 2/Gazebo simulator, passing and crossing scenarios, individual human navigation behaviours and a published metric set.",
+ "numbers": "§V-C: trajectories were repeated 10 times per planner with averaged metrics.",
+ "domain": ["social_navigation", "service"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["human", "scenario", "task"],
+ "measures": ["recovery", "statistics", "time", "score"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Metrics include min_dist_to_people,…)", "reliability": "indirect (§V-C: trajectories were repeated 10 times per…)", "robustness": "indirect (Different navigation behaviours and…)", "resilience": "absent (No disruption followed by autonomous service…)"},
+ "why": {"safety": "Metrics include min_dist_to_people, intimate_space_intrusions and personal_space_intrusions; the paper says evaluation requires assessment of safety and comfort.", "reliability": "§V-C: trajectories were repeated 10 times per planner with averaged metrics.", "robustness": "Different navigation behaviours and passing/crossing scenarios are specified changed conditions; sensitivity is measured through the same metrics.", "resilience": "No disruption followed by autonomous service restoration is scored."}
+}

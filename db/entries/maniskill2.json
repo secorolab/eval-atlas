@@ -1,0 +1,19 @@
+{
+ "id": "maniskill2",
+ "name": "ManiSkill2",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://arxiv.org/abs/2302.04659",
+ "cite": "Gu2023ManiSkill2",
+ "venue": "International Conference on Learning Representations, 2023",
+ "summary": "Stationary and mobile manipulation of rigid and soft objects. Protocol: Simulation; task-specific trials on seen and held-out assets.",
+ "numbers": "Task success rate across task families and asset splits",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["objects", "task"],
+ "measures": ["success"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "I originally treated spillage and stability as safety proxies. They constrain task quality, but the paper does not thereby establish injury or damage assessment. This connection was assumed too readily", "reliability": "Repeated task trials with explicit success predicates support bounded-task reliability. A mean over heterogeneous tasks limits interpretation, but does not erase those underlying observations", "robustness": "Held-out geometry and specified dynamics variation provide evidence about performance across those operating conditions. Coverage differs by task", "resilience": "Particle loss, instability, or task failure is not accompanied by a distinct recovery measure"}
+}

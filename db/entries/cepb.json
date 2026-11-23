@@ -1,0 +1,19 @@
+{
+ "id": "cepb",
+ "name": "Cluttered Environment Picking Benchmark (CEPB)",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/MRA.2023.3310861",
+ "cite": "",
+ "venue": "Salvatore D’Avella, Matteo Bianchi, Ashok M. Sundaram, Carlo Alberto Avizzano, Máximo A. Roa, Paolo Tripicchio; IEEE Robotics & Automation Magazine; 2023-10-04",
+ "summary": "Published site, datasets, component and system leaderboards, staged protocols, submission and video validation.",
+ "numbers": "Guidelines p.7 define repetitions and intervention rules; no collision, clearance or unsafe-state measure is scored.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "sensing", "objects", "environment"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "interventions"],
+ "criterion": "soft",
+ "props": {"safety": "absent (No safety-related behaviour is measured.)", "reliability": "indirect (Repeated task outcomes support bounded reliability.)", "robustness": "indirect (Same task under specified changed conditions.)", "resilience": "indirect (Failure handling touches continued operation…)"},
+ "why": {"safety": "Guidelines p.7 define repetitions and intervention rules; no collision, clearance or unsafe-state measure is scored. No safety-related behaviour is measured.", "reliability": "Guidelines p.7 require at least three consecutive repetitions without external intervention after motion starts; p.14 defines leaderboard/video validation. Repeated task outcomes support bounded reliability.", "robustness": "Guidelines pp.7–8 define staged protocols and randomized clutter; p.10 defines clutter-difficulty scoring. Same task under specified changed conditions.", "resilience": "Guidelines p.8 log failure causes, prohibit reintroducing dropped objects, and use a 10-attempt block rule; no recovery score is defined. Failure handling touches continued operation without scoring restoration."}
+}

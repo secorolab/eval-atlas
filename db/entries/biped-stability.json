@@ -1,0 +1,19 @@
+{
+ "id": "biped-stability",
+ "name": "Benchmarking Standing Stability for Bipedal Robots",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/access.2025.3529191",
+ "cite": "",
+ "venue": "Castano et al., IEEE Access 13, 13300-13311, 2025",
+ "summary": "A standardized standing-stability benchmark for bipedal robots, with defined perturbation conditions and metrics for comparing controllers and platforms.",
+ "numbers": "149 physical experiments (83 falls, 64 non-falls); mean fall-producing peak force 37.6 N and linear momentum 6.53 Ns; 100 Hz sampling.",
+ "domain": ["control"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["disturbance", "robot"],
+ "measures": ["success", "statistics"],
+ "criterion": "hard",
+ "props": {"safety": "indirect (falls)", "reliability": "indirect (fall/no-fall trials)", "robustness": "explicit (impulse thresholds)", "resilience": "absent (limit test, not recovery)"},
+ "why": {"safety": "Falls at the stability limit are scored, but damage, injury and hazards are not; patient safety is future work.", "reliability": "Repeated, manually applied impulses give fall/no-fall outcomes under a defined limit test, but selection around the boundary weakens a deployment estimate.", "robustness": "Impulse amplitude/duration, foot design and balancing strategy are varied to locate the stability boundary.", "resilience": "The controller may step to avoid a fall, but the protocol scores the maximum tolerable disturbance rather than restoration after failure."}
+}

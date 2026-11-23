@@ -1,0 +1,19 @@
+{
+ "id": "adversarial-scenario-safety-testing",
+ "name": "Adversarial scenario-based safety testing framework",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/TRO.2023.3267020",
+ "cite": "",
+ "venue": "Bowen Weng, Guillermo A. Castillo, Wei Zhang, Ayonga Hereid; IEEE Transactions on Robotics 39(4), 3299-3318; 2023-05-04",
+ "summary": "Reusable black-box scenario-sampling comparison framework with 1000 sampled 10 s scenarios, 0.5 Hz forces and fall-over as failure; §V-A and Appendix.",
+ "numbers": "1000 uniformly sampled scenarios yield 17% versus 10% failure rates.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "scenario"],
+ "measures": ["recovery", "statistics", "success"],
+ "criterion": "probabilistic",
+ "props": {"safety": "explicit (Falls are intended safety outcomes.)", "reliability": "indirect (Repeated adversarial trials bound reliability.)", "robustness": "explicit (Deliberate adversarial conditions with measured…)", "resilience": "absent (Failure is terminal.)"},
+ "why": {"safety": "§V-A defines fall-over as the failure event for Cassie under periodic lateral and sagittal pushes. Falls are intended safety outcomes.", "reliability": "1000 uniformly sampled scenarios yield 17% versus 10% failure rates. Repeated adversarial trials bound reliability.", "robustness": "Forces Fx in -40...40 N and Fy in -20...20 N are sampled at 0.5 Hz across 10 s scenarios. Deliberate adversarial conditions with measured sensitivity.", "resilience": "No autonomous restoration after fall-over is measured. Failure is terminal."}
+}

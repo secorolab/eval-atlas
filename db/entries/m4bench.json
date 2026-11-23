@@ -1,0 +1,19 @@
+{
+ "id": "m4bench",
+ "name": "M4Bench",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.3389/frobt.2025.1528754",
+ "cite": "",
+ "venue": "Akito Yoshida et al.; Frontiers in Robotics and AI 12; 2025-09-25",
+ "summary": "Open-source web interface with mouse, keyboard, gamepad, eye tracker, EMG/EEG inputs; standardized task and HRI metrics; n=50 user study.",
+ "numbers": "Task completion time, command selection time and error rate are reported with repeated-measures statistics over 50 participants.",
+ "domain": ["service"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["weather", "human", "robot", "task"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "time"],
+ "criterion": "soft",
+ "props": {"safety": "absent (No collision, harm, constraint or unsafe-state…)", "reliability": "indirect (Task completion time, command selection time and…)", "robustness": "indirect (Single/multi-user, single/multi-robot and five…)", "resilience": "absent (No disruption followed by autonomous restoration is…)"},
+ "why": {"safety": "No collision, harm, constraint or unsafe-state outcome is measured.", "reliability": "Task completion time, command selection time and error rate are reported with repeated-measures statistics over 50 participants.", "robustness": "Single/multi-user, single/multi-robot and five input-device conditions are varied with the same pick-and-place task.", "resilience": "No disruption followed by autonomous restoration is scored."}
+}

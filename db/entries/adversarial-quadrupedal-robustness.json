@@ -1,0 +1,19 @@
+{
+ "id": "adversarial-quadrupedal-robustness",
+ "name": "Sequential adversarial robustness assessment",
+ "kind": "benchmark",
+ "status": "borderline",
+ "url": "https://doi.org/10.15607/RSS.2024.XX.057",
+ "cite": "",
+ "venue": "Fan Shi, Chong Zhang, Takahiro Miki, Joonho Lee, Marco Hutter, Stelian Coros; RSS 2024; 2024-07-15",
+ "summary": "MANUAL REVIEW — proxy-only dependability evidence. Assessment procedure over observation, command and perturbation spaces; forces up to 100 N per axis for 0.2 s, varied outdoor terrains and 1000 baseline trials; §V.",
+ "numbers": "§V reports destabilisation and a real robot losing balance under 3 degree orientation-error attacks, with early stop before hardware damage.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "environment", "task"],
+ "measures": ["collisions", "recovery", "statistics", "success"],
+ "criterion": "unspecified",
+ "props": {"safety": "proxy (Safety is inferred from destabilisation risk.)", "reliability": "proxy (Repeated attacks are related to reliability with…)", "robustness": "proxy (Robustness evidence is tied to an assessment method.)", "resilience": "absent (No recovery outcome.)"},
+ "why": {"safety": "§V reports destabilisation and a real robot losing balance under 3 degree orientation-error attacks, with early stop before hardware damage. Safety is inferred from destabilisation risk.", "reliability": "1000 baseline trials report destabilisation frequency, but no service/failure model is defined. Repeated attacks are related to reliability with assumptions.", "robustness": "Adversarial sequences are perturbations, but no reusable benchmark release was verified. Robustness evidence is tied to an assessment method.", "resilience": "Robustification is post-hoc finetuning, not autonomous restoration after failure. No recovery outcome."}
+}

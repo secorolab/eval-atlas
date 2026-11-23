@@ -1,0 +1,19 @@
+{
+ "id": "continual-world",
+ "name": "Continual World (CW10/CW20)",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/ef8446f35513a8d6aa2308357a268a7e-Abstract.html",
+ "cite": "",
+ "venue": "Maciej Wołczyk, Michał Zając, Razvan Pascanu, Łukasz Kuciński, Piotr Miłoś; NeurIPS 2021 Datasets and Benchmarks Track; 2021-12-06",
+ "summary": "Defines ordered manipulation-task sequences, metrics (average performance, forward transfer, forgetting), fixed training budget, randomized initial conditions, open-source code and recommended CW20 final evaluation.",
+ "numbers": "§4.2 uses a binary success metric based on object-to-goal distance; no collision, constraint or unsafe-state measure is defined.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["fault", "disturbance", "weather", "objects"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "distance"],
+ "criterion": "probabilistic",
+ "props": {"safety": "absent (Task completion does not establish safety.)", "reliability": "indirect (Repeated success/failure outcomes support bounded…)", "robustness": "proxy (Task transfer is related to robustness but is not a…)", "resilience": "absent (No recovery outcome is measured.)"},
+ "why": {"safety": "§4.2 uses a binary success metric based on object-to-goal distance; no collision, constraint or unsafe-state measure is defined. Task completion does not establish safety.", "reliability": "§4.1: performance is 'the average success rate of achieving a goal ... using randomized initial conditions and stochastic policies'; §4.3 recommends 20 seeds and reports confidence intervals. Repeated success/failure outcomes support bounded reliability over the defined tasks.", "robustness": "§§4.1–4.3 measure forward transfer and forgetting across changed tasks; no deliberate perturbation, fault or degradation test is applied. Task transfer is related to robustness but is not a perturbation test.", "resilience": "Forgetting measures performance loss over a task sequence; no disruption followed by autonomous restoration of task service is scored. No recovery outcome is measured."}
+}

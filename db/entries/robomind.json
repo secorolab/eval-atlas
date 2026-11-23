@@ -1,0 +1,19 @@
+{
+ "id": "robomind",
+ "name": "RoboMIND multi-embodiment manipulation benchmark with Isaac Sim digital twin",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.15607/rss.2025.xxi.152",
+ "cite": "",
+ "venue": "Kun Lun Wu et al.; RSS 2025; 2025-06-21",
+ "summary": "Abstract: 'a digital twin environment in the Isaac Sim simulator, replicating the real-world tasks and assets, which facilitates the low-cost collection of additional training data and enables efficient evaluation'; 'standardized protocol'; experiments compare imitation-learning methods and VLA models over 479 tasks.",
+ "numbers": "Abstract: 'VLA models achieved high manipulation success rates' across 479 tasks and four embodiments.",
+ "domain": ["control"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["disturbance", "weather", "robot", "environment"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "time"],
+ "criterion": "hard",
+ "props": {"safety": "absent (No safety-related behaviour is scored.)", "reliability": "indirect (Repeated success/failure outcomes support bounded…)", "robustness": "proxy (Generalisation is related to robustness but is not…)", "resilience": "absent (Not present as a protocol measure.)"},
+ "why": {"safety": "Failure demonstrations are training data; no collisions, constraints or unsafe-state criterion is used as an evaluation measure. No safety-related behaviour is scored.", "reliability": "Abstract: 'VLA models achieved high manipulation success rates' across 479 tasks and four embodiments. Repeated success/failure outcomes support bounded reliability; no defined failure-event target.", "robustness": "Abstract: 'demonstrated strong generalization capabilities' across tasks and embodiments. Generalisation is related to robustness but is not a perturbation test.", "resilience": "5k failure demonstrations support training-time correction but no disruption followed by measured autonomous restoration is scored in the evaluation. Not present as a protocol measure."}
+}

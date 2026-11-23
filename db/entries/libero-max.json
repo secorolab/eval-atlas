@@ -1,0 +1,19 @@
+{
+ "id": "libero-max",
+ "name": "LIBERO-MAX: Do Robot Policies Adapt When the World Changes?",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2609.36518",
+ "cite": "",
+ "venue": "Zhang et al., arXiv:2609.36518, 2026",
+ "summary": "Paired simulation benchmark for mid-task changes: each case compares execution with and without a change to geometry, observations, appearance, clutter or paths while holding task, initial state, policy seed and pre-event actions fixed.",
+ "numbers": "8,000 paired cases; eight change types; 14 policies; 11.0-25.7 percentage-point success loss; 20.8-56.1% of Base successes lost after the event; paired bootstrap intervals and McNemar tests.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["environment", "objects", "sensing", "disturbance"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent (validity screening only)", "reliability": "indirect (8,000 paired success rates)", "robustness": "explicit (mid-task changes with paired controls)", "resilience": "absent (continuation, not restoration)"},
+ "why": {"safety": "Collision and support checks are used to screen valid geometry changes, and the paper states that its exposure measures do not measure physical safety; no violation outcome is scored.", "reliability": "Binary success is measured over a fixed set of 8,000 paired cases with statistical intervals, supporting bounded task success rather than a deployment failure rate.", "robustness": "Eight mid-execution change types are applied after a frozen action prefix, with Base/Dynamic pairs, trigger coverage and conditional regression isolating sensitivity to the change.", "resilience": "The protocol measures continued task completion after a change. The sensor-corruption experiment restores corrupted images, not robot service after a failure, so there is no disruption-plus-restoration measure."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "nano-drone-racing",
+ "name": "A Sim-to-Real Deep Learning-Based Framework for Autonomous Nano-Drone Racing",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/LRA.2024.3349814",
+ "cite": "",
+ "venue": "Lorenzo Lamberti, Elia Cereda, Gabriele Abbate et al.; IEEE Robotics and Automation Letters 9(2); 2024-01-04",
+ "summary": "IMAV 2022 Nanocopter AI Challenge with fixed Crazyflie platform, scoring rule, two five-minute runs per team and documented difficulty levels.",
+ "numbers": "IMAV 2022 Nanocopter AI Challenge with fixed Crazyflie platform, scoring rule, two five-minute runs per team and documented difficulty levels.",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["robot", "environment", "scenario", "task"],
+ "measures": ["collisions", "recovery", "statistics", "time", "distance"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Crashing is a scored interruption with continuing…)", "reliability": "indirect (Two five-minute runs per team and reported crashes…)", "robustness": "explicit (Difficulty multipliers cover static gates, static…)", "resilience": "absent (Rebooting is manual and time-penalized, not…)"},
+ "why": {"safety": "Crashing is a scored interruption with continuing time penalty; static and dynamic obstacles are part of difficulty levels.", "reliability": "Two five-minute runs per team and reported crashes support bounded repeated performance.", "robustness": "Difficulty multipliers cover static gates, static obstacles, dynamic obstacles and onboard computation.", "resilience": "Rebooting is manual and time-penalized, not autonomous restoration."}
+}

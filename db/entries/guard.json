@@ -1,0 +1,19 @@
+{
+ "id": "guard",
+ "name": "GUARD",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://openreview.net/forum?id=kZFKwApeQO",
+ "cite": "",
+ "venue": "Weiye Zhao, Yifan Sun, Feihan Li, Rui Chen, Ruixuan Liu, Tianhao Wei, Changliu Liu; Transactions on Machine Learning Research, 03/2024; 2024-03",
+ "summary": "Generalized Unified SAfe RL Development benchmark with 11 agents, seven task types, eight safety-constraint specifications and eight Safe-RL algorithms; includes Arm3, Arm6, Drone and Humanoid robot agents; §§4-6, Appendix C.",
+ "numbers": "§§5.1-5.3 define robot tasks and safety-constraint specifications; cost/violation reporting makes constraint satisfaction an intended target.",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "human", "robot"],
+ "measures": ["constraints", "recovery", "statistics", "score", "cost"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Safety constraints are first-class benchmark…)", "reliability": "indirect (Repeated constrained-task outcomes bound…)", "robustness": "indirect (Same service is evaluated under specified changed…)", "resilience": "proxy (Shielding is related to continued safe operation,…)"},
+ "why": {"safety": "§§5.1-5.3 define robot tasks and safety-constraint specifications; cost/violation reporting makes constraint satisfaction an intended target. Safety constraints are first-class benchmark criteria.", "reliability": "§6 compares algorithms across agents and tasks with repeated episodes; no deployment reliability target is given. Repeated constrained-task outcomes bound reliability.", "robustness": "§6.2 and Appendix C vary constraint difficulty and task complexity with the same agents. Same service is evaluated under specified changed conditions.", "resilience": "Safety layers/shields intervene before violations, but restoration after a failure is not separately scored. Shielding is related to continued safe operation, not measured recovery."}
+}

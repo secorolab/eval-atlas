@@ -1,0 +1,19 @@
+{
+ "id": "simpler",
+ "name": "SIMPLER",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://proceedings.mlr.press/v270/li25c.html",
+ "cite": "Li2025SIMPLER",
+ "venue": "Proceedings of The 8th Conference on Robot Learning, 2025",
+ "summary": "Generalist robot manipulation policies. Protocol: Simulation with real-world validation.",
+ "numbers": "Task success rate; success degradation under distribution shifts; sim-real agreement",
+ "domain": ["manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["sensing", "disturbance"],
+ "measures": ["success"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "explicit", "resilience": "absent"},
+ "why": {"safety": "Agreement in task success does not establish agreement in damage, collision, or human-safety outcomes", "reliability": "Repeated success/failure trials for a fixed policy provide bounded-task evidence. Sim–real agreement is separately evidence about the evaluation method, not itself robot reliability", "robustness": "Deliberate condition changes and measurement of policy sensitivity directly address robustness. No universal degradation threshold is needed for this classification", "resilience": "Performance under a changed condition does not establish recovery following a failure"}
+}

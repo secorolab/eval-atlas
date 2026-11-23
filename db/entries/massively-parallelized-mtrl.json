@@ -1,0 +1,19 @@
+{
+ "id": "massively-parallelized-mtrl",
+ "name": "Massively parallelized MTRL benchmark (Meta-World MT10/MT50 and Parkour)",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://rlj.cs.umass.edu/2025/papers/Paper140.html",
+ "cite": "",
+ "venue": "Joshi, Viraj et al.; Reinforcement Learning Journal (RLC 2025), Paper 140; 2025",
+ "summary": "Sec. 3: 'We re-implement a suite of algorithms and MTRL approaches ... providing a unified benchmark'; Sec. 3.1 defines MT10/MT50 and MT10-rand/MT50-rand with 'pre-defined success criterion'; Sec. 3.2 defines terrain variations, difficulty mapping and '200 terrains ... 10 independent runs'.",
+ "numbers": "Appendix B.1 defines success by object-goal distance; no collisions, constraints or unsafe states are scored.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "objects", "environment"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "distance"],
+ "criterion": "probabilistic",
+ "props": {"safety": "absent (No safety-related behaviour is measured.)", "reliability": "indirect (Repeated success/failure outcomes across seeds…)", "robustness": "indirect (Identified changed conditions with measured…)", "resilience": "absent (Not present.)"},
+ "why": {"safety": "Appendix B.1 defines success by object-goal distance; no collisions, constraints or unsafe states are scored. No safety-related behaviour is measured.", "reliability": "Table 1: 'average success rate and standard deviation ... over 10 seeds'; Fig. 4 reports 95% bootstrapped CIs of average success rate. Repeated success/failure outcomes across seeds support bounded reliability.", "robustness": "Sec. 3.1: 'When each environment has its parametric parameters randomly varied every reset, the evaluation is referred to as MT10-rand and MT50-rand'. Identified changed conditions with measured success-rate sensitivity, not a disturbance during execution.", "resilience": "No disruption followed by measured autonomous restoration of service. Not present."}
+}

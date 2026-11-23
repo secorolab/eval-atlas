@@ -1,0 +1,19 @@
+{
+ "id": "maniguard",
+ "name": "ManiGuard: Specification-Grounded Safety Evaluation of Robotic Manipulation",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2608.17386",
+ "cite": "",
+ "venue": "Peng et al., arXiv:2608.17386, 2026",
+ "summary": "Safety benchmark and data suite with specifications independent of task success: locked contact-rich household tasks under fixed-specification perturbations, runtime LTLf monitors over physics-grounded predicates, evaluated in simulation and on a physical Franka.",
+ "numbers": "200 base tasks in six families; 1,000 scenarios under one in-distribution and four out-of-distribution perturbations; 8,000 annotated demonstrations; 3,000 rollouts per policy; 6-21% of successful rollouts violate safety.",
+ "domain": ["manipulation", "service"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["task", "objects", "environment", "disturbance"],
+ "measures": ["constraints", "success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (LTLf monitors, safety independent of success)", "reliability": "indirect (3,000 rollouts per policy)", "robustness": "explicit (four single-axis OOD shifts)", "resilience": "absent (monitor never intervenes)"},
+ "why": {"safety": "Per-task LTLf specifications are checked by physics-grounded runtime monitors, with safe-success as the headline metric and unsafe successes reported separately; the physical Franka results support the simulation findings.", "reliability": "Each policy is evaluated over 1,000 scenarios with three sampling seeds, giving repeated task and safe-success outcomes for fixed policies rather than deployment failure rates.", "robustness": "Target appearance, instruction, object location and background are perturbed one axis at a time while the safety specification is held fixed, and safe-success degradation is measured.", "resilience": "The monitor observes and never intervenes and execution continues after a violation, so no autonomous restoration of service is scored."}
+}

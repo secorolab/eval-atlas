@@ -1,0 +1,19 @@
+{
+ "id": "east-fault-injection",
+ "name": "EAST: Embodied AI Safety Testing via Systematic Fault Injection in Digital Twins",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2610.34358",
+ "cite": "",
+ "venue": "Tian et al., arXiv:2610.34358, 2026",
+ "summary": "Digital-twin safety-testing framework that turns documented hazards into fault-injection tests over perception, instructions, environments, actions and timing, with simulator-state evidence and replayable traces.",
+ "numbers": "Six RoboTwin tasks; two policy architectures; eight fault operators; 74 admissible task-policy-operator identities; 63 with valid evidence; 82 valid executions completed the task despite a safety violation.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["fault", "sensing", "environment", "task"],
+ "measures": ["constraints", "success"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (safety specifications and violations)", "reliability": "indirect (task outcomes under faults)", "robustness": "explicit (eight fault operators)", "resilience": "absent (no restoration measure)"},
+ "why": {"safety": "Safety obligations are converted into executable tests and safety violations are assessed by predicates independently of task completion; the 82 unsafe successes are the headline result.", "reliability": "Repeated task executions under matched budgets report task outcomes, but the accounting is for test validity and safety exposure, not failure rates of a defined service.", "robustness": "Eight operators inject faults across perception, instructions, environments, actions and timing, with applicability and runtime-realization checks and comparison to clean and domain-randomized conditions.", "resilience": "A defended outcome can include stopping or correcting, but no disruption-then-restoration of task service is measured separately; safety violations and task completion are scored independently."}
+}

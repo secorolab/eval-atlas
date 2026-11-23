@@ -1,0 +1,19 @@
+{
+ "id": "autoeval",
+ "name": "AutoEval / Bridge-AutoEval",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://proceedings.mlr.press/v305/zhou25a.html",
+ "cite": "",
+ "venue": "Zhiyuan Zhou, Pranav Atreya, You Liang Tan, Karl Pertsch, Sergey Levine; CoRL 2025 / PMLR 305, 1997-2017; 2025-10-07",
+ "summary": "Reusable real-world evaluation system with queued jobs, learned success detection, automated scene reset, safety workspace limits, motor-failure detection/reboot and public evaluation cells; §3, §§5.2-5.4, Appendices A, H, J.",
+ "numbers": "§3 and Appendix A define workspace limits, safety detectors and intervention handling; collisions/harm are not the evaluation metric.",
+ "domain": ["aerial_maritime"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["disturbance", "weather", "human", "environment"],
+ "measures": ["collisions", "recovery", "statistics", "time", "interventions"],
+ "criterion": "soft",
+ "props": {"safety": "indirect (Safety controls constrain operation but are not…)", "reliability": "explicit (The automated evaluation service has defined…)", "robustness": "indirect (The same evaluation service is exercised under…)", "resilience": "explicit (Autonomous restoration after a device failure is…)"},
+ "why": {"safety": "§3 and Appendix A define workspace limits, safety detectors and intervention handling; collisions/harm are not the evaluation metric. Safety controls constrain operation but are not scored as harm.", "reliability": "§5.2 reports agreement with human evaluation (Pearson 0.942, MMRV 0.015), about 500 episodes per 24 h and three interventions in 24 h with failure accounting. The automated evaluation service has defined failures, repeated exposure and statistical agreement evidence.", "robustness": "§5.3 and Appendix J examine long-span and cross-month evaluation consistency under real-world variation. The same evaluation service is exercised under changed time/conditions.", "resilience": "§3 reports automatic motor-failure detection and reboot that restores the evaluation service, with intervention accounting. Autonomous restoration after a device failure is measured."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "robocerebra",
+ "name": "RoboCerebra",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.52202/085713-4031",
+ "cite": "",
+ "venue": "Songhao Han et al.; NeurIPS 2025; 2025",
+ "summary": "60 tasks x 10 trials; LIBERO-based executable task pipeline; six sub-tasks including Random Disturbance and Observation Mismatching.",
+ "numbers": "Evaluation uses 600 rollouts (60 tasks x 10 trials) and reports average success rates.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "environment", "task"],
+ "measures": ["collisions", "recovery", "statistics", "time", "score"],
+ "criterion": "hard",
+ "props": {"safety": "indirect (Task description says systems must 'recover from…)", "reliability": "indirect (Evaluation uses 600 rollouts 60 tasks x 10 trials…)", "robustness": "explicit (Task settings introduce Random Disturbance and…)", "resilience": "indirect (Success under disturbance touches continued…)"},
+ "why": {"safety": "Task description says systems must 'recover from collisions' after items are displaced; collisions are task perturbations, not a dedicated safety metric.", "reliability": "Evaluation uses 600 rollouts (60 tasks x 10 trials) and reports average success rates.", "robustness": "Task settings introduce Random Disturbance and Observation Mismatching, requiring plan updates after unexpected environmental changes.", "resilience": "Success under disturbance touches continued operation after change, but recovery success/time is not scored separately."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "socnavbench",
+ "name": "SocNavBench",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://doi.org/10.1145/3476413",
+ "cite": "Biswas2022",
+ "venue": "ACM Transactions on Human-Robot Interaction, 2022",
+ "summary": "Social navigation. Protocol: Simulation; 33 episodes.",
+ "numbers": "Success; failure categories; pedestrian collisions; proximity and time-to-collision",
+ "domain": ["social_navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["human"],
+ "measures": ["success", "time", "collisions"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit", "reliability": "explicit", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Both the stated objective and collision/proximity measurements support it. Lack of an overall deployment acceptance threshold does not justify downgrading to indirect", "reliability": "Defined completion and failure categories support bounded-task reliability. **Explicit** is also defensible because the authors expressly interpret these statistics as reliability. The final code depends on whether that interpretation meets our “intended object” rule. Proxy understates the available", "robustness": "Different recorded crowd scenarios test the navigation service under variation. Replayed pedestrians do not supply fully reactive human behavior", "resilience": "Categorizing failure does not measure recovery"}
+}

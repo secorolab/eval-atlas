@@ -1,0 +1,19 @@
+{
+ "id": "human-robot-gym",
+ "name": "Human-Robot Gym",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/icra57147.2024.10610705",
+ "cite": "",
+ "venue": "Jakob Thumm et al.; IEEE ICRA 2024, pp. 7405–7411; 2024-05-13",
+ "summary": "Modular MuJoCo/OpenAI Gym benchmark, six tasks, human motion sets, pre-defined experts and reproducible baselines.",
+ "numbers": "",
+ "domain": ["service"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["human", "task"],
+ "measures": ["collisions", "recovery", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (Contribution list states 'Provable safety for HRC…)", "reliability": "indirect (Six pre-defined tasks and reproducible baseline…)", "robustness": "indirect (Tasks use varied real-world human movements and…)", "resilience": "absent (The shield prevents unsafe states; no restoration…)"},
+ "why": {"safety": "Contribution list states 'Provable safety for HRC using SaRA shield in addition to static and self-collision prevention' and safety metrics are tracked.", "reliability": "Six pre-defined tasks and reproducible baseline results support bounded repeated performance but no reliability target.", "robustness": "Tasks use varied real-world human movements and difficulty levels as changed operating conditions.", "resilience": "The shield prevents unsafe states; no restoration after a disruption is measured."}
+}

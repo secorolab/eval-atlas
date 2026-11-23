@@ -1,0 +1,19 @@
+{
+ "id": "libero-recover",
+ "name": "LIBERO-Recover: Beyond Task Success Towards Failure Recovery",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2609.05178",
+ "cite": "",
+ "venue": "Liu et al., arXiv:2609.05178, 2026",
+ "summary": "Simulation benchmark built from real execution failures of embodied models: recovery scenarios at four levels, from action retry to environmental recovery, evaluated by closed-loop restoration of the original task.",
+ "numbers": "2,000+ scenarios in the v4 full text (1,000+ in the abstract); 130 subtasks and 16 evaluation dimensions; four recovery levels; 10 trials per task with object-position perturbations; six evaluated policies.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["objects", "environment", "disturbance"],
+ "measures": ["success", "recovery", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent (no safety measure)", "reliability": "indirect (10-trial recovery success)", "robustness": "explicit (failure levels and state perturbations)", "resilience": "explicit (closed-loop recovery success)"},
+ "why": {"safety": "Collisions appear as examples of execution failure and in qualitative observations, but no harm or constraint-violation outcome is scored.", "reliability": "Each task is run for 10 trials from recorded failure states and Recovery Success Rate aggregates binary outcomes across scenarios, supporting bounded rather than deployment reliability.", "robustness": "Failures are grouped into four corrective-depth levels and evaluation adds controlled object displacement and gripper-state initialization; Recovery Degradation measures the associated performance loss.", "resilience": "A recorded failure state is restored in simulation, the policy closes the loop from that state, and RSR measures whether the original task is completed after the disruption."}
+}

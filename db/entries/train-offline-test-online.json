@@ -1,0 +1,19 @@
+{
+ "id": "train-offline-test-online",
+ "name": "Train Offline, Test Online (TOTO)",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/icra48891.2023.10160594",
+ "cite": "",
+ "venue": "Gaoyue Zhou et al.; IEEE ICRA 2023; 2023-05-29",
+ "summary": "Shared physical robots, remote evaluation, open offline dataset, common manipulation tasks and released benchmark for external submissions.",
+ "numbers": "",
+ "domain": ["manipulation"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["disturbance", "weather", "objects", "scenario"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "score"],
+ "criterion": "soft",
+ "props": {"safety": "absent (No collision, damage, harm or constraint-safety…)", "reliability": "indirect (Remote submissions are executed on common tasks and…)", "robustness": "explicit (Unseen objects, positions and lighting are…)", "resilience": "absent (No failure followed by autonomous restoration is…)"},
+ "why": {"safety": "No collision, damage, harm or constraint-safety outcome is defined.", "reliability": "Remote submissions are executed on common tasks and compared across five institutions, supporting bounded repeated-task reliability.", "robustness": "Unseen objects, positions and lighting are deliberate generalization conditions in the task suite.", "resilience": "No failure followed by autonomous restoration is scored."}
+}

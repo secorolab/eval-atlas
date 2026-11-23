@@ -1,0 +1,19 @@
+{
+ "id": "dmc-suite",
+ "name": "DeepMind Control Suite (nominal tasks)",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://arxiv.org/abs/1801.00690",
+ "cite": "Tassa2018ControlSuite",
+ "venue": "2018",
+ "summary": "Walker, cheetah, hopper, and humanoid control/locomotion tasks. Protocol: Simulation; 1,000-step evaluation episodes.",
+ "numbers": "Episodic return; learning curves; variation across training seeds",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task", "robot"],
+ "measures": ["success", "cost", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "absent", "robustness": "absent", "resilience": "absent"},
+ "why": {"safety": "Constraint violations directly assess the stated safety requirements. This is safety within the supplied model and constraint set", "reliability": "Tracking error, control cost, and violation summaries are not a separately defined measure of uninterrupted service over an exposure. Safety evidence should not automatically be counted again as reliability", "robustness": "Specified perturbations are evaluated for their effect on control performance", "resilience": "Disturbance rejection can preserve service without establishing post-failure recovery. A recovery event and restoration measure would need to be identified separately"}
+}

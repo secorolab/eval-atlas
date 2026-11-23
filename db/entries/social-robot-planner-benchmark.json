@@ -1,0 +1,19 @@
+{
+ "id": "social-robot-planner-benchmark",
+ "name": "Social Robot Planner Benchmark (SRPB)",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/access.2023.3299178",
+ "cite": "",
+ "venue": "Jarosław Karwowski, Wojciech Szynkiewicz; IEEE Access 11; 2023",
+ "summary": "Automated quantitative indicators, open-source ROS implementation, simulated and real-world TIAGo experiments.",
+ "numbers": "",
+ "domain": ["social_navigation", "service"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["human", "environment", "task"],
+ "measures": ["recovery"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (Abstract states the benchmark proposes metrics for…)", "reliability": "indirect (Abstract says social metrics take 'human tracking…)", "robustness": "indirect (Traditional and human-aware planners are compared…)", "resilience": "absent (No disruption and autonomous service restoration…)"},
+ "why": {"safety": "Abstract states the benchmark proposes metrics for 'the perceived safety of humans surrounding the robot'.", "reliability": "Abstract says social metrics take 'human tracking reliability into account'; planner performance is compared across environments.", "robustness": "Traditional and human-aware planners are compared in simulation and real-world environments using the same indicators.", "resilience": "No disruption and autonomous service restoration are measured."}
+}

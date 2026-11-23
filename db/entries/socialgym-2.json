@@ -1,0 +1,19 @@
+{
+ "id": "socialgym-2",
+ "name": "Social Mini-game Benchmarks",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1609/aaai.v38i21.30562",
+ "cite": "",
+ "venue": "Rohan Chandra, Zayne Sprague, Joydeep Biswas; Proceedings of the AAAI Conference on Artificial Intelligence 38(21), pp. 23778-23780; 2024-03-24",
+ "summary": "Open-source configurable simulator with modular APIs, map-creation tool and five mini-game scenarios: Doorway, Hallway, Intersection, Roundabout and Multi-Scenario; density, kinodynamic constraints, door width and conflict zones are adjustable.",
+ "numbers": "PDF p. 2, 'Evaluation Metrics': implemented metrics include 'collision rates' alongside social measures.",
+ "domain": ["social_navigation", "service"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "human", "robot"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "success"],
+ "criterion": "probabilistic",
+ "props": {"safety": "explicit (Collision rate is an intended metric even though…)", "reliability": "indirect (Success/failure metrics support bounded reliability…)", "robustness": "indirect (The same navigation service is evaluated under…)", "resilience": "absent (No post-failure autonomous restoration is measured.)"},
+ "why": {"safety": "PDF p. 2, 'Evaluation Metrics': implemented metrics include 'collision rates' alongside social measures. Collision rate is an intended metric even though the short paper gives no formal collision threshold.", "reliability": "PDF p. 2, 'Evaluation Metrics': 'partial and full success rates'; the paper defines a policy training/evaluation lifecycle. Success/failure metrics support bounded reliability but no exposure count or statistical target is given.", "robustness": "PDF p. 2: five constrained scenario types; 'Agent density and kinodynamic constraints can also be modified'; door width and conflict zones are adjustable. The same navigation service is evaluated under specified changed conditions.", "resilience": "The proceedings paper contains no disruption-recovery event or restoration metric. No post-failure autonomous restoration is measured."}
+}

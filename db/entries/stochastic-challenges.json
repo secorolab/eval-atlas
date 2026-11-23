@@ -1,0 +1,19 @@
+{
+ "id": "stochastic-challenges",
+ "name": "Benchmarking Real-World Robotic Manipulation through Stochastic Challenges",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2611.12804",
+ "cite": "",
+ "venue": "Glaßer et al., CoRL 2026, arXiv:2611.12804",
+ "summary": "Real-world benchmarking paradigm using reproducible scenes with hidden stochastic samples, so success rates over samples from a shared distribution can compare robots across labs; instantiated as a mobile-manipulation benchmark.",
+ "numbers": "568 experimental trials; two robots in two labs; six and eight scene seeds for doors and drawers; 80% power at alpha = 0.10 for detectable success-rate margins.",
+ "domain": ["manipulation"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["task", "environment", "objects", "robot"],
+ "measures": ["success", "statistics"],
+ "criterion": "probabilistic",
+ "props": {"safety": "absent (no safety criterion)", "reliability": "explicit (Bernoulli success over repeated trials)", "robustness": "indirect (randomized scene distribution)", "resilience": "absent (no recovery protocol)"},
+ "why": {"safety": "Success is opening a door or drawer by 10 cm; partial successes count as failures, but collisions, harm and constraint violations are not measured.", "reliability": "The protocol explicitly models attempts as Bernoulli trials with per-task success probabilities, repeats attempts with resets, and estimates expected success with confidence and sample-complexity analysis.", "robustness": "Seeded shelf configurations, inserts, objects and placements change the conditions and success varies across seeds; these are sampled scenes rather than deliberate disturbances within one run.", "resilience": "No disruption followed by autonomous restoration of service is defined; a failed attempt is simply counted as failure."}
+}

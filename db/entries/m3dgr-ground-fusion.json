@@ -1,0 +1,19 @@
+{
+ "id": "m3dgr-ground-fusion",
+ "name": "M3DGR / Ground-Fusion++",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/iros60139.2025.11247507",
+ "cite": "",
+ "venue": "Deteng Zhang, Junjie Zhang, Yan Sun, Tao Li, Hao Yin, Hongzhao Xie, Jie Yin; IROS 2025; 2025-10-19",
+ "summary": "Sensor-rich ground-robot SLAM benchmark with visual challenge, LiDAR degeneracy, wheel slippage and GNSS denial; 32 sequences, about 11.9 km, 40 evaluated SLAM systems and released code/data; §§III-A-III-D, §IV, §§V-A-V-C.",
+ "numbers": "§V evaluates forty SLAM systems over 32 sequences with repeated trajectory metrics; no deployment reliability target is stated.",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["fault", "disturbance", "sensing", "scenario"],
+ "measures": ["collisions", "recovery", "statistics", "score", "success"],
+ "criterion": "hard",
+ "props": {"safety": "absent (No direct safety outcome.)", "reliability": "indirect (Repeated localization outcomes bound reliability.)", "robustness": "explicit (Deliberate degradations with measured sensitivity.)", "resilience": "proxy (Adaptive robustness is read as resilience with…)"},
+ "why": {"safety": "No collision, harm or unsafe-state criterion is defined; the outcomes are localization errors under degradation. No direct safety outcome.", "reliability": "§V evaluates forty SLAM systems over 32 sequences with repeated trajectory metrics; no deployment reliability target is stated. Repeated localization outcomes bound reliability.", "robustness": "§III-D systematically induces visual challenge, LiDAR degeneracy, wheel slippage and GNSS denial; §V-B/§V-C report degradation-conditioned results. Deliberate degradations with measured sensitivity.", "resilience": "Ground-Fusion++ adapts sensor fusion under degradation, but the paper does not score an autonomous restoration event after failure. Adaptive robustness is read as resilience with extra assumptions."}
+}

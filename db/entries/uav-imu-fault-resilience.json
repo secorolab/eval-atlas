@@ -1,0 +1,19 @@
+{
+ "id": "uav-imu-fault-resilience",
+ "name": "UAV IMU fault-injection/resilience protocol",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/DSN58291.2024.00040",
+ "cite": "",
+ "venue": "Anamta Khan, Naghmeh Ivaki, Henrique Madeira; DSN 2024, pp. 316-323; 2024-06-24",
+ "summary": "Reusable fault model and injection protocol with ten simulated UAVs, 21 fault types and four fault durations; inner/outer bubble violations, mission completion, flight duration and distance metrics; §§III-IV, Tables II-IV.",
+ "numbers": "Ten UAVs are exposed to 21 fault types over four durations and mission-completion rates are reported; no deployment reliability target is set.",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["fault", "disturbance", "robot", "task"],
+ "measures": ["constraints", "recovery", "statistics", "time", "distance"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Critical-zone violations are intended…)", "reliability": "indirect (Repeated faulted missions bound reliability.)", "robustness": "explicit (Deliberate fault injection with measured…)", "resilience": "proxy (Fault tolerance is related to resilience with extra…)"},
+ "why": {"safety": "Tables II-IV score inner/outer bubble violations and mission failures caused by IMU faults. Critical-zone violations are intended safety-relevant outcomes.", "reliability": "Ten UAVs are exposed to 21 fault types over four durations and mission-completion rates are reported; no deployment reliability target is set. Repeated faulted missions bound reliability.", "robustness": "§III defines hardware-malfunction and attack faults; §IV varies fault type and duration and measures mission degradation. Deliberate fault injection with measured sensitivity.", "resilience": "The study evaluates resilience behaviourally through mission outcomes under faults, but does not score autonomous restoration after failure. Fault tolerance is related to resilience with extra assumptions."}
+}

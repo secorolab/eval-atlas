@@ -1,0 +1,19 @@
+{
+ "id": "ramp",
+ "name": "RAMP",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/lra.2023.3330611",
+ "cite": "",
+ "venue": "Jack Collins, Mark Robson, Jun Yamada, Mohan Sridharan, Karol Janik, Ingmar Posner; IEEE Robotics and Automation Letters 8(11), 6779–6786; 2023-11-06",
+ "summary": "Open parts, build instructions, digital twin, evaluation protocol, goal configurations and performance measures; any manipulator can be used.",
+ "numbers": "",
+ "domain": ["manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["disturbance", "scenario", "task"],
+ "measures": ["collisions", "recovery", "statistics", "time", "score"],
+ "criterion": "hard",
+ "props": {"safety": "absent (Collision detection supports simulation fidelity,…)", "reliability": "explicit (§III-D specifies five consecutive runs per assembly…)", "robustness": "indirect (Goal changes between assemblies and noisy…)", "resilience": "absent (Fault recovery is named as a challenge, not scored…)"},
+ "why": {"safety": "Collision detection supports simulation fidelity, but no safety or harm criterion is scored.", "reliability": "§III-D specifies five consecutive runs per assembly without code change; §IV-C reports failure cases and completion percentages.", "robustness": "Goal changes between assemblies and noisy sensing/actuation are specified changed conditions, but no deliberate perturbation is injected.", "resilience": "Fault recovery is named as a challenge, not scored as autonomous restoration."}
+}

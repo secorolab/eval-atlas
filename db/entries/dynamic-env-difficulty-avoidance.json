@@ -1,0 +1,19 @@
+{
+ "id": "dynamic-env-difficulty-avoidance",
+ "name": "Evaluating Dynamic Environment Difficulty for Obstacle Avoidance Benchmarking",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/IROS58592.2024.10802413",
+ "cite": "",
+ "venue": "Moji Shi, Gang Chen, Álvaro Serra-Gómez, Siyuan Wu, Javier Alonso-Mora; IEEE IROS 2024, pp. 13679–13686; 2024-10-14",
+ "summary": "Custom Gym-style simulator, four reusable dynamic-difficulty metrics, released code, 540-map and 120-map datasets and over 1.5 million planner trials.",
+ "numbers": "Success/collision/deadlock outcomes are counted over 1.5M trials with repeated seeds.",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "robot", "environment", "task"],
+ "measures": ["collisions", "recovery", "statistics", "time", "success"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (Collision and time-to-collision-based survivability…)", "reliability": "explicit (Success/collision/deadlock outcomes are counted…)", "robustness": "explicit (Obstacle count, radius, velocity and mixed RVO…)", "resilience": "absent (Deadlock is a failure outcome; no autonomous…)"},
+ "why": {"safety": "Collision and time-to-collision-based survivability are explicit outcomes.", "reliability": "Success/collision/deadlock outcomes are counted over 1.5M trials with repeated seeds.", "robustness": "Obstacle count, radius, velocity and mixed RVO motion are deliberate parameter variations.", "resilience": "Deadlock is a failure outcome; no autonomous restoration is measured."}
+}

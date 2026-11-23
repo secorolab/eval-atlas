@@ -1,0 +1,19 @@
+{
+ "id": "rmmbench",
+ "name": "RMMBench: A Comprehensive Benchmark for Robotic Mobile Manipulation",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://openreview.net/forum?id=Nxn1pyNZpE",
+ "cite": "",
+ "venue": "Li et al., CoRL 2026",
+ "summary": "Simulation benchmark for VLM-driven long-horizon mobile manipulation with fixed configuration files, domain-randomized scenes, and a reflection score for autonomous replanning.",
+ "numbers": "Ninety scenarios in the v2 and project description, comprising sixty manipulation and thirty navigation-manipulation tasks; eight VLMs; three episodes per task; SR, CRm, CRn, NP, RRact, ASbbox, RS and EE metrics. The v1 abstract says seventy scenarios.",
+ "domain": ["manipulation", "navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task", "environment", "objects", "sensing", "scenario"],
+ "measures": ["success", "collisions", "constraints", "score", "recovery"],
+ "criterion": "soft",
+ "props": {"safety": "indirect (constraint gates without harm rate)", "reliability": "proxy (three-episode success aggregates)", "robustness": "explicit (randomized objects and textures)", "resilience": "explicit (reflection and replanning score)"},
+ "why": {"safety": "The simulator enforces reachability and kinematic constraints and routes execution on violations such as collisions or out-of-reach errors, but no collision or harm rate is reported as a headline measure.", "reliability": "Three independent episodes per task are described as supporting statistical reliability, but aggregate success over a small repetition count needs extra assumptions for a reliability conclusion.", "robustness": "Scenarios randomize target object categories, initial coordinates and scene material textures, with controlled BEV and context-length ablations measuring sensitivity.", "resilience": "The reflection score aggregates repeated-action loops that ultimately satisfy their condition, and the VLM autonomously verifies outcomes and switches to repositioning and replanning primitives."}
+}

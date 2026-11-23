@@ -1,0 +1,19 @@
+{
+ "id": "franka-kitchen",
+ "name": "Franka Kitchen (D4RL)",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://proceedings.mlr.press/v100/gupta20a.html",
+ "cite": "Gupta2020Kitchen,Fu2020D4RL,D4RLKitchenProtocol",
+ "venue": "Proceedings of the Conference on Robot Learning, 2020",
+ "summary": "Franka arm completing four household manipulation subgoals. Protocol: Simulation; offline learning with closed-loop rollout evaluation.",
+ "numbers": "Number of completed subgoals; normalized return",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task"],
+ "measures": ["success", "distance", "cost"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "proxy", "robustness": "absent", "resilience": "absent"},
+ "why": {"safety": "Object-state completion does not score harmful execution", "reliability": "Subgoal counts retain a connection to discrete service completion, unlike arbitrary shaped reward. However, an average count does not identify how often the entire four-goal mission succeeds. A separately reported full-completion fraction would support indirect reliability", "robustness": "Different offline datasets do not themselves constitute changed deployment conditions for a fixed policy", "resilience": "Completing several goals does not measure recovery from an identified disruption"}
+}

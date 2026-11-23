@@ -1,0 +1,19 @@
+{
+ "id": "rlbench",
+ "name": "RLBench (few-shot v1.0)",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://doi.org/10.1109/LRA.2020.2974707",
+ "cite": "James2020",
+ "venue": "IEEE Robotics and Automation Letters, 2020",
+ "summary": "Vision-guided manipulation after few-shot adaptation. Protocol: Simulation; 1, 5, or 20 demonstrations per unseen task.",
+ "numbers": "Success on new episodes after adaptation",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task"],
+ "measures": ["success"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "proxy", "resilience": "absent"},
+ "why": {"safety": "A registered completion predicate need not measure harmful execution", "reliability": "Fixed-policy repeated success trials can assess bounded-task reliability. The row must specify their protocol. A generic task-success summary is at most a proxy without that information", "robustness": "Learning an unseen task is related to generalization, not a direct disturbance test of an unchanged policy", "resilience": "Task resets and demonstration-based adaptation are not measured autonomous recovery"}
+}

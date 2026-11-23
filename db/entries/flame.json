@@ -1,0 +1,19 @@
+{
+ "id": "flame",
+ "name": "FLAME (Federated Learning Across Manipulation Environments)",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/iros60139.2025.11245937",
+ "cite": "",
+ "venue": "Santiago Bou Betran et al.; IROS 2025; 2025",
+ "summary": "Abstract: 'over 160,000 expert demonstrations' plus 'a training and evaluation framework'; Sec. IV-A defines four tasks, 420 environments, 10 validation and 10 test environments, 50 episodes; Table II reports offline RMSE and online success rate.",
+ "numbers": "Table II caption: 'values are averaged across 10 test environments and 50 episodes for each task'.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "objects", "environment"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "success"],
+ "criterion": "soft",
+ "props": {"safety": "absent (No safety-related robot behaviour is measured.)", "reliability": "indirect (Repeated success/failure outcomes support bounded…)", "robustness": "explicit (Deliberate perturbations with measured sensitivity…)", "resilience": "absent (Not present.)"},
+ "why": {"safety": "Sec. III-B uses 'the safety and independence of each client's dataset' in the data-privacy sense; no physical collisions, constraints or unsafe states are measured. No safety-related robot behaviour is measured.", "reliability": "Table II caption: 'values are averaged across 10 test environments and 50 episodes for each task'. Repeated success/failure outcomes support bounded reliability.", "robustness": "Sec. III-A: 'color variations ... texture modifications ... distractor objects ... physical properties, such as friction and mass, are adjusted ... view variations'; 'wide range of domain shifts'. Deliberate perturbations with measured sensitivity through online success rates.", "resilience": "No disruption followed by measured autonomous restoration of service. Not present."}
+}

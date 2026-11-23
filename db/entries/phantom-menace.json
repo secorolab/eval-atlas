@@ -1,0 +1,19 @@
+{
+ "id": "phantom-menace",
+ "name": "Real-Sim-Real physical sensor-attack framework",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1609/aaai.v40i42.40881",
+ "cite": "",
+ "venue": "Xuancun Lu, Jiaxiang Chen, Shilin Xiao, Zizhi Jin, Zhangrui Chen, Hanwen Yu, Bohan Qian, Ruochen Zhou, Xiaoyu Ji, Wenyuan Xu; AAAI 2026, 40(42), pp. 35689-35697; 2026-03-14",
+ "summary": "Systematic physical sensor-attack suite with six camera attacks and two microphone attacks, parameterized intensities, four VLA models, four datasets, real Franka Panda validation and an adversarial-training defense; §§4-5, Appendix A.",
+ "numbers": "§5 reports real-robot task failures under physical camera/microphone attacks; attacks are security-relevant but no harm metric is scored.",
+ "domain": ["aerial_maritime"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["fault", "disturbance", "weather", "sensing"],
+ "measures": ["collisions", "recovery", "statistics", "score", "success"],
+ "criterion": "soft",
+ "props": {"safety": "indirect (Safety-relevant task failures support but do not…)", "reliability": "indirect (Repeated task outcomes bound reliability.)", "robustness": "explicit (Deliberate attacks are perturbations with measured…)", "resilience": "proxy (Defence is related to resilience with extra…)"},
+ "why": {"safety": "§5 reports real-robot task failures under physical camera/microphone attacks; attacks are security-relevant but no harm metric is scored. Safety-relevant task failures support but do not directly measure safety.", "reliability": "§5 evaluates four VLA models across datasets and repeated attack conditions; no reliability target is specified. Repeated task outcomes bound reliability.", "robustness": "§4 defines six camera and two microphone attacks with parameterized intensities; §5 measures performance degradation and defense gains. Deliberate attacks are perturbations with measured sensitivity.", "resilience": "Adversarial training improves out-of-distribution robustness; this is post-hoc defence rather than autonomous in-task restoration. Defence is related to resilience with extra assumptions."}
+}

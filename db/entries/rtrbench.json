@@ -1,0 +1,19 @@
+{
+ "id": "rtrbench",
+ "name": "RTRBench: A Benchmark Suite for Real-Time Robotics",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/ISPASS55109.2022.00024",
+ "cite": "",
+ "venue": "Bakhshalipour et al., ISPASS 2022",
+ "summary": "Benchmark suite of kernels spanning the software pipeline of real-time robots, with multiple inputsets and publicly released source code.",
+ "numbers": "Sixteen C++ kernels; free and cluttered map inputsets; execution-time and architectural-bottleneck metrics; source code available.",
+ "domain": ["navigation", "control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["environment", "robot"],
+ "measures": ["time", "score"],
+ "criterion": "unspecified",
+ "props": {"safety": "indirect (collision detection runtime)", "reliability": "absent", "robustness": "indirect (free and cluttered maps)", "resilience": "absent"},
+ "why": {"safety": "The planner performs frequent collision detection to ensure collision-free paths, and the paper reports that more than 65 percent of execution time is spent on collision detection; collisions support a runtime conclusion rather than a harm metric.", "reliability": "The reported measures are execution time and architectural bottlenecks, with no defined service or failure event and no repeated-failure accounting.", "robustness": "Map-F and Map-C represent free and cluttered environments and multiple inputsets are supplied, but the service is not defined by robustness and sensitivity is not the headline construct.", "resilience": "No disruption followed by autonomous restoration, recovery success or restored-task completion is reported."}
+}

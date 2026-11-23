@@ -1,0 +1,19 @@
+{
+ "id": "subt-mrs",
+ "name": "SubT-MRS",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/CVPR52733.2024.02137",
+ "cite": "",
+ "venue": "Shibo Zhao, Yuanjun Gao, Tianhao Wu, Damanpreet Singh, Rushan Jiang, Haoxiang Sun, Mansi Sarawata, Yuheng Qiu, Warren Whittaker, Ian Higgins, Yi Du, Shaoshu Su, Can Xu, John Keller, Jay Karhade, Lucas Nogueira, Sourojit…",
+ "summary": "Real-world multi-robot SLAM dataset/benchmark with more than 30 degraded scenes, multimodal sensors, aerial/legged/wheeled/handheld platforms and separate accuracy and robustness tracks; §§3.1-3.3, §§4.1-4.2, Appendices B-D.",
+ "numbers": "§4.2 reports repeated SLAM evaluations over sequences and platforms; no probabilistic reliability target is specified.",
+ "domain": ["aerial_maritime"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["fault", "disturbance", "weather", "sensing"],
+ "measures": ["collisions", "recovery", "statistics", "score", "success"],
+ "criterion": "probabilistic",
+ "props": {"safety": "absent (No direct safety outcome is measured.)", "reliability": "indirect (Repeated localization outcomes support bounded…)", "robustness": "explicit (Deliberate degradation with measured sensitivity.)", "resilience": "absent (No restored-service measure is defined.)"},
+ "why": {"safety": "No collision, harm, damage or unsafe-state metric is defined; degradation affects localization accuracy. No direct safety outcome is measured.", "reliability": "§4.2 reports repeated SLAM evaluations over sequences and platforms; no probabilistic reliability target is specified. Repeated localization outcomes support bounded reliability.", "robustness": "§3.3 defines the robustness metric and §4.2/Appendix D evaluate sensor degradation and trajectory-length effects across degraded scenes. Deliberate degradation with measured sensitivity.", "resilience": "Localization under degradation is not an autonomous restoration event after a scored failure. No restored-service measure is defined."}
+}

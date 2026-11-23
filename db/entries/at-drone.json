@@ -1,0 +1,19 @@
+{
+ "id": "at-drone",
+ "name": "AT-Drone",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://proceedings.mlr.press/v305/li25a.html",
+ "cite": "",
+ "venue": "Yang Li, Junfan Chen, Feng Xue et al.; CoRL 2025 / PMLR 305, 1144–1161; 2025-09",
+ "summary": "Environment configurator, algorithm zoo, four pursuit environments, unseen drone zoos and Crazyflie/Jetson deployment pipeline.",
+ "numbers": "Three unseen drone zoos and partner success levels of 70% and 54% are deliberate distribution shifts.",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "robot", "environment", "scenario"],
+ "measures": ["collisions", "recovery", "statistics", "score", "success"],
+ "criterion": "hard",
+ "props": {"safety": "explicit (Collision thresholds and COL metric are explicit…)", "reliability": "explicit (Repeated episodes report success, collision and…)", "robustness": "explicit (Three unseen drone zoos and partner success levels…)", "resilience": "absent (No autonomous restoration after failure is scored.)"},
+ "why": {"safety": "Collision thresholds and COL metric are explicit evaluation criteria.", "reliability": "Repeated episodes report success, collision and average step counts for unseen partners.", "robustness": "Three unseen drone zoos and partner success levels of 70% and 54% are deliberate distribution shifts.", "resilience": "No autonomous restoration after failure is scored."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "libero-disturb",
+ "name": "LIBERO-Disturb / DiMuRe: Recovery under Mid-Execution Disturbance",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2611.04226",
+ "cite": "",
+ "venue": "Yi et al., arXiv:2611.04226, 2026",
+ "summary": "Benchmark for robustness and recovery under mid-execution disturbances, introduced with DiMuRe; records disturbance realization and scores complete-task success, physical steps and recovery time after a disruption.",
+ "numbers": "Nine disturbance types; 801 scheduled disturbed cases and 90 clean cases; 30 task programs and three reset seeds; 58.68% success for the original program versus 77.65% local and 81.90% full recovery.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "task", "objects"],
+ "measures": ["success", "time", "recovery"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent (no harm measure)", "reliability": "indirect (paired disturbed-case success rates)", "robustness": "explicit (nine mid-task disturbances)", "resilience": "explicit (restored task success after disturbance)"},
+ "why": {"safety": "Anomaly alarms and adjustment coverage are recorded, but there is no harmful-behaviour, damage or prohibition criterion.", "reliability": "All scheduled cases stay in the success denominator across fixed seeds and paired configurations, giving repeated bounded-task outcomes rather than deployment failure rates.", "robustness": "Nine disturbances change object location, motion or pose, grasp and arm state, or the receiving region during execution; application and physical effect are verified separately and success sensitivity is reported.", "resilience": "A verified mid-execution disturbance is followed by program reuse, recovery skills or replanning, and native task success, recovery intervals and step budgets measure restoration. The benchmark protocol should still be separated from the DiMuRe system when cited."}
+}

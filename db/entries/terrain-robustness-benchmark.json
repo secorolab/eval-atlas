@@ -1,0 +1,19 @@
+{
+ "id": "terrain-robustness-benchmark",
+ "name": "Terrain-Robustness Benchmark",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/ICRA48891.2023.10160522",
+ "cite": "",
+ "venue": "Chong Zhang, Lizhi Yang; ICRA 2023, pp. 9190-9196; 2023-05-29",
+ "summary": "Released dataset, code and policy evaluations; generated realistic, medium and hard unstructured terrains with fall-recovery and velocity-tracking challenges; §§II-III, §V-B/C and §VI.",
+ "numbers": "",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["weather", "environment", "scenario", "task"],
+ "measures": ["collisions", "recovery", "statistics", "time", "score"],
+ "criterion": "soft",
+ "props": {"safety": "indirect (Collision/fall observations support safety…)", "reliability": "indirect (Repeated terrain trials bound reliability.)", "robustness": "explicit (Deliberate terrain changes with measured…)", "resilience": "proxy (Recovery is related to resilience with extra…)"},
+ "why": {"safety": "§V-C includes a fall-recovery challenge and unexpected terrain collisions; these are safety-relevant but not harm-scored. Collision/fall observations support safety indirectly.", "reliability": "§V-B/C evaluates policies across multiple sampled terrains and trajectory lengths. Repeated terrain trials bound reliability.", "robustness": "§§II-III generate realistic, medium and hard terrains and §V-B reports score distributions by difficulty. Deliberate terrain changes with measured sensitivity.", "resilience": "§V-C includes fall recovery, but restoration success/time is not scored separately. Recovery is related to resilience with extra assumptions."}
+}

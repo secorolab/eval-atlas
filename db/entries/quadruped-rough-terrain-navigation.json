@@ -1,0 +1,19 @@
+{
+ "id": "quadruped-rough-terrain-navigation",
+ "name": "ICRA 2024 QRC course and scoring",
+ "kind": "competition",
+ "status": "candidate",
+ "url": "https://doi.org/10.1080/01691864.2025.2561643",
+ "cite": "",
+ "venue": "Kiyoshi Irie, Tomoaki Yoshida, Takaaki Matsuzawa, Taro Suzuki, Yoshitaka Hara, Masahiro Tomono; Advanced Robotics 39(18), 1182-1198; 2025-10-13",
+ "summary": "Standardized mobility and inspection tasks, 5 min per task, sloped semifinal/final settings, added obstacles and autonomy multiplier; §§6-8.",
+ "numbers": "§8.1 reports failure to get up after falling on rough terrain or soft foam and manual resets.",
+ "domain": ["control"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["disturbance", "weather", "environment", "task"],
+ "measures": ["collisions", "recovery", "statistics", "time", "score"],
+ "criterion": "soft",
+ "props": {"safety": "indirect (Fall handling is safety-relevant but not…)", "reliability": "indirect (Repeated competition attempts bound reliability.)", "robustness": "explicit (Deliberate terrain changes with observed…)", "resilience": "proxy (Continuation is related to resilience with extra…)"},
+ "why": {"safety": "§8.1 reports failure to get up after falling on rough terrain or soft foam and manual resets. Fall handling is safety-relevant but not harm-scored.", "reliability": "Preliminary, semifinal and final stages with fixed task budgets report completion behaviour. Repeated competition attempts bound reliability.", "robustness": "§7.1 changes from flat preliminary to sloped final courses and adds obstacles before the final. Deliberate terrain changes with observed performance.", "resilience": "§6-7 describes randomized escape commands re-evaluated every 0.3 s after being stuck, but no recovery-success/time metric is scored separately. Continuation is related to resilience with extra assumptions."}
+}

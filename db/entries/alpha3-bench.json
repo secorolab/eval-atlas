@@ -1,0 +1,19 @@
+{
+ "id": "alpha3-bench",
+ "name": "α³-Bench",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/ojits.2026.3713296",
+ "cite": "",
+ "venue": "Mohamed Amine Ferrag, Abderrahmane Lakas, Merouane Debbah; IEEE Open Journal of Intelligent Transportation Systems 7, 1851–1874; 2026",
+ "summary": "113k conversational UAV episodes; fixed 50 episodes per scenario; six-pillar composite metric; closed-loop mission termination on completion or violation.",
+ "numbers": "Results report Task Outcome and Safety Policy >= 0.95 over fixed episodes; repeated outcomes support bounded reliability but no lifetime target.",
+ "domain": ["aerial_maritime"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["disturbance", "weather", "scenario", "task"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "time"],
+ "criterion": "hard",
+ "props": {"safety": "explicit (§III policy layer: 'altitude envelopes, minimum…)", "reliability": "indirect (Results report Task Outcome and Safety Policy >=…)", "robustness": "explicit (Results: under degraded 6G conditions, 'Network…)", "resilience": "absent (Episodes terminate on constraint violation or…)"},
+ "why": {"safety": "§III policy layer: 'altitude envelopes, minimum energy thresholds, collision avoidance margins, and communication reliability requirements'; unsafe actions excluded from A_safe.", "reliability": "Results report Task Outcome and Safety Policy >= 0.95 over fixed episodes; repeated outcomes support bounded reliability but no lifetime target.", "robustness": "Results: under degraded 6G conditions, 'Network Robustness scores drop by up to 30–40%'; conditions include latency, jitter, packet loss and load variation.", "resilience": "Episodes terminate on constraint violation or degraded-network termination; no autonomous restoration is scored."}
+}

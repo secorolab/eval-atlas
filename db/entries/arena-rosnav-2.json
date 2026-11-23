@@ -1,0 +1,19 @@
+{
+ "id": "arena-rosnav-2",
+ "name": "Arena-Rosnav 2.0",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/iros55552.2023.10342152",
+ "cite": "",
+ "venue": "Linh Kästner et al.; IEEE IROS 2023, pp. 11257–11264; 2023-10",
+ "summary": "ROS/Gym integration, multiple robots, dynamic obstacle scenarios and a metric suite; recorded laser scan and odometry topics support independent scoring.",
+ "numbers": "Metrics table defines 'Success Rate = Runs with < 2 collisions' and records total collisions and clearing distances.",
+ "domain": ["navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "robot", "environment", "scenario"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "distance"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Metrics table defines 'Success Rate = Runs with < 2…)", "reliability": "indirect (Repeated runs and success-rate reporting support…)", "robustness": "explicit (Highly dynamic environments and varying obstacle…)", "resilience": "absent (No post-collision autonomous restoration outcome is…)"},
+ "why": {"safety": "Metrics table defines 'Success Rate = Runs with < 2 collisions' and records total collisions and clearing distances.", "reliability": "Repeated runs and success-rate reporting support bounded reliability; no failure-rate target is specified.", "robustness": "Highly dynamic environments and varying obstacle motion are deliberate evaluation conditions with measured collision/clearance outcomes.", "resilience": "No post-collision autonomous restoration outcome is scored."}
+}

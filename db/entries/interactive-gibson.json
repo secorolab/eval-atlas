@@ -1,0 +1,19 @@
+{
+ "id": "interactive-gibson",
+ "name": "Interactive Gibson",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://doi.org/10.1109/LRA.2020.2965078",
+ "cite": "Xia2020",
+ "venue": "IEEE Robotics and Automation Letters, 2020",
+ "summary": "Interactive navigation. Protocol: Simulation.",
+ "numbers": "INS (path and effort); success; displaced mass; applied force",
+ "domain": ["navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["objects", "environment", "task"],
+ "measures": ["success", "distance"],
+ "criterion": "soft",
+ "props": {"safety": "proxy (effort)", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Effort can relate to damage risk, but it is not itself a damage measure. No general harm model follows from displaced mass or force alone. The current indirect label assumes too much", "reliability": "A success event over repeated navigation trials supports bounded-task reliability. The combined path–effort score mixes objectives and cannot be interpreted as a failure probability", "robustness": "Scene and clutter changes test the same navigation service under bounded environmental variation", "resilience": "Moving an obstacle is ordinary task behavior unless a disruption and recovery criterion are separately defined"}
+}

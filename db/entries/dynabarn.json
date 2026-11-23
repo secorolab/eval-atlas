@@ -1,0 +1,19 @@
+{
+ "id": "dynabarn",
+ "name": "DynaBARN",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/SSRR56537.2022.10018758",
+ "cite": "",
+ "venue": "Anirudh Nair, Fulin Jiang, Kang Hou, Zifan Xu, Shuozhe Li, Xuesu Xiao, Peter Stone; 2022 IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR), pp. 347-352; 2022-11-08",
+ "summary": "Open-source standardized benchmark with 300 dynamic obstacle environments, user-set speed/order/std/obstacle-count parameters, easy/hard motion profiles, human-demonstration pipeline and four baseline systems; Sec. I, III-A/B, Table I and IV.",
+ "numbers": "Sec. IV: baselines 'deployed in each environment 10 times to compute an average success rate'.",
+ "domain": ["navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "human", "environment", "task"],
+ "measures": ["collisions", "recovery", "statistics", "time", "score"],
+ "criterion": "probabilistic",
+ "props": {"safety": "explicit (Collision-free navigation is the intended target.)", "reliability": "indirect (Repeated binary outcomes bound reliability but no…)", "robustness": "explicit (Deliberate condition changes with measured…)", "resilience": "absent (Avoidance is not recovery after a scored disruption.)"},
+ "why": {"safety": "Sec. IV: success means navigating 'in a completely collision-free manner'; success rate is the reported evaluation metric. Collision-free navigation is the intended target.", "reliability": "Sec. IV: baselines 'deployed in each environment 10 times to compute an average success rate'. Repeated binary outcomes bound reliability but no probabilistic target is specified.", "robustness": "Sec. III-A defines speed, speed std and polynomial order ranges; Sec. III-B and Table I define easy/hard profiles and obstacle counts; Sec. IV reports easy/medium/hard results. Deliberate condition changes with measured sensitivity.", "resilience": "Sec. IV reports success rate only and notes obstacles do not react to the robot; no post-failure restoration score. Avoidance is not recovery after a scored disruption."}
+}

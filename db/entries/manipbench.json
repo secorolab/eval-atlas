@@ -1,0 +1,19 @@
+{
+ "id": "manipbench",
+ "name": "ManipBench: Benchmarking Vision-Language Models for Low-Level Robot Manipulation",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://proceedings.mlr.press/v305/zhao25a.html",
+ "cite": "",
+ "venue": "Zhao et al., CoRL 2025 / PMLR 305, 3413-3462",
+ "summary": "Open-source multiple-choice benchmark for low-level manipulation reasoning, with real-world keypoint-selection transfer experiments.",
+ "numbers": "12,617 MCQs across five manipulation categories; thirty-three models in v2 while the PMLR abstract says thirty-five; seven unseen real tasks with three trials each; coefficient of variation across categories.",
+ "domain": ["manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["task", "objects", "scenario"],
+ "measures": ["success", "score", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "proxy (task success only)", "reliability": "proxy (aggregate accuracy and success)", "robustness": "proxy (category transfer without perturbation)", "resilience": "absent"},
+ "why": {"safety": "Real-robot transfer success is reported, but no collision, damage, harm or constraint-safety criterion is defined, so task success is only a proxy.", "reliability": "The primary metric is mean MCQ accuracy and real-world results are small aggregate success counts, not a defined failure-rate or exposure protocol.", "robustness": "Coefficient of variation across task categories and unseen real-task transfer are generalization evidence; no injected fault, corruption or deliberate perturbation is applied.", "resilience": "The MCQ design avoids trajectory rollouts and reports no disruption followed by autonomous restoration of service. Proxy-only; manual review required."}
+}

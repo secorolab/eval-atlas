@@ -1,0 +1,19 @@
+{
+ "id": "eurobench-whole-body-manipulation",
+ "name": "EUROBENCH whole-body manipulation",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/Humanoids53995.2022.10000141",
+ "cite": "",
+ "venue": "William Thibault, Francisco Javier Andrade Chavez, Katja Mombaur; Humanoids 2022, pp. 608-615; 2022-11-28",
+ "summary": "Three shelving units, four protocols, KPIs, CSV data format and automatic KPI computation; §IV.",
+ "numbers": "",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "human", "environment"],
+ "measures": ["collisions", "recovery", "statistics", "time", "score"],
+ "criterion": "soft",
+ "props": {"safety": "indirect (Fall risk is relevant but not a scored harm metric.)", "reliability": "indirect (Repeated protocol runs bound reliability.)", "robustness": "proxy (Generalisation goal is proxy evidence here.)", "resilience": "absent (No recovery score.)"},
+ "why": {"safety": "§IV-D notes the robot is likely to fall without the preferred torso configuration, using a default stabilizer. Fall risk is relevant but not a scored harm metric.", "reliability": "Four protocols contain multiple runs with variable positions and weights and fixed protocol time. Repeated protocol runs bound reliability.", "robustness": "The framework targets different terrains, but the initial study is box manipulation and terrain tasks are future work. Generalisation goal is proxy evidence here.", "resilience": "No post-failure restoration outcome is evaluated. No recovery score."}
+}

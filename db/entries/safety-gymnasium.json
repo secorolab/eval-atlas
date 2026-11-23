@@ -1,0 +1,19 @@
+{
+ "id": "safety-gymnasium",
+ "name": "Safety-Gymnasium (Safe Velocity)",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://openreview.net/forum?id=WZmlxIuIGR",
+ "cite": "Ji2023SafetyGymnasium",
+ "venue": "Advances in Neural Information Processing Systems, 2023",
+ "summary": "Constrained locomotion of simulated robots. Protocol: Simulation.",
+ "numbers": "Episodic reward; cumulative safety cost",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["robot"],
+ "measures": ["cost"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit", "reliability": "absent", "robustness": "absent", "resilience": "absent"},
+ "why": {"safety": "The velocity constraint is deliberately introduced as a safety requirement. This does not mean it captures every physical hazard", "reliability": "Reward and accumulated cost do not separately define successful uninterrupted mission service. Expected cost and mission-failure probability are different quantities", "robustness": "Comparing embodiments or nominal initial conditions does not establish a specified perturbation test of one system", "resilience": "The scored protocol does not measure recovery after a fault or constraint-induced service interruption"}
+}

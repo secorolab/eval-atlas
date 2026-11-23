@@ -1,0 +1,19 @@
+{
+ "id": "real-robot-challenge-2022",
+ "name": "Real Robot Challenge 2022 (RRC 2022)",
+ "kind": "challenge",
+ "status": "candidate",
+ "url": "https://proceedings.mlr.press/v220/gurtler23a.html",
+ "cite": "",
+ "venue": "Nico Gürtler, Felix Widmaier, Cansu Sancaktar, Sebastian Blaes, Pavel Kolev, et al.; Proceedings of the NeurIPS 2022 Competitions Track, PMLR 220:133–150; 2022-11-28",
+ "summary": "§3 defines a simulation stage, documentation, datasets, seven identical TriFingerPro robots, task-specific scoring and remote evaluation.",
+ "numbers": "§3.2 p.4 defines torque/position limits, self-tests and supervised autonomous reset for unsupervised 24–7 operation.",
+ "domain": ["manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["disturbance", "weather", "robot", "scenario"],
+ "measures": ["constraints", "recovery", "statistics", "score", "success"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Robot constraints and safeguards are intended…)", "reliability": "indirect (Repeated success/failure outcomes support bounded…)", "robustness": "indirect (Same tasks under specified changed conditions.)", "resilience": "explicit (Autonomous restoration after a failure is scored.)"},
+ "why": {"safety": "§3.2 p.4 defines torque/position limits, self-tests and supervised autonomous reset for unsupervised 24–7 operation. Robot constraints and safeguards are intended protocol elements.", "reliability": "§3.5 pp.5–6 and Table 1 p.10 define evaluation procedure, failed runs scoring zero, and Appendix C reports success rates. Repeated success/failure outcomes support bounded reliability.", "robustness": "§3.4 p.5 randomizes robots and goals and evaluates on seven identical real TriFingerPro platforms. Same tasks under specified changed conditions.", "resilience": "§3.2 p.4 and §3.4 p.5 define autonomous reset and reset trajectories after failures. Autonomous restoration after a failure is scored."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "hospital-navigation-benchmark",
+ "name": "Navigation Benchmarking for Autonomous Mobile Robots in Hospital Environment",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1038/s41598-024-69040-z",
+ "cite": "",
+ "venue": "Rondoni et al., Scientific Reports 14, 18334, 2024",
+ "summary": "Mobile-robot navigation protocol in a simulated hospital environment with motion-capture measurement: batches of increasing complexity, static and dynamic obstacles, and success defined by goal tolerance without collision.",
+ "numbers": "Four test batches; three trials per configuration; three speeds and four obstacle sizes; static/dynamic obstacle layouts; success rate, collisions, clearance, path length and completion time for two platforms.",
+ "domain": ["navigation"],
+ "setting": "simulation",
+ "fidelity": ["lab"],
+ "variation": ["environment", "traffic", "robot"],
+ "measures": ["success", "collisions", "distance", "time", "statistics"],
+ "criterion": "hard",
+ "props": {"safety": "explicit (collision-free success and clearance)", "reliability": "indirect (three trials per configuration)", "robustness": "explicit (static/dynamic obstacle batches)", "resilience": "absent (avoidance, not recovery)"},
+ "why": {"safety": "A run fails if a collision occurs, and minimum distance to obstacles is reported as a safety margin; the protocol explicitly frames collision avoidance and user safety as evaluation goals in a clinical setting.", "reliability": "Success rate is computed over three trials per configuration for two fixed robots, supporting bounded navigation reliability under each layout; the trial count is small and the environment is a simulated hospital ward.", "robustness": "Four batches vary obstacle number, size, distance and speed and add moving obstacles and combined scenarios; success, errors and clearance are compared across these deliberate conditions.", "resilience": "Obstacles are avoided rather than causing a scored failure followed by autonomous restoration; no recovery time or restored-service measure is reported."}
+}

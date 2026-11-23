@@ -1,0 +1,19 @@
+{
+ "id": "rlnavbenchmark",
+ "name": "RLNavBenchmark",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/ICRA48891.2023.10160583",
+ "cite": "",
+ "venue": "Zifan Xu, Bo Liu, Xuesu Xiao, Anirudh Nair, Peter Stone; 2023 IEEE International Conference on Robotics and Automation (ICRA), pp. 9224-9230; 2023-05-29",
+ "summary": "Open-source ROS/Gazebo benchmark with 300 static, 100 dynamic-box and 100 dynamic-wall environments, train/test splits, reward definition, multiple RL baselines and real-world transfer environments.",
+ "numbers": "Sec. III-B defines navigation as goal reaching 'under a constraint on the number of collisions ... C < 1' and penalizes collision indicator ct in the reward; Sec. IV-B defines survival time using collision or timeout.",
+ "domain": ["navigation"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["weather", "environment", "task"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "time"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Collision avoidance is an explicit constraint and…)", "reliability": "indirect (Repeated success/survival outcomes support bounded…)", "robustness": "explicit (Deliberate distribution and dynamic-condition…)", "resilience": "proxy (Backup/adjustment behavior is read as recovery with…)"},
+ "why": {"safety": "Sec. III-B defines navigation as goal reaching 'under a constraint on the number of collisions ... C < 1' and penalizes collision indicator ct in the reward; Sec. IV-B defines survival time using collision or timeout. Collision avoidance is an explicit constraint and evaluation target.", "reliability": "Sec. IV: 'all data points are averaged over three independent runs'; Sec. IV-E repeats each physical deployment three times. Repeated success/survival outcomes support bounded reliability, not a deployment-level estimate.", "robustness": "Sec. III-D defines static, dynamic-box and dynamic-wall environments; Sec. IV-D varies the number of training environments; Sec. IV-E tests three real-world environments. Deliberate distribution and dynamic-condition changes with measured sensitivity.", "resilience": "Sec. IV-E says safe RL succeeds by 'performing backups and small adjustments of robots’ poses', but restored service is not scored separately. Backup/adjustment behavior is read as recovery with extra assumptions."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "labrobfail",
+ "name": "LabRobFail",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2607.23704",
+ "cite": "",
+ "venue": "Wang et al., arXiv:2607.23704, 2026",
+ "summary": "A failure-analysis benchmark for chemical self-driving laboratories covering task understanding, failure detection and localisation, and failure analysis and correction.",
+ "numbers": "20,000+ trajectories; 70+ tasks; five failure categories and 11 fine-grained types; 25-trial downstream tasks; 4-16 percentage-point recovery gains.",
+ "domain": ["service"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["fault", "task"],
+ "measures": ["success"],
+ "criterion": "unspecified",
+ "props": {"safety": "proxy (synthetic safety labels)", "reliability": "indirect (downstream success)", "robustness": "explicit (fault injection and shifts)", "resilience": "explicit (simulated closed-loop recovery)"},
+ "why": {"safety": "Safety Failure and severity labels are benchmark annotations; the scored outcome is a VLM's diagnostic accuracy, not avoidance of harm by the complete robot.", "reliability": "Repeated binary task outcomes for a fixed supervisor policy support bounded simulated reliability, but the closed-loop study is small.", "robustness": "Failures are injected at control, physics and semantic levels, with unseen object and scene shifts.", "resilience": "A failure is detected, a correction issued and executed in simulation, and restored task success is measured using a fixed action dictionary."}
+}

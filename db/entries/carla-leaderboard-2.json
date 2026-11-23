@@ -1,0 +1,19 @@
+{
+ "id": "carla-leaderboard-2",
+ "name": "CARLA Leaderboard 2.0",
+ "kind": "challenge",
+ "status": "in_paper",
+ "url": "https://leaderboard.carla.org/evaluation_v2_0/",
+ "cite": "CARLALeaderboard20",
+ "venue": "",
+ "summary": "Autonomous driving stacks; sensor and map tracks. Protocol: Closed-loop simulation; long-route evaluation.",
+ "numbers": "Route completion and failure status; driving score; collisions and violations",
+ "domain": ["driving"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["environment", "traffic", "weather", "scenario"],
+ "measures": ["success", "time", "collisions", "cost", "score"],
+ "criterion": "soft",
+ "props": {"safety": "explicit", "reliability": "indirect (routes)", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Collisions and traffic-rule violations are deliberately penalized and reported", "reliability": "Route completion/failure observations support bounded driving-service assessment. A composite driving score is not a probability of uninterrupted successful operation. Simulator reruns must not be interpreted as autonomous recovery", "robustness": "A fixed stack encounters varied driving conditions. Coverage is broader than a single nominal route, but does not establish systematic sensor-fault tolerance", "resilience": "Shutdown and restart rules do not measure restoration of service by the vehicle"}
+}

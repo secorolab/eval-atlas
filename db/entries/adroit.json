@@ -1,0 +1,19 @@
+{
+ "id": "adroit",
+ "name": "Adroit (nominal four-task protocol)",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://roboticsproceedings.org/rss14/p49.html",
+ "cite": "Rajeswaran2018Adroit",
+ "venue": "Robotics: Science and Systems, 2018",
+ "summary": "Dexterous hand: relocation, pen reorientation, door opening, hammering. Protocol: Simulation; nominal episodic rollouts.",
+ "numbers": "Task success rate; episodic return",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["objects", "task", "robot"],
+ "measures": ["success", "cost"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "absent", "resilience": "absent"},
+ "why": {"safety": "Successful dexterous manipulation is not a separate measurement of harmful forces, damage, or unsafe contact", "reliability": "The original rating did not adequately distinguish these measures", "robustness": "Initial-pose sampling alone is insufficient under the stricter rule used here. The paper nevertheless contains actual perturbation experiments, which must be acknowledged", "resilience": "Neither nominal success nor perturbed-object success separately measures restoration after a failure event"}
+}

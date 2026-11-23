@@ -1,0 +1,19 @@
+{
+ "id": "calvin",
+ "name": "CALVIN (ABCtoD)",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://arxiv.org/abs/2112.03227",
+ "cite": "Mees2022CALVIN",
+ "venue": "IEEE Robotics and Automation Letters, 2022",
+ "summary": "Language-conditioned, long-horizon robot manipulation. Protocol: Simulation; 1,000 chains of five instructions.",
+ "numbers": "Success after 1-5 consecutive instructions; mean completed chain length",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["environment", "task"],
+ "measures": ["success"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect (chains)", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Successful manipulation sequences do not establish safe contact or damage avoidance", "reliability": "Successive completion without reset measures continuity of service across a bounded chain. Prefix-success rates are more informative about interruption than a single undifferentiated return", "robustness": "Held-out scene D tests transfer of the manipulation service to a changed environment. It does not quantify every possible visual or physical disturbance", "resilience": "Continuing after success differs from recovering after failure. The chain score does not separately evaluate recovery from an injected fault"}
+}

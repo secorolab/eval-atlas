@@ -1,0 +1,19 @@
+{
+ "id": "aerial-robot-inspection-challenge",
+ "name": "Cooperative Aerial Robot Inspection Challenge",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/MRA.2025.3584341",
+ "cite": "",
+ "venue": "Muqing Cao, Thien-Minh Nguyen, Shenghai Yuan et al.; IEEE Robotics & Automation Magazine 33(2), 125–136; 2025-07-14 online; 2026-06 issue",
+ "summary": "CARIC: reusable Gazebo/RotorS heterogeneous multi-UAV inspection challenge with rules, software, three CDC 2023 scenarios and five runs per team.",
+ "numbers": "CARIC: reusable Gazebo/RotorS heterogeneous multi-UAV inspection challenge with rules, software, three CDC 2023 scenarios and five runs per team.",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["weather", "robot", "scenario", "task"],
+ "measures": ["collisions", "constraints", "recovery", "score"],
+ "criterion": "hard",
+ "props": {"safety": "explicit (Only no-collision UAV scores count, making…)", "reliability": "explicit (Five runs per team across scenarios with validity…)", "robustness": "indirect (No prior map and line-of-sight communication…)", "resilience": "absent (No autonomous restoration after collision or…)"},
+ "why": {"safety": "Only no-collision UAV scores count, making collision-free operation an evaluation criterion.", "reliability": "Five runs per team across scenarios with validity filtering and cross-scenario variance reporting.", "robustness": "No prior map and line-of-sight communication constraints are specified changed operating conditions.", "resilience": "No autonomous restoration after collision or communication loss is scored."}
+}

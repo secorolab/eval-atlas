@@ -1,0 +1,19 @@
+{
+ "id": "real-robot-challenge",
+ "name": "Real Robot Challenge (RRC)",
+ "kind": "challenge",
+ "status": "candidate",
+ "url": "https://proceedings.mlr.press/v176/bauer22a.html",
+ "cite": "",
+ "venue": "Stefan Bauer, Manuel Wüthrich, Felix Widmaier, Annika Buchholz, Sebastian Stark, Anirudh Goyal, et al.; Proceedings of Machine Learning Research 176, NeurIPS 2021 Competitions and Demonstrations Track; 2022-07-20",
+ "summary": "Defines remote TriFinger platforms, submission/code execution system, simulator qualification and real-robot phases, four difficulty levels, task-specific rewards, multiple goals on different robots, ranking by average cumulative reward, and public datasets.",
+ "numbers": "§3 lists platform 'safety checks' for unsupervised operation, but §4.2 scores only task-specific cumulative reward; no collision, damage or unsafe-state outcome is evaluated.",
+ "domain": ["manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["fault", "disturbance", "objects", "robot"],
+ "measures": ["collisions", "recovery", "statistics", "reward", "score"],
+ "criterion": "soft",
+ "props": {"safety": "absent (A platform safeguard is not a measured benchmark…)", "reliability": "proxy (An aggregate reward needs extra assumptions to…)", "robustness": "indirect (The same manipulation service is evaluated under…)", "resilience": "absent (A result discussion observation is not an…)"},
+ "why": {"safety": "§3 lists platform 'safety checks' for unsupervised operation, but §4.2 scores only task-specific cumulative reward; no collision, damage or unsafe-state outcome is evaluated. A platform safeguard is not a measured benchmark outcome.", "reliability": "§4.2: each team's code is run for 'multiple goals on different robots' and 'average cumulative reward ... used to rank the submissions'; no service/failure event is defined. An aggregate reward needs extra assumptions to support a repeatable-service conclusion.", "robustness": "§§4.1, 5–6: phases change object (cube to elongate cuboid/dice) and task (RRC 2021), goals are randomized, and evaluation runs on different robots. The same manipulation service is evaluated under specified changed conditions rather than fault injection.", "resilience": "§6.2 qualitatively notes a policy that 'drops the cube more often, but ... is able to recover very quickly'; the protocol has no restoration score after a disruption. A result discussion observation is not an autonomous-recovery measure."}
+}

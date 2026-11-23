@@ -1,0 +1,19 @@
+{
+ "id": "everyday-environments-field-benchmark",
+ "name": "Benchmarking Robots for Everyday Environments: Field Robotics Procedure",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.3389/frobt.2026.1913018",
+ "cite": "",
+ "venue": "Memmesheimer et al., Frontiers in Robotics and AI, 2026",
+ "summary": "Interdisciplinary procedure for benchmarking robots in public everyday environments, with mandatory safety checks, evaluation sheets, checklists and an accompanying guideline.",
+ "numbers": "Three heterogeneous public-environment use cases; predefined pass or fail checks for emergency stop, obstacle detection and drop test; 0-5 checklist ratings; weather, ambient noise, network quality and visitor traffic documented at events.",
+ "domain": ["service", "navigation"],
+ "setting": "field",
+ "fidelity": ["field"],
+ "variation": ["environment", "human", "robot", "weather"],
+ "measures": ["success", "collisions", "score", "statistics"],
+ "criterion": "hard",
+ "props": {"safety": "explicit (mandatory pass and fail safety checks)", "reliability": "proxy (checklist ratings)", "robustness": "indirect (documented uncontrolled conditions)", "resilience": "absent"},
+ "why": {"safety": "The abstract and page 2 state that safety is mandatory, and page 10 reports that safety experts assessed emergency stop, obstacle detection and drop tests against predefined pass or fail criteria.", "reliability": "Interactions are scored with structured sheets and 0-5 checklist ratings, but no defined failure rate or probabilistic reliability target is supplied.", "robustness": "Weather, ambient noise, network quality and visitor traffic could not be controlled and were documented alongside results, giving changed-condition evidence without deliberate perturbation.", "resilience": "Page 16 notes interaction breakdowns after misunderstandings, but no autonomous recovery success, recovery time or restored-task-completion measure is scored."}
+}

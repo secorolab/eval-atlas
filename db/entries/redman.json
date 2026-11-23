@@ -1,0 +1,19 @@
+{
+ "id": "redman",
+ "name": "ReDMan",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1007/s10994-025-06825-x",
+ "cite": "",
+ "venue": "Yiran Geng, Jiaming Ji, Yuanpei Chen, Haoran Geng, Fangwei Zhong, Yaodong Yang; Machine Learning 114(8), Article 189; 2025-08",
+ "summary": "Open-source safe-dexterous-manipulation platform with 10 tasks, customizable Shadow-Hand/arm setups, RGB/RGB-D/point-cloud observations, CMDP cost constraints and standardized Safe-RL implementations; §§3.2-3.4, §4.2 and Appendices B-C.",
+ "numbers": "§3.3 defines CMDP cost constraints and the evaluation reports constraint/cost violations as intended targets.",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "objects", "robot"],
+ "measures": ["constraints", "recovery", "statistics", "score", "cost"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (Safety constraints are first-class benchmark…)", "reliability": "indirect (Repeated task outcomes bound reliability.)", "robustness": "indirect (Changed task conditions are tested with the same…)", "resilience": "absent (Safety-constrained control is not post-failure…)"},
+ "why": {"safety": "§3.3 defines CMDP cost constraints and the evaluation reports constraint/cost violations as intended targets. Safety constraints are first-class benchmark criteria.", "reliability": "§4.2 compares methods across 10 standardized tasks with repeated policy evaluation; no deployment reliability target is specified. Repeated task outcomes bound reliability.", "robustness": "The ten-task suite varies objects, observations and manipulation conditions under the same robot setup. Changed task conditions are tested with the same service.", "resilience": "No disruption followed by autonomous restoration of service is scored. Safety-constrained control is not post-failure recovery."}
+}

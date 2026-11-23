@@ -1,20 +1,26 @@
 cff-version: 1.2.0
-message: "If you use the Eval Atlas data or analysis, please cite it as below."
+message: "If you use the RIG benchmark map, please cite the paper and acknowledge the upstream atlas."
 type: dataset
-title: "Eval Atlas: Mapping physical AI safety evaluations"
+title: "RIG Benchmark Map: dependability-benchmark companion to the RIG paper"
 abstract: >-
-  A curated, scored map of published safety evaluations for robots and
-  embodied AI systems, with an analysis of gaps in their coverage of the
-  risks of advanced physical AI.
+  Modified fork of Eval Atlas, hosted at https://github.com/secorolab/eval-atlas, holding
+  the benchmark rows of the manuscript "What Do Robotics Benchmarks Tell Us About
+  Dependability?", coded for safety, reliability, robustness and resilience, with a local
+  search tool for additional benchmarks and citations.
 authors:
   - family-names: Alt
     given-names: Benjamin
+    affiliation: "Convergent Robotics (upstream Eval Atlas)"
 license: CC-BY-4.0
-date-released: 2026-11-09
+date-released: 2026-11-17
 keywords:
-  - AI safety
-  - embodied AI
   - robotics
-  - evaluation
   - benchmarks
-repository-code: "https://github.com/Convergent-Robotics/eval-atlas"
+  - dependability
+  - reliability
+  - resilience
+repository-code: "https://github.com/secorolab/eval-atlas"
+related-resources:
+  - type: is-derived-from
+    identifier: "Eval Atlas: Mapping physical AI safety evaluations (upstream, version of 2026-11-09)"
+    description: "Original dataset and analysis; this repository is a fork of the upstream project."

@@ -1,0 +1,19 @@
+{
+ "id": "humanoid-rock-climbing",
+ "name": "Humanoid rock climbing benchmark",
+ "kind": "competition",
+ "status": "borderline",
+ "url": "https://doi.org/10.1109/ARIS56205.2022.9910449",
+ "cite": "",
+ "venue": "Jacky Baltes, Saeed Saeedvand; ARIS 2022, pp. 1-4; 2022-08-24",
+ "summary": "MANUAL REVIEW — proxy-only dependability evidence. Explicit humanoid competition/benchmark problem for motion planning with three limbs anchored and one moving; detailed protocol was unavailable in the accessed record.",
+ "numbers": "",
+ "domain": ["control"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["disturbance", "human", "task"],
+ "measures": ["collisions", "recovery", "statistics", "success"],
+ "criterion": "unspecified",
+ "props": {"safety": "proxy (Safety is inferred from stability.)", "reliability": "absent (No reliability evidence.)", "robustness": "proxy (Generalisation is proxy evidence.)", "resilience": "absent (No recovery outcome.)"},
+ "why": {"safety": "Stable configurations with three anchored limbs are used as a safety-relevant indicator, but no fall or harm metric is given. Safety is inferred from stability.", "reliability": "No repeated trials or failure accounting were found in the accessible record. No reliability evidence.", "robustness": "Climbing wall geometry implies task variation, but no perturbation or distribution-shift protocol is specified. Generalisation is proxy evidence.", "resilience": "No disruption and autonomous restoration are measured. No recovery outcome."}
+}

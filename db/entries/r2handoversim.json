@@ -1,0 +1,19 @@
+{
+ "id": "r2handoversim",
+ "name": "R2HandoverSim",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2606.21011",
+ "cite": "",
+ "venue": "Hanxin Zhang et al.; IROS 2026, Lightning Talks, paper 3330; 2026",
+ "summary": "Abstract: 'standardized and reproducible evaluation of R2H handover methods across diverse objects and evaluation settings' with 'five complementary criteria (planning feasibility, reachability, grasp stability, grasp affordance, and safety)'; Sec. III defines a per-trial protocol, 16 objects and S0/S1 splits.",
+ "numbers": "Sec. III-D: 'the reported failure rates are mutually exclusive and sum to 1 - SR within each split'; Table I reports success and failure rates over trials.",
+ "domain": ["service"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "human", "objects"],
+ "measures": ["constraints", "recovery", "statistics", "success"],
+ "criterion": "probabilistic",
+ "props": {"safety": "explicit (Contact with the human is an intended evaluation…)", "reliability": "indirect (Repeated success/failure accounting supports…)", "robustness": "indirect (Same handover service evaluated under specified…)", "resilience": "absent (Not present.)"},
+ "why": {"safety": "Sec. III-D: 'Safety evaluates whether the human hand contacts the robot arm or end effector during execution'; 'Safe(g,h) iff M_hand ∩ M_robot(g,h) = ∅'; Table I reports F_safe. Contact with the human is an intended evaluation target with a defined criterion.", "reliability": "Sec. III-D: 'the reported failure rates are mutually exclusive and sum to 1 - SR within each split'; Table I reports success and failure rates over trials. Repeated success/failure accounting supports bounded reliability, but no probabilistic reliability target is set.", "robustness": "Sec. III-E: 'S1 contains objects with stronger functional constraints on grasp and handover orientation', which worsens all kinematic failure modes in Table I. Same handover service evaluated under specified changed object conditions.", "resilience": "No disruption followed by measured autonomous restoration of service. Not present."}
+}

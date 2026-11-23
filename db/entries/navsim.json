@@ -1,0 +1,19 @@
+{
+ "id": "navsim",
+ "name": "NAVSIM: Data-Driven Non-Reactive Autonomous Vehicle Simulation and Benchmarking",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.52202/079017-0902",
+ "cite": "",
+ "venue": "Dauner et al., NeurIPS 2024 Datasets and Benchmarks Track, 2024",
+ "summary": "Large-scale non-reactive driving benchmark with navtrain, navtest and navmini splits, public code, challenge history and a continued leaderboard.",
+ "numbers": "CVPR 2024 challenge with 143 teams and 463 entries; NC, DAC, TTC, comfort and progress subscores in PDMS; deterministic evaluation and training-seed standard deviation of plus or minus 0.56 PDMS.",
+ "domain": ["driving"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["scenario", "traffic", "sensing"],
+ "measures": ["collisions", "constraints", "success", "score", "statistics"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (no at-fault collision and TTC)", "reliability": "explicit (deterministic and seed statistics)", "robustness": "proxy (metric-weight stability)", "resilience": "absent"},
+ "why": {"safety": "Table 1 defines no at-fault collision, drivable-area compliance and time-to-collision, and section 3 states that TTC enforces safety margins before progress credit.", "reliability": "Section 4.2 reports identical scores for deterministic evaluation and a standard deviation across training seeds, supporting bounded repeatability of the benchmark score.", "robustness": "The paper discusses robustness of metric weights and challenging-scene filtering, but it does not define a dedicated fault, corruption or adversarial perturbation suite.", "resilience": "Section 5 states that PDMS does not consider reactiveness or compounding closed-loop errors, so there is no disruption-to-restoration measure."}
+}

@@ -1,8 +1,8 @@
 {
  "id": "g4",
  "order": 4,
- "title": "Absence of safety evaluations that combine dexterity and cognition",
- "body": "Evaluations of vision-language and language-model agents typically abstract motion into primitives and test long-horizon planning capabilities, safety judgement and hazard understanding, whereas VLA benchmarks typically use short tabletop tasks with low cognitive demand. No current safety benchmark combines demanding manipulation with causal or strategic reasoning, so failures in realistic tasks cannot be attributed to either motor skill or judgement. The only entry demanding in both respects at the highest level, EmbodiedLab, is a capability suite without a safety measure. HazardArena, which matches motor demand across safe and unsafe scenarios, is the clearest controlled design we identified, and reports that improved motor training was associated with poorer judgement.",
- "map": {"view": "bottleneck"},
- "links": {"HazardArena": "hazardarena", "EmbodiedLab": "embodiedlab"}
+ "title": "Measures are common; criteria for acceptable behaviour are often not",
+ "body": "A relevant measure does not by itself define a passing result. The Habitat Challenge scores goal arrival and path efficiency; CARLA Leaderboard 2.0 penalizes infractions; SocNavBench records collisions and proximity. Hard thresholds exist in places, for example the iGibson social-navigation distance rules, but many protocols use soft scores or leave an acceptance threshold unspecified. The map separates what is observed from how the observation is judged so that these cases can be distinguished.",
+ "map": {"rows": "criterion", "cols": "kind"},
+ "links": {"Habitat Challenge": "habitat-challenge", "CARLA Leaderboard 2.0": "carla-leaderboard-2", "SocNavBench": "socnavbench", "iGibson": "igibson-challenge"}
 }

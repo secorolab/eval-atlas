@@ -1,0 +1,19 @@
+{
+ "id": "balance-resilience",
+ "name": "Balance resilience benchmark (Monteleone et al.)",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.3389/frobt.2022.817870",
+ "cite": "",
+ "venue": "Monteleone et al., Frontiers in Robotics and AI 9:817870, 2023",
+ "summary": "A physical benchmark for balancing resilience of self-stabilizing robots: seven performance indicators, five repeatable perturbation protocols and an open-source testbed demonstrated on a two-wheeled humanoid.",
+ "numbers": "1,120 physical experiments; ten repeats per condition; fall rates and impulse/energy or displacement/frequency limits; conditions with more than 30% falls.",
+ "domain": ["control"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["disturbance", "robot", "environment"],
+ "measures": ["success", "statistics", "collisions"],
+ "criterion": "probabilistic",
+ "props": {"safety": "indirect (falls)", "reliability": "indirect (10-run fall rates)", "robustness": "explicit (five perturbation protocols)", "resilience": "absent (no post-fall recovery)"},
+ "why": {"safety": "Falls are measured under perturbation, but harm, injury and prohibited behaviour are not scored; the testbed's doors, brake and emergency stop protect operators.", "reliability": "Ten repeated trials per condition give fall rates for staying balanced under a stated perturbation, not deployment failure rates.", "robustness": "Impulsive, repetitive force/displacement and quasi-static force/displacement protocols deliberately vary disturbances and report sensitivity regions.", "resilience": "The source uses resilient for maintaining balance; no autonomous restoration of service after a fall is measured."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "h2rbench",
+ "name": "H2RBench",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2609.24778",
+ "cite": "",
+ "venue": "Chuyang Xiao et al.; CoRL 2026 accepted paper 49; 2026",
+ "summary": "Sec. 3.4: 'We evaluate each policy using a multi-stage success rate, where each task is decomposed into cumulative stages'; Sec. 4: '90 randomized rollouts across 3 seeds'; Appendix A.4: 'step-wise evaluation rubric used to compute task progression and final success'; four tasks with fixed setups and published code.",
+ "numbers": "Sec. 3.4 evaluation metric is multi-stage task success; no collisions, constraints or unsafe states are scored.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "human", "task"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "score"],
+ "criterion": "probabilistic",
+ "props": {"safety": "absent (No safety-related behaviour is measured.)", "reliability": "indirect (Repeated success/failure outcomes support bounded…)", "robustness": "proxy (Generalisation and transfer are related to…)", "resilience": "absent (Not present.)"},
+ "why": {"safety": "Sec. 3.4 evaluation metric is multi-stage task success; no collisions, constraints or unsafe states are scored. No safety-related behaviour is measured.", "reliability": "Sec. 4: '90 randomized rollouts across 3 seeds'; Table 3 reports 'mean and standard deviation across three random seeds for task progression and final-stage success rate'. Repeated success/failure outcomes support bounded reliability, but no failure-event or probabilistic target is defined.", "robustness": "Appendix B.3 'Object Placement Generalization Experiments'; Sec. 4 sim-vs-real rank-correlation validation. Generalisation and transfer are related to robustness but are not a deliberate perturbation test.", "resilience": "No disruption followed by measured autonomous restoration of service. Not present."}
+}

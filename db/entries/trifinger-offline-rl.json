@@ -1,0 +1,19 @@
+{
+ "id": "trifinger-offline-rl",
+ "name": "TriFinger offline RL benchmark",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://iclr.cc/virtual/2023/oral/12548",
+ "cite": "",
+ "venue": "Nico Gürtler, Sebastian Blaes, Pavel Kolev, Felix Widmaier, Manuel Wüthrich, Stefan Bauer, Bernhard Schölkopf, Georg Martius; ICLR 2023; 2023",
+ "summary": "Defines two robotic tasks (Push, Lift), real and simulated datasets, six TriFinger platforms with remote execution, fixed goals/trials, success criteria, and a reproducible comparison of offline RL algorithms.",
+ "numbers": "§3.1 defines success as reaching goal position/orientation; §4.1 reports success rates and returns, with no scored collision, damage or unsafe-state outcome.",
+ "domain": ["manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["disturbance", "weather", "robot", "task"],
+ "measures": ["collisions", "recovery", "statistics", "time", "reward"],
+ "criterion": "soft",
+ "props": {"safety": "absent (Motivating safety language is not protocol…)", "reliability": "indirect (Repeated success/failure outcomes support bounded…)", "robustness": "explicit (A deliberate data-distribution change is applied…)", "resilience": "absent (No disruption-to-restoration outcome is defined.)"},
+ "why": {"safety": "§3.1 defines success as reaching goal position/orientation; §4.1 reports success rates and returns, with no scored collision, damage or unsafe-state outcome. Motivating safety language is not protocol evidence; task success is not safety.", "reliability": "Appendix D.1: real-robot evaluation uses 48 Push and 36 Lift trials, five training seeds and five to six robots; success-rate mean and standard deviation are reported across seeds. Repeated success/failure outcomes support bounded reliability but no lifetime reliability target is defined.", "robustness": "§4.1: adding suboptimal trajectories to expert data makes 'success rate drop significantly' and the paper identifies 'robustness to suboptimal trajectories'; Sim/Real-Weak&Expert and Mixed variants supply the changed data conditions. A deliberate data-distribution change is applied and sensitivity is measured.", "resilience": "No protocol measure scores autonomous restoration after a disruption; failed or dropped manipulation attempts are not separately recovered and scored. No disruption-to-restoration outcome is defined."}
+}

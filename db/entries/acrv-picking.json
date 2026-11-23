@@ -1,0 +1,19 @@
+{
+ "id": "acrv-picking",
+ "name": "ACRV Picking Benchmark",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://doi.org/10.1109/ICRA.2017.7989545",
+ "cite": "Leitner2017",
+ "venue": "IEEE International Conference on Robotics and Automation (ICRA), 2017",
+ "summary": "Robotic shelf picking. Protocol: Physical benchmark; three consecutive runs.",
+ "numbers": "Task success; execution time; damage and drops",
+ "domain": ["manipulation"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["objects", "task"],
+ "measures": ["success", "time"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (objects)", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "The reviewed scoring does not establish a damage or hazard measure. A failed or dropped pick is not automatically evidence of harm", "reliability": "Repeated execution with explicit failure accounting supports bounded-task reliability. Three runs give limited statistical evidence, but the relevant outcome is measured", "robustness": "Performance across prescribed object and clutter conditions informs tolerance to those variations. It does not cover arbitrary disturbances or wear", "resilience": "Stopping on system failure does not measure restoration of service. Disallowing intervention also does not imply that recovery is evaluated"}
+}

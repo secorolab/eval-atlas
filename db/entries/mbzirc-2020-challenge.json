@@ -1,0 +1,19 @@
+{
+ "id": "mbzirc-2020-challenge",
+ "name": "MBZIRC 2020 Challenge",
+ "kind": "competition",
+ "status": "candidate",
+ "url": "https://doi.org/10.55417/fr.2022007",
+ "cite": "",
+ "venue": "Anish Bhattacharya, Akshit Gandhi, Lukas Merkle, Rohan Tiwari, Karun Warrior, et al.; Field Robotics 2, 172–200; 2022-03-16",
+ "summary": "Challenge rules are summarized with detailed system/outcome reporting, recovery and failure tallies.",
+ "numbers": "p.173 defines Challenge 1 airspace safety and self-contained computation; p.175 defines pre-field checks.",
+ "domain": ["aerial_maritime"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["disturbance", "scenario", "task"],
+ "measures": ["recovery", "statistics", "success"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit (Safety rules are intended evaluation targets.)", "reliability": "indirect (Repeated task outcomes support bounded reliability.)", "robustness": "explicit (Changed/degraded operating conditions are…)", "resilience": "explicit (Autonomous restoration after disruption is…)"},
+ "why": {"safety": "p.173 defines Challenge 1 airspace safety and self-contained computation; p.175 defines pre-field checks. Safety rules are intended evaluation targets.", "reliability": "pp.187–188 report success/failure tallies and manual resets; p.175 defines pre-deployment checks. Repeated task outcomes support bounded reliability.", "robustness": "p.173 requires operation without a priori maps, minimal onsite tuning, large outdoor arenas and no assured network. Changed/degraded operating conditions are deliberately defined.", "resilience": "§4.2.2 p.177 defines outcome monitoring/reset/re-attempt; §5.2.2 p.179 defines Detect–Attempt–Recover–Re-Detect. Autonomous restoration after disruption is explicitly measured."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "safebench-driving",
+ "name": "SafeBench: A Benchmarking Platform for Safety Evaluation of Autonomous Vehicles",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.52202/068431-1861",
+ "cite": "",
+ "venue": "Xu et al., NeurIPS 2022 Datasets and Benchmarks Track, 2022",
+ "summary": "Unified CARLA-based platform that integrates safety-critical scenarios, scenario generators, routes, environments, autonomous-driving agents and safety and robustness metrics.",
+ "numbers": "Eight NHTSA safety-critical scenarios; four scenario generators with ten variations each; collision rate, red-light and stop-sign violations and out-of-road distance; point, pose and scene adversarial attacks.",
+ "domain": ["driving"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["environment", "traffic", "sensing", "scenario"],
+ "measures": ["collisions", "constraints", "score", "statistics"],
+ "criterion": "soft",
+ "props": {"safety": "explicit (collision and traffic-violation metrics)", "reliability": "proxy (inconsistent error reporting)", "robustness": "explicit (physical semantic attacks)", "resilience": "absent"},
+ "why": {"safety": "Section 3.4 defines safety level using collision rate, red-light frequency, stop-sign frequency and average distance driven out of road.", "reliability": "Some robustness tables include variation values, but the checklist marks error bars as not applicable and no clear seed or repetition protocol was found, so reliability needs extra assumptions.", "robustness": "Section 4.4 implements point, pose and scene adversarial attacks against point-cloud segmentation and measures their effect.", "resilience": "No post-failure autonomous restoration or recovery-time measure was found; the benchmark tests safety and attack sensitivity rather than service restoration."}
+}

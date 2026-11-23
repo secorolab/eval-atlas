@@ -1,0 +1,19 @@
+{
+ "id": "latency-aware-ros2-navigation",
+ "name": "Latency-aware multi-LLM / multi-planner ROS 2 navigation framework",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.3390/s26020608",
+ "cite": "",
+ "venue": "Manjulika Das et al.; Sensors 26(2), 608; 2026-01-16",
+ "summary": "Abstract: 'Using a simulated TurtleBot4 platform in Gazebo Fortress, we benchmarked ... across three local planners' and 'The framework measures end-to-end response latency, instruction-parsing accuracy, path quality, and task success rate in standardised indoor scenarios'; 'first reproducible multi-LLM system with multi-planner…",
+ "numbers": "Abstract: 'Using a simulated TurtleBot4 platform in Gazebo Fortress, we benchmarked ... across three local planners' and 'The framework measures end-to-end response latency,…",
+ "domain": ["navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["fault", "disturbance", "weather", "robot"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "time"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent (No safety-related behaviour is measured.)", "reliability": "indirect (Repeated success/failure outcomes support bounded…)", "robustness": "absent (No identified change in operating conditions is…)", "resilience": "absent (Not present.)"},
+ "why": {"safety": "Abstract lists only 'end-to-end response latency, instruction-parsing accuracy, path quality, and task success rate'; no collisions, constraints, clearance or unsafe states are measured. No safety-related behaviour is measured.", "reliability": "Abstract: 'task success rate in standardised indoor scenarios' across multiple LLMs and planners. Repeated success/failure outcomes support bounded reliability; no defined failure event or statistical reliability target is supplied.", "robustness": "No perturbation, degradation or distribution shift is applied; different LLMs and planners are compared systems, not changed operating conditions for one system. No identified change in operating conditions is tested.", "resilience": "No disruption followed by measured autonomous restoration of service. Not present."}
+}

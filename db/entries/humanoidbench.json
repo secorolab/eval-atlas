@@ -1,0 +1,19 @@
+{
+ "id": "humanoidbench",
+ "name": "HumanoidBench",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.15607/RSS.2024.XX.061",
+ "cite": "",
+ "venue": "Carmelo Sferrazza, Dun-Ming Huang, Xingyu Lin, Youngwoon Lee, Pieter Abbeel; RSS 2024; 2024-07-15",
+ "summary": "27 standardized tasks (12 locomotion and 15 manipulation) with open-source code, three random seeds for learning curves and tasks such as walk, stand, balance, stair, slide and pole; §IV-A and §V.",
+ "numbers": "§IV-A defines walk as keeping about 1 m/s 'without falling to the ground'; Fig. 10 shows hurdle collisions as failures.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "human", "robot", "task"],
+ "measures": ["collisions", "recovery", "statistics", "score", "success"],
+ "criterion": "soft",
+ "props": {"safety": "indirect (Falls/collisions are task failures, not a dedicated…)", "reliability": "indirect (Repeated outcomes bound reliability.)", "robustness": "indirect (Same whole-body service under specified changed…)", "resilience": "absent (Falls terminate or fail the task.)"},
+ "why": {"safety": "§IV-A defines walk as keeping about 1 m/s 'without falling to the ground'; Fig. 10 shows hurdle collisions as failures. Falls/collisions are task failures, not a dedicated harm metric.", "reliability": "Fig. 5 averages learning curves over three random seeds across tasks. Repeated outcomes bound reliability.", "robustness": "Tasks include hurdles, stairs, slide, maze and pole forest under the same humanoid platform. Same whole-body service under specified changed conditions.", "resilience": "No post-fall autonomous restoration outcome is scored. Falls terminate or fail the task."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "barn",
+ "name": "BARN",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://doi.org/10.1109/SSRR50563.2020.9292572",
+ "cite": "Perille2020",
+ "venue": "IEEE International Symposium on Safety, 2020",
+ "summary": "Metric ground navigation. Protocol: Simulation: five trials per environment; physical validation.",
+ "numbers": "Normalized traversal time; failure penalty; variance",
+ "domain": ["navigation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["environment", "robot"],
+ "measures": ["success", "time", "cost", "statistics"],
+ "criterion": "soft",
+ "props": {"safety": "proxy", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Failure can reflect collision-related difficulty, but a combined failure/time penalty does not isolate harmful events. Failure also includes unsuccessful progress", "reliability": "Repeated runs, completion outcomes, and variability characterize bounded navigation service. A time penalty is less informative than reporting each failure cause separately", "robustness": "The same navigation service is tested across specified geometric difficulty. This is narrower than sensor-fault or dynamics robustness", "resilience": "Penalizing failure does not measure restoration of navigation after it"}
+}

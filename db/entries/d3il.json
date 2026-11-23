@@ -1,0 +1,19 @@
+{
+ "id": "d3il",
+ "name": "D3IL",
+ "kind": "benchmark",
+ "status": "in_paper",
+ "url": "https://openreview.net/forum?id=6pPYRXKPpw",
+ "cite": "Jia2024D3IL",
+ "venue": "International Conference on Learning Representations, 2024",
+ "summary": "Robot-arm manipulation and obstacle avoidance. Protocol: Simulation; repeated trials per checkpoint.",
+ "numbers": "Task success rate; behavior entropy",
+ "domain": ["navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["objects", "task"],
+ "measures": ["success", "collisions"],
+ "criterion": "unspecified",
+ "props": {"safety": "indirect (Avoiding)", "reliability": "indirect", "robustness": "absent", "resilience": "absent"},
+ "why": {"safety": "", "reliability": "", "robustness": "", "resilience": ""}
+}

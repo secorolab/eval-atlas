@@ -1,0 +1,19 @@
+{
+ "id": "dexh2r",
+ "name": "DexH2R",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/iccv51701.2025.01180",
+ "cite": "",
+ "venue": "Youzhuo Wang et al.; IEEE/CVF ICCV 2025; 2025-10-19",
+ "summary": "4,282 handover trials from 39 participants and 56 objects; dataset plus defined motion safety, success, trajectory accuracy and grasp stability metrics.",
+ "numbers": "§5.2 evaluates 'motion safety'; introduction requires collision avoidance in close proximity to humans.",
+ "domain": ["service"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "human", "objects", "environment"],
+ "measures": ["collisions", "recovery", "statistics", "score", "success"],
+ "criterion": "probabilistic",
+ "props": {"safety": "explicit (§5.2 evaluates 'motion safety'; introduction…)", "reliability": "indirect (Success rate is reported across repeated handover…)", "robustness": "indirect (Dynamic human hand motion and diverse object shapes…)", "resilience": "absent (No post-failure autonomous restoration outcome is…)"},
+ "why": {"safety": "§5.2 evaluates 'motion safety'; introduction requires collision avoidance in close proximity to humans.", "reliability": "Success rate is reported across repeated handover trials; no probabilistic reliability target is stated.", "robustness": "Dynamic human hand motion and diverse object shapes provide specified changed conditions with measured success and safety.", "resilience": "No post-failure autonomous restoration outcome is scored."}
+}

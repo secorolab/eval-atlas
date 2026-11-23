@@ -1,0 +1,19 @@
+{
+ "id": "robot-air-hockey-challenge",
+ "name": "Robot Air Hockey Challenge: Robust, Reliable and Safe Learning for Real-World Robotics",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.52202/079017-0309",
+ "cite": "",
+ "venue": "Liu et al., NeurIPS 2024 Datasets and Benchmarks Track, 2024",
+ "summary": "Simulation challenge and tournament with real-robot validation, a robotic baseline and a safe RL baseline for competitive air hockey.",
+ "numbers": "Qualifying and tournament stages; 1000 episodes per subtask; model mismatch, observation noise, puck disturbance and unreliable tracking tests; safety constraints in Table 2.",
+ "domain": ["sport", "control"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["environment", "robot", "sensing", "disturbance"],
+ "measures": ["success", "collisions", "constraints", "statistics"],
+ "criterion": "hard",
+ "props": {"safety": "explicit (table 2 safety constraints)", "reliability": "explicit (1000-episode success rates)", "robustness": "explicit (noise and dynamics disturbances)", "resilience": "absent"},
+ "why": {"safety": "Section 2.2 presents safety constraints that must be respected for real-world deployment, and section 3.3 describes a safety layer that avoids damaging the platform.", "reliability": "Section 2.1 counts successful subtask episodes and defines the overall performance metric as mean success rate, while section 2.2 specifies 1000 episodes per subtask.", "robustness": "Section 3.1 evaluates model mismatch, observation noise, disturbance on puck dynamics and unreliable puck tracking and reports their effect on match outcomes.", "resilience": "Section 3.6 notes that systems may require engineer supervision; no autonomous post-failure restoration or recovery-time measure is scored."}
+}

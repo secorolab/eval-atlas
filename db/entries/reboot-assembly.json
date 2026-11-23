@@ -1,0 +1,19 @@
+{
+ "id": "reboot-assembly",
+ "name": "REBOOT: From Failure to Recovery in Precision Assembly",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://arxiv.org/abs/2609.22591",
+ "cite": "",
+ "venue": "Owusu Ofori-Ampofo, Ebrahimi Kahou & Thekinen, arXiv:2609.22591, 2026",
+ "summary": "Real-robot bi-manual assembly dataset and benchmark that treats failure as a first-class signal: five shared task phases with failures paired to expert recovery trajectories, evaluated by phase-level completion rather than terminal success alone.",
+ "numbers": "2,160 demonstrations across 18 tasks; 1,080 expert and 1,080 recovery episodes; 15-20 rollouts per task per policy for failure calibration; four RGB-D viewpoints; three policy families.",
+ "domain": ["manipulation"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["task", "objects", "disturbance"],
+ "measures": ["success", "recovery"],
+ "criterion": "unspecified",
+ "props": {"safety": "indirect (off-axis collision annotations)", "reliability": "indirect (15-20 rollouts per task)", "robustness": "indirect (precision tiers and pose randomisation)", "resilience": "proxy (human recovery demonstrations)"},
+ "why": {"safety": "Off-axis collisions and safety stops are annotated as failure modes in the trajectories, but no harm or constraint-violation criterion is scored.", "reliability": "Autonomous rollouts with randomized object pose give repeated binary and phase-level outcomes for fixed policies, supporting bounded grasping reliability.", "robustness": "Engagement clearance, symmetry class, install/remove direction and randomized initial pose change the conditions, with phase completion measured across them; this is task variation rather than deliberate perturbation during a run.", "resilience": "Recovery episodes demonstrate restoration from induced failures, but the corrective actions are teleoperated by a human; the benchmark scores policy phase completion, not autonomous post-failure task restoration."}
+}

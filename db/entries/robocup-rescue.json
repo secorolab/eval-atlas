@@ -1,0 +1,19 @@
+{
+ "id": "robocup-rescue",
+ "name": "RoboCup Rescue",
+ "kind": "competition",
+ "status": "in_paper",
+ "url": "https://doi.org/10.1609/aimag.v34i1.2458",
+ "cite": "Akin2013",
+ "venue": "AI Magazine, 2013",
+ "summary": "Search and rescue. Protocol: Competition; operator takeover.",
+ "numbers": "Mobility, dexterity, and exploration points; autonomy multipliers",
+ "domain": ["rescue"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["environment", "sensing", "fault"],
+ "measures": ["cost", "score"],
+ "criterion": "soft",
+ "props": {"safety": "proxy", "reliability": "proxy", "robustness": "indirect", "resilience": "indirect"},
+ "why": {"safety": "", "reliability": "", "robustness": "", "resilience": ""}
+}

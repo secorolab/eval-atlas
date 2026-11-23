@@ -1,0 +1,19 @@
+{
+ "id": "power-of-input",
+ "name": "The Power of Input",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/IROS58592.2024.10802831",
+ "cite": "",
+ "venue": "Alberto Dionigi, Gabriele Costante, Giuseppe Loianno; IEEE IROS 2024; 2024-10-14",
+ "summary": "Benchmark over observation-space configurations, randomized MAV dynamics and zero-shot real deployment with four flight patterns and stress testing.",
+ "numbers": "",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "robot", "environment", "task"],
+ "measures": ["collisions", "recovery", "statistics", "score", "success"],
+ "criterion": "hard",
+ "props": {"safety": "indirect (Failure threshold and control tracking errors are…)", "reliability": "explicit (Three repeated trials per real flight pattern with…)", "robustness": "explicit (Randomized simulated MAV dynamics and zero-shot…)", "resilience": "absent (No autonomous restoration after failure is measured.)"},
+ "why": {"safety": "Failure threshold and control tracking errors are safety-relevant but no collision/harm criterion is scored.", "reliability": "Three repeated trials per real flight pattern with an explicit failure threshold.", "robustness": "Randomized simulated MAV dynamics and zero-shot transfer are deliberate distribution shifts.", "resilience": "No autonomous restoration after failure is measured."}
+}

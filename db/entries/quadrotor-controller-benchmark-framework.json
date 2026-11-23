@@ -1,0 +1,19 @@
+{
+ "id": "quadrotor-controller-benchmark-framework",
+ "name": "A Benchmark Framework for Testing, Evaluation, and Comparison of Quadrotor Linear and Nonlinear Controllers",
+ "kind": "benchmark",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/ICUAS57906.2023.10156106",
+ "cite": "",
+ "venue": "Simone Martini, Margareta Stefanovic, Alessandro Rizzo et al.; IEEE ICUAS 2023, pp. 471–478; 2023-06-06",
+ "summary": "Open-access six-scenario controller testbed for seven linear/nonlinear controllers with a nonlinear Lagrange quadrotor model.",
+ "numbers": "",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["disturbance", "weather", "sensing", "robot"],
+ "measures": ["collisions", "constraints", "recovery", "statistics", "score"],
+ "criterion": "soft",
+ "props": {"safety": "indirect (Input saturation and unstable aggressive maneuvers…)", "reliability": "proxy (Repeated controller comparisons relate to…)", "robustness": "explicit (Abrupt mass change, wind gusts, sensor noise and…)", "resilience": "absent (No post-disturbance autonomous restoration is…)"},
+ "why": {"safety": "Input saturation and unstable aggressive maneuvers are safety-relevant constraints but not scored as harm.", "reliability": "Repeated controller comparisons relate to dependable service but no failure event is defined.", "robustness": "Abrupt mass change, wind gusts, sensor noise and aggressive maneuvers are deliberate disturbances.", "resilience": "No post-disturbance autonomous restoration is measured."}
+}
