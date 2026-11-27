@@ -340,7 +340,8 @@ const cssv = n => getComputedStyle(document.documentElement).getPropertyValue(n)
 const fmtDate = iso => { const d = new Date(iso + "T12:00:00Z"); return isNaN(d) ? iso : d.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}); };
 const base = v => String(v || "unassessed").split(" (")[0];
 const valsOf = (b, dim) => {
-  if (dim === "prop") return PROPS;
+  // An entry counts under a property only when its protocol gives some evidence for it.
+  if (dim === "prop") return PROPS.filter(p => !["absent","unassessed"].includes(base(b.props[p])));
   if (dim === "coverage") return [...new Set(PROPS.map(p => base(b.props[p])))];
   return MULTI.has(dim) ? (b[dim] || []) : [b[dim]];
 };
@@ -398,6 +399,8 @@ function renderMap() {
   $("#map-legend").replaceChildren(
     el("span",{}, "Count ", el("span",{class:"ramp"}, ...[1,2,3,4,5].map(v => el("i",{style:`background:${cssv("--q"+v)}`}))), ` 1–${max}`),
     el("span",{}, el("span",{class:"swatch-gap"}), " No entries"),
+    (rows === "prop" || cols === "prop") && !(rows === "coverage" || cols === "coverage") &&
+      el("span",{text:"An entry counts under a property when it is rated explicit, indirect or proxy."}),
     el("span",{text:"Select a cell to list the entries it contains."}));
   const cl = $("#celllist"); cl.replaceChildren(); cl.hidden = !S.map.cell;
   if (!S.map.cell) return;
