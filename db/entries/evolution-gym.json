@@ -1,0 +1,19 @@
+{
+ "id": "evolution-gym",
+ "name": "Evolution Gym: A Large-Scale Benchmark for Evolving Soft Robots",
+ "kind": "candidate",
+ "status": "borderline",
+ "url": "https://proceedings.neurips.cc/paper/2021/hash/118921efba23fc329e6560b27861f0c2-Abstract.html",
+ "cite": "",
+ "venue": "NeurIPS 2021",
+ "summary": "Evolution Gym: Over 30 tasks, ten illustrated tasks, easy/medium/hard tiers, multiple co-design algorithms, code and documentation.",
+ "numbers": "Over 30 tasks, ten illustrated tasks, easy/medium/hard tiers, multiple co-design algorithms, code and documentation.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task", "robot"],
+ "measures": ["reward", "score", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "proxy", "robustness": "proxy", "resilience": "absent"},
+ "why": {"safety": "No direct unsafe-state or collision criterion was verified.", "reliability": "Task rewards and evolution progress are aggregate scores related to repeatable service.", "robustness": "Terrain/task variety and difficulty tiers are related to robustness but are not deliberate perturbation tests.", "resilience": "No autonomous restoration after disruption is scored."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "libero-safety",
+ "name": "LIBERO-Safety: A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1007/978-3-032-37627-5_28",
+ "cite": "",
+ "venue": "ECCV 2026",
+ "summary": "LIBERO-Safety: Five suites, L0-L2 levels, 19,664 collision-free demonstrations, collision/safety-violation metrics, and perturbation axes.",
+ "numbers": "Five suites, L0-L2 levels, 19,664 collision-free demonstrations, collision/safety-violation metrics, and perturbation axes.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task", "objects", "sensing", "disturbance"],
+ "measures": ["success", "collisions", "constraints", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit", "reliability": "indirect", "robustness": "explicit", "resilience": "absent"},
+ "why": {"safety": "L0-L2 suites score collisions and semantic safety violations.", "reliability": "Repeated demonstrations and task outcomes provide bounded success/failure evidence.", "robustness": "Perturbation axes deliberately change conditions and measure safety degradation.", "resilience": "No autonomous restoration after a disruption is scored."}
+}

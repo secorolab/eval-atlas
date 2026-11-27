@@ -1,0 +1,19 @@
+{
+ "id": "navtrust",
+ "name": "NavTrust: Benchmarking Trustworthiness for Embodied Navigation",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/iros61738.2026.11776802",
+ "cite": "",
+ "venue": "IROS 2026",
+ "summary": "NavTrust: Seven SOTA agents, four mitigation strategies, SR/SPL/PRS metrics, and defined corruption conditions.",
+ "numbers": "Seven SOTA agents, four mitigation strategies, SR/SPL/PRS metrics, and defined corruption conditions.",
+ "domain": ["navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["environment", "sensing", "disturbance"],
+ "measures": ["success", "distance", "constraints", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "proxy", "reliability": "indirect", "robustness": "explicit", "resilience": "absent"},
+ "why": {"safety": "PRS/trustworthiness is related to safe navigation but is not a direct collision criterion.", "reliability": "Repeated navigation episodes report success/failure outcomes under corruption.", "robustness": "RGB, depth, and instruction corruptions are applied and metric drops measured.", "resilience": "Mitigation strategies are compared, but autonomous service restoration is not scored."}
+}

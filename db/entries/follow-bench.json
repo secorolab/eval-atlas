@@ -1,0 +1,19 @@
+{
+ "id": "follow-bench",
+ "name": "Follow-Bench: A Unified Simulation Benchmark for Socially-Aware Robot Person Following",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/tase.2026.3757588",
+ "cite": "",
+ "venue": "IEEE T-ASE 2026",
+ "summary": "Follow-Bench: Target trajectories, crowd dynamics, layouts, re-implemented planners, and safety/comfort metrics.",
+ "numbers": "Target trajectories, crowd dynamics, layouts, re-implemented planners, and safety/comfort metrics.",
+ "domain": ["social_navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["human", "environment"],
+ "measures": ["success", "distance", "constraints", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "indirect", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Collision avoidance and safety/comfort metrics support safety conclusions.", "reliability": "Repeated following episodes provide success/failure outcomes.", "robustness": "Different crowd dynamics and layouts are evaluated as changed conditions.", "resilience": "No post-disruption autonomous restoration is measured."}
+}

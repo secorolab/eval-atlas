@@ -1,0 +1,19 @@
+{
+ "id": "safelab",
+ "name": "SafeLab: An Interactive High-Fidelity Benchmark for Embodied Safety in Scientific Robotics",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://proceedings.mlr.press/v306/bai26e.html",
+ "cite": "",
+ "venue": "ICML 2026 / PMLR 306:5324-5347",
+ "summary": "SafeLab: 64 tasks across nine manipulation categories, 6,400 expert trajectories, Safe Success Rate, and 50 physical replays with 86% safety-outcome agreement.",
+ "numbers": "64 tasks across nine manipulation categories, 6,400 expert trajectories, Safe Success Rate, and 50 physical replays with 86% safety-outcome agreement.",
+ "domain": ["service", "manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["task", "objects", "environment", "disturbance"],
+ "measures": ["success", "collisions", "constraints", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit", "reliability": "indirect", "robustness": "proxy", "resilience": "absent"},
+ "why": {"safety": "Safe Success Rate and 50 physical replays score harmful/prohibited task outcomes.", "reliability": "Fixed task set and repeated trajectories yield repeated success/failure outcomes.", "robustness": "Diverse task/asset coverage supports transfer but is not a deliberate perturbation test.", "resilience": "No disruption followed by autonomous restoration is scored."}
+}

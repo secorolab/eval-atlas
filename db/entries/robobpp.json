@@ -1,0 +1,19 @@
+{
+ "id": "robobpp",
+ "name": "RoboBPP: Benchmarking Robotic Online Bin Packing with Physics-based Simulation",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://robot-bin-packing-benchmark.github.io/",
+ "cite": "",
+ "venue": "International Journal of Robotics Research (accepted 2026)",
+ "summary": "RoboBPP: Three industrial datasets; Math Pack, Physics Pack and Execution Pack; reachability, collisions, stability, collapsed placement and dangerous-operation metrics; online leaderboard.",
+ "numbers": "Three industrial datasets; Math Pack, Physics Pack and Execution Pack; reachability, collisions, stability, collapsed placement and dangerous-operation metrics; online leaderboard.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["objects", "environment", "disturbance"],
+ "measures": ["success", "collisions", "constraints", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit", "reliability": "indirect", "robustness": "explicit", "resilience": "absent"},
+ "why": {"safety": "Dangerous Operation is defined as the fraction of unsafe robotic actions and is scored in Execution Pack.", "reliability": "Sequential online packing trials provide repeated placement success/failure outcomes.", "robustness": "Three datasets and three increasing-realism settings are deliberate condition variations with measured sensitivity.", "resilience": "No autonomous restoration after a disruption is scored."}
+}

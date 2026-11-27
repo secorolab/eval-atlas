@@ -1,0 +1,19 @@
+{
+ "id": "humanthor",
+ "name": "Demonstrating HumanTHOR: A Simulation Platform and Benchmark for Human-Robot Collaboration in a Shared Workspace",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.15607/rss.2024.xx.029",
+ "cite": "",
+ "venue": "RSS 2024",
+ "summary": "HumanTHOR HRC benchmark: 565 navigation and 1,583 mobile-manipulation tasks across 10 scenes; SR, TWSR and adoption rate; user study with rule-based and oracle robots.",
+ "numbers": "565 navigation and 1,583 mobile-manipulation tasks across 10 scenes; SR, TWSR and adoption rate; user study with rule-based and oracle robots.",
+ "domain": ["service", "manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["human", "task", "environment"],
+ "measures": ["success", "time", "score", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "proxy", "resilience": "absent"},
+ "why": {"safety": "No direct collision, constraint or unsafe-state criterion was verified.", "reliability": "SR/TWSR over repeated task episodes support bounded reliability.", "robustness": "Different baseline agent levels and scene priors are generalisation evidence.", "resilience": "No disruption followed by autonomous restoration is scored."}
+}

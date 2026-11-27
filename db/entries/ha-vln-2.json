@@ -1,0 +1,19 @@
+{
+ "id": "ha-vln-2",
+ "name": "HA-VLN 2.0: An Open Benchmark and Leaderboard for Human-Aware Navigation in Discrete and Continuous Environments with Dynamic Multi-Human Interactions",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/iros61738.2026.11777155",
+ "cite": "",
+ "venue": "IROS 2026",
+ "summary": "HA-VLN 2.0 / HAPS 2.0: 16,844 instructions, dynamic multi-human interactions, SR/NE/CR/TCR metrics, and challenge toolkit.",
+ "numbers": "16,844 instructions, dynamic multi-human interactions, SR/NE/CR/TCR metrics, and challenge toolkit.",
+ "domain": ["social_navigation", "navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["human", "environment", "scenario"],
+ "measures": ["success", "distance", "collisions", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "indirect", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "CR and TCR are measured to evaluate human-aware navigation safety.", "reliability": "Agent success/failure is reported over fixed instruction sets.", "robustness": "Discrete/continuous settings and dynamic multi-human interactions are specified changed conditions.", "resilience": "No autonomous restoration after a collision or disruption is scored."}
+}

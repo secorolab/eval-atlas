@@ -1,0 +1,19 @@
+{
+ "id": "btpg",
+ "name": "BTPG: A Platform and Benchmark for Behavior Tree Planning in Everyday Service Robots",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.24963/ijcai.2025/969",
+ "cite": "",
+ "venue": "IJCAI 2025",
+ "summary": "BTPG: Four environments, three simulators, a dataset generator, common metrics, and execution-robustness tests with five seeds.",
+ "numbers": "Four environments, three simulators, a dataset generator, common metrics, and execution-robustness tests with five seeds.",
+ "domain": ["service"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task", "environment", "disturbance"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "explicit", "resilience": "absent"},
+ "why": {"safety": "No direct unsafe-state metric was verified.", "reliability": "Repeated planning/execution outcomes and timeout rates support bounded reliability.", "robustness": "Transition and observation noise parameters are applied and completion-rate drops reported.", "resilience": "No autonomous restoration after failure is scored."}
+}

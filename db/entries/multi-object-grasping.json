@@ -1,0 +1,19 @@
+{
+ "id": "multi-object-grasping",
+ "name": "Benchmarking Multi-Object Grasping",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/lra.2025.3595043",
+ "cite": "",
+ "venue": "IEEE Robotics and Automation Letters 10(9), 9510-9517",
+ "summary": "Multi-Object Grasping benchmark: OPO, APT and PTA protocols in pile/surface scenarios with PA, OSR, AR and CGPU metrics; baselines on three robotic grippers.",
+ "numbers": "OPO, APT and PTA protocols in pile/surface scenarios with PA, OSR, AR and CGPU metrics; baselines on three robotic grippers.",
+ "domain": ["manipulation"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["objects", "task"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "proxy", "resilience": "absent"},
+ "why": {"safety": "No unsafe-state or collision criterion is an evaluation target.", "reliability": "OSR and availability rate over repeated grasp trials support bounded reliability.", "robustness": "Pile/surface clutter is related to robustness but not a deliberate perturbation test.", "resilience": "No autonomous restoration after failure is scored."}
+}

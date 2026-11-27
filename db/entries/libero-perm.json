@@ -1,0 +1,19 @@
+{
+ "id": "libero-perm",
+ "name": "LIBERO-PeRM: Benchmarking Personalized Robotic Manipulation",
+ "kind": "candidate",
+ "status": "borderline",
+ "url": "https://neurips.cc/virtual/2026/poster/139040",
+ "cite": "",
+ "venue": "NeurIPS 2026 Evaluations and Datasets Track",
+ "summary": "LIBERO-PeRM: Five suites, 312 tasks, 37 preferences, paired demonstrations, task-success and preference-satisfaction metrics, and unseen-layout/task generalization tests.",
+ "numbers": "Five suites, 312 tasks, 37 preferences, paired demonstrations, task-success and preference-satisfaction metrics, and unseen-layout/task generalization tests.",
+ "domain": ["manipulation", "service"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task", "objects", "environment"],
+ "measures": ["success", "score", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "proxy", "robustness": "proxy", "resilience": "absent"},
+ "why": {"safety": "No direct unsafe-state or collision criterion was verified.", "reliability": "Task success and preference satisfaction are aggregate scores related to repeatable service.", "robustness": "Unseen layouts/tasks and preference conflicts are generalisation evidence, not deliberate perturbations.", "resilience": "No autonomous restoration after disruption is scored."}
+}

@@ -1170,3 +1170,264 @@ The following records apply the reusable screening prompt in [`inclusion_prompt.
 - **Decision:** include
 - **Provisional entry:** `robocup-logistics-league-2023`
 - **Dependability:** safety absent; reliability indirect; robustness indirect; resilience indirect
+
+---
+
+## Fourth sweep — targeted robots-or-drones-only supplement, 27 November 2026
+
+The following records apply the reusable screening prompt in [`inclusion_prompt.md`](inclusion_prompt.md). The full machine-readable result is [`screening-results-2026-11-27.json`](screening-results-2026-11-27.json). Twenty-one papers are `include` and six are `borderline` because dependability evidence is proxy-only. Accepted papers have provisional `status: "candidate"` entries; borderline papers use `status: "borderline"` so they appear in the website's **Borderline / manual review** filter. New exclusions are appended to [`exclusions.md`](exclusions.md); duplicates and previously excluded papers are recorded in the JSON result rather than re-screened.
+
+## 115. SafeLab: An Interactive High-Fidelity Benchmark for Embodied Safety in Scientific Robotics
+
+- **Authors / year:** Bai et al. (2026)
+- **Venue / DOI:** ICML 2026 / PMLR 306:5324-5347 — https://proceedings.mlr.press/v306/bai26e.html
+- **Benchmark:** SafeLab (suite)
+- **Decision:** include
+- **Provisional entry:** `safelab`
+- **Dependability:** safety explicit; reliability indirect; robustness proxy; resilience absent
+- **Caveat:** Simulation benchmark with physical replay validation.
+
+## 116. LIBERO-Safety: A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models
+
+- **Authors / year:** ECCV 2026 authors (2026)
+- **Venue / DOI:** ECCV 2026 — https://doi.org/10.1007/978-3-032-37627-5_28
+- **Benchmark:** LIBERO-Safety (suite)
+- **Decision:** include
+- **Provisional entry:** `libero-safety`
+- **Dependability:** safety explicit; reliability indirect; robustness explicit; resilience absent
+
+## 117. NavTrust: Benchmarking Trustworthiness for Embodied Navigation
+
+- **Authors / year:** IROS 2026 authors (2026)
+- **Venue / DOI:** IROS 2026 — https://doi.org/10.1109/iros61738.2026.11776802
+- **Benchmark:** NavTrust (suite)
+- **Decision:** include
+- **Provisional entry:** `navtrust`
+- **Dependability:** safety proxy; reliability indirect; robustness explicit; resilience absent
+- **Caveat:** Project page: https://navtrust.github.io/
+
+## 118. HA-VLN 2.0: An Open Benchmark and Leaderboard for Human-Aware Navigation in Discrete and Continuous Environments with Dynamic Multi-Human Interactions
+
+- **Authors / year:** Yifei Dong et al. (2026)
+- **Venue / DOI:** IROS 2026 — https://doi.org/10.1109/iros61738.2026.11777155
+- **Benchmark:** HA-VLN 2.0 / HAPS 2.0 (suite)
+- **Decision:** include
+- **Provisional entry:** `ha-vln-2`
+- **Dependability:** safety indirect; reliability indirect; robustness indirect; resilience absent
+- **Caveat:** Repository: https://github.com/UWMILab/HA-VLN
+
+## 119. Follow-Bench: A Unified Simulation Benchmark for Socially-Aware Robot Person Following
+
+- **Authors / year:** Hanjing Ye et al. (2026)
+- **Venue / DOI:** IEEE T-ASE 2026 — https://doi.org/10.1109/tase.2026.3757588
+- **Benchmark:** Follow-Bench (suite)
+- **Decision:** include
+- **Provisional entry:** `follow-bench`
+- **Dependability:** safety indirect; reliability indirect; robustness indirect; resilience absent
+
+## 120. NIABench: Assistance Without Interruption
+
+- **Authors / year:** IROS 2026 authors (2026)
+- **Venue / DOI:** IROS 2026 — https://doi.org/10.1109/iros61738.2026.11777120
+- **Benchmark:** NIABench (suite)
+- **Decision:** include
+- **Provisional entry:** `niabench`
+- **Dependability:** safety proxy; reliability indirect; robustness proxy; resilience absent
+- **Caveat:** Project: https://renytek13.github.io/assistance-without-interruption/
+
+## 121. REALM: A Real-to-Sim Validated Benchmark for Generalization in Robotic Manipulation
+
+- **Authors / year:** RA-L 2026 authors (2026)
+- **Venue / DOI:** IEEE Robotics and Automation Letters — https://doi.org/10.1109/lra.2026.3692088
+- **Benchmark:** REALM (suite)
+- **Decision:** include
+- **Provisional entry:** `realm`
+- **Dependability:** safety absent; reliability indirect; robustness explicit; resilience absent
+
+## 122. THE COLOSSEUM: A Benchmark for Evaluating Generalization for Robotic Manipulation
+
+- **Authors / year:** RSS 2024 authors (2024)
+- **Venue / DOI:** RSS 2024 — https://doi.org/10.15607/rss.2024.xx.133
+- **Benchmark:** COLOSSEUM (suite)
+- **Decision:** include
+- **Provisional entry:** `colosseum`
+- **Dependability:** safety absent; reliability indirect; robustness explicit; resilience absent
+
+## 123. IndoorUAV: Benchmarking Vision-Language UAV Navigation in Continuous Indoor Environments
+
+- **Authors / year:** Xu Liu, Yu Liu, Hanshuo Qiu, Yang Qirong, Zhouhui Lian (2026-06-23)
+- **Venue / DOI:** AAAI 2026 — https://doi.org/10.1609/aaai.v40i28.39562
+- **Benchmark:** IndoorUAV (suite)
+- **Decision:** include
+- **Provisional entry:** `indooruav`
+- **Dependability:** safety absent; reliability indirect; robustness indirect; resilience absent
+- **Caveat:** No direct collision/safety metric found.
+
+## 124. CognitiveDrone: A VLA Model and Evaluation Benchmark for Real-Time Cognitive Task Solving and Reasoning in UAVs
+
+- **Authors / year:** Artem Lykov et al. (2026)
+- **Venue / DOI:** IROS 2026 — https://doi.org/10.1109/iros61738.2026.11777558
+- **Benchmark:** CognitiveDroneBench (suite)
+- **Decision:** include
+- **Provisional entry:** `cognitivedrone`
+- **Dependability:** safety absent; reliability indirect; robustness proxy; resilience absent
+
+## 125. Benchmarking Multi-Object Grasping
+
+- **Authors / year:** Tianze Chen et al. (2025-08-04)
+- **Venue / DOI:** IEEE Robotics and Automation Letters 10(9), 9510-9517 — https://doi.org/10.1109/lra.2025.3595043
+- **Benchmark:** Multi-Object Grasping benchmark (suite)
+- **Decision:** include
+- **Provisional entry:** `multi-object-grasping`
+- **Dependability:** safety absent; reliability indirect; robustness proxy; resilience absent
+
+## 126. Benchmarking Dynamic Balancing Controllers for Humanoid Robots
+
+- **Authors / year:** Juan A. Castano et al. (2022-10-19)
+- **Venue / DOI:** Robotics 11(5), 114 — https://doi.org/10.3390/robotics11050114
+- **Benchmark:** Dynamic balancing benchmark (suite)
+- **Decision:** include
+- **Provisional entry:** `dynamic-balancing-humanoid`
+- **Dependability:** safety proxy; reliability indirect; robustness explicit; resilience indirect
+
+## 127. Benchmarking local motion planners for navigation of mobile manipulators
+
+- **Authors / year:** Sevag Tafnakaji et al. (2023)
+- **Venue / DOI:** IEEE SII 2023 — https://doi.org/10.1109/sii55687.2023.10039133
+- **Benchmark:** Local motion planner benchmark (suite)
+- **Decision:** include
+- **Provisional entry:** `mobile-manipulator-planner-benchmark`
+- **Dependability:** safety indirect; reliability indirect; robustness indirect; resilience absent
+
+## 128. Demonstrating HumanTHOR: A Simulation Platform and Benchmark for Human-Robot Collaboration in a Shared Workspace
+
+- **Authors / year:** Chenxu Wang, Boyuan Du, Jiaxin Xu, Peiyan Li, Di Guo, Huaping Liu (2024-06)
+- **Venue / DOI:** RSS 2024 — https://doi.org/10.15607/rss.2024.xx.029
+- **Benchmark:** HumanTHOR HRC benchmark (suite)
+- **Decision:** include
+- **Provisional entry:** `humanthor`
+- **Dependability:** safety absent; reliability indirect; robustness proxy; resilience absent
+
+## 129. BTPG: A Platform and Benchmark for Behavior Tree Planning in Everyday Service Robots
+
+- **Authors / year:** Xinglin Chen et al. (2025-09)
+- **Venue / DOI:** IJCAI 2025 — https://doi.org/10.24963/ijcai.2025/969
+- **Benchmark:** BTPG (suite)
+- **Decision:** include
+- **Provisional entry:** `btpg`
+- **Dependability:** safety absent; reliability indirect; robustness explicit; resilience absent
+
+## 130. Tactile Gym 2.0: Sim-to-Real Deep Reinforcement Learning for Comparing Low-cost High-Resolution Robot Touch
+
+- **Authors / year:** Yijiong Lin, John Lloyd, Alex Church, Nathan F. Lepora (2022-08-01)
+- **Venue / DOI:** IEEE Robotics and Automation Letters 7(4) — https://doi.org/10.1109/lra.2022.3195195
+- **Benchmark:** Tactile Gym 2.0 (suite)
+- **Decision:** include
+- **Provisional entry:** `tactile-gym-2`
+- **Dependability:** safety absent; reliability indirect; robustness indirect; resilience absent
+
+## 131. VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks
+
+- **Authors / year:** Shiduo Zhang et al. (2025)
+- **Venue / DOI:** ICCV 2025 — https://doi.org/10.1109/iccv51701.2025.01037
+- **Benchmark:** VLABench (suite)
+- **Decision:** include
+- **Provisional entry:** `vlabench`
+- **Dependability:** safety absent; reliability indirect; robustness proxy; resilience absent
+
+## 132. Real Garment Benchmark (RGBench): A Comprehensive Benchmark for Robotic Garment Manipulation Featuring a High-Fidelity Scalable Simulator
+
+- **Authors / year:** Wenlong Hu et al. (2026-03-14)
+- **Venue / DOI:** AAAI 2026 — https://doi.org/10.1609/aaai.v40i22.38894
+- **Benchmark:** RGBench (suite)
+- **Decision:** include
+- **Provisional entry:** `rgbench-garment`
+- **Dependability:** safety absent; reliability proxy; robustness explicit; resilience absent
+
+## 133. FetchBench: A Simulation Benchmark for Robot Fetching
+
+- **Authors / year:** Beining Han, Meenal Parakh, Derek Geng, Jack A. Defay, Gan Luyang, Jia Deng (2025)
+- **Venue / DOI:** CoRL 2024 / PMLR 270:3053-3071 — https://proceedings.mlr.press/v270/han25a.html
+- **Benchmark:** FetchBench (suite)
+- **Decision:** include
+- **Provisional entry:** `fetchbench`
+- **Dependability:** safety indirect; reliability indirect; robustness indirect; resilience absent
+
+## 134. RoboBPP: Benchmarking Robotic Online Bin Packing with Physics-based Simulation
+
+- **Authors / year:** Zhoufeng Wang, Hang Zhao, Juzhan Xu, Shishun Zhang, Ruizhen Hu, Chenyang Zhu, Zecui Zeng, Weiyan Zhu, Zeyu Xiong, Haibin Yu, Kai Xu (2026-11-09)
+- **Venue / DOI:** International Journal of Robotics Research (accepted 2026) — https://robot-bin-packing-benchmark.github.io/
+- **Benchmark:** RoboBPP (suite)
+- **Decision:** include
+- **Provisional entry:** `robobpp`
+- **Dependability:** safety explicit; reliability indirect; robustness explicit; resilience absent
+- **Caveat:** Acceptance evidence is from the official benchmark site rather than a final publisher record.
+
+## 135. The DroneHub: a multi-environment testbed for sustainability robotics
+
+- **Authors / year:** Yusuf Furkan Kaya, David Häusermann, Pham Huy Nguyen, Lachlan Orr, Mirko Kovač (2026-01-12)
+- **Venue / DOI:** npj Robotics 4, article 9 — https://doi.org/10.1038/s44182-025-00054-z
+- **Benchmark:** DroneHub (suite)
+- **Decision:** include
+- **Provisional entry:** `dronehub`
+- **Dependability:** safety explicit; reliability proxy; robustness indirect; resilience absent
+
+## 136. MQE: Unleashing the Power of Interaction with Multi-agent Quadruped Environment
+
+- **Authors / year:** Ziyan Xiong, Bo Chen, Shiyu Huang, Wei-Wei Tu, Zhaofeng He, Yang Gao (2024-10-14)
+- **Venue / DOI:** IROS 2024, pp. 5918-5924 — https://doi.org/10.1109/iros58592.2024.10801682
+- **Benchmark:** MQE (suite)
+- **Decision:** borderline
+- **Provisional entry:** `mqe`
+- **Dependability:** safety proxy; reliability proxy; robustness proxy; resilience absent
+- **Caveat:** proxy-only; manual review required
+
+## 137. Memory, Benchmark & Robots: A Benchmark for Solving Complex Tasks with Reinforcement Learning
+
+- **Authors / year:** Egor Cherepanov, Nikita Kachaev, Alexey K. Kovalev, Aleksandr I. Panov (2026-04-20)
+- **Venue / DOI:** ICLR 2026 — https://proceedings.iclr.cc/paper_files/paper/2026/hash/1088fffae5f2aa8c8324e4f45f62248d-Abstract-Conference.html
+- **Benchmark:** MIKASA / MIKASA-Robo (suite)
+- **Decision:** borderline
+- **Provisional entry:** `mikasa`
+- **Dependability:** safety absent; reliability proxy; robustness proxy; resilience absent
+- **Caveat:** proxy-only; manual review required
+
+## 138. KlaskTron-IL: A Contact-Rich Adversarial Imitation Learning Benchmark with a Validated Sim-to-Real Bridge
+
+- **Authors / year:** Nicklas Sohm, Aswin Ramachandran, Raffaello D’Andrea (2026-11-02)
+- **Venue / DOI:** CoRL 2026 (accepted; published proceedings not yet confirmed) — https://arxiv.org/abs/2611.03091
+- **Benchmark:** KlaskTron-IL (suite)
+- **Decision:** borderline
+- **Provisional entry:** `klasktron-il`
+- **Dependability:** safety proxy; reliability proxy; robustness proxy; resilience proxy
+- **Caveat:** proxy-only; manual review required
+
+## 139. LIBERO-PeRM: Benchmarking Personalized Robotic Manipulation
+
+- **Authors / year:** Zhixu Li, Keqian Tang, Litian Gong, Jingyu Yao, Wenqian Zhang, Tianze Xu, Zehao Wang, Yuping Wang, Junge Zhang, Jiachen Li (2026-09-25)
+- **Venue / DOI:** NeurIPS 2026 Evaluations and Datasets Track — https://neurips.cc/virtual/2026/poster/139040
+- **Benchmark:** LIBERO-PeRM (suite)
+- **Decision:** borderline
+- **Provisional entry:** `libero-perm`
+- **Dependability:** safety absent; reliability proxy; robustness proxy; resilience absent
+- **Caveat:** proxy-only; manual review required
+
+## 140. Human-centered Benchmarking for Socially-compliant Robot Navigation
+
+- **Authors / year:** Iaroslav Okunevich, Vincent Hilaire, Stéphane Galland, Olivier Lamotte, Liubov Shilova, Yassine Ruichek, Zhi Yan (2023-09-04)
+- **Venue / DOI:** ECMR 2023 — https://doi.org/10.1109/ecmr59166.2023.10256378
+- **Benchmark:** Human-centered social navigation benchmark (suite)
+- **Decision:** borderline
+- **Provisional entry:** `human-centered-social-nav`
+- **Dependability:** safety proxy; reliability proxy; robustness proxy; resilience absent
+- **Caveat:** proxy-only; manual review required
+
+## 141. Evolution Gym: A Large-Scale Benchmark for Evolving Soft Robots
+
+- **Authors / year:** Jagdeep Bhatia, Holly Jackson, Yunsheng Tian, Jie Xu, Wojciech Matusik (2021-12-06)
+- **Venue / DOI:** NeurIPS 2021 — https://proceedings.neurips.cc/paper/2021/hash/118921efba23fc329e6560b27861f0c2-Abstract.html
+- **Benchmark:** Evolution Gym (suite)
+- **Decision:** borderline
+- **Provisional entry:** `evolution-gym`
+- **Dependability:** safety absent; reliability proxy; robustness proxy; resilience absent
+- **Caveat:** proxy-only; manual review required

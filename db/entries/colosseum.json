@@ -1,0 +1,19 @@
+{
+ "id": "colosseum",
+ "name": "THE COLOSSEUM: A Benchmark for Evaluating Generalization for Robotic Manipulation",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.15607/rss.2024.xx.133",
+ "cite": "",
+ "venue": "RSS 2024",
+ "summary": "COLOSSEUM: 20 manipulation tasks and 14 perturbation axes; reported success-rate degradation of 30-50% and over 75% with combined perturbations.",
+ "numbers": "20 manipulation tasks and 14 perturbation axes; reported success-rate degradation of 30-50% and over 75% with combined perturbations.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["objects", "environment", "sensing", "disturbance"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "explicit", "resilience": "absent"},
+ "why": {"safety": "No direct safety criterion was verified.", "reliability": "Repeated task success outcomes are reported across perturbations.", "robustness": "Fourteen perturbation axes and combined perturbations are measured.", "resilience": "No autonomous restoration is scored."}
+}

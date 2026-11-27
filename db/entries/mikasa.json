@@ -1,0 +1,19 @@
+{
+ "id": "mikasa",
+ "name": "Memory, Benchmark & Robots: A Benchmark for Solving Complex Tasks with Reinforcement Learning",
+ "kind": "candidate",
+ "status": "borderline",
+ "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/1088fffae5f2aa8c8324e4f45f62248d-Abstract-Conference.html",
+ "cite": "",
+ "venue": "ICLR 2026",
+ "summary": "MIKASA / MIKASA-Robo: Memory taxonomy, 32 robot manipulation tasks, uniform Gym interface, online/offline RL and VLA baselines, expert trajectories, and reproducibility details.",
+ "numbers": "Memory taxonomy, 32 robot manipulation tasks, uniform Gym interface, online/offline RL and VLA baselines, expert trajectories, and reproducibility details.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task", "objects"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "proxy", "robustness": "proxy", "resilience": "absent"},
+ "why": {"safety": "No direct unsafe-state or collision criterion was verified.", "reliability": "Success rates and returns are aggregate scores related to repeatable task service.", "robustness": "Memory Type variations and partial observability are related to robustness but not deliberate perturbation tests.", "resilience": "No autonomous restoration after disruption is scored."}
+}

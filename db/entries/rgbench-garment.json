@@ -1,0 +1,19 @@
+{
+ "id": "rgbench-garment",
+ "name": "Real Garment Benchmark (RGBench): A Comprehensive Benchmark for Robotic Garment Manipulation Featuring a High-Fidelity Scalable Simulator",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1609/aaai.v40i22.38894",
+ "cite": "",
+ "venue": "AAAI 2026",
+ "summary": "RGBench: 6,000+ garment meshes, bimanual robot setup, grasp/fold/fling actions, sim-to-real metrics, and robot-mode interaction noise.",
+ "numbers": "6,000+ garment meshes, bimanual robot setup, grasp/fold/fling actions, sim-to-real metrics, and robot-mode interaction noise.",
+ "domain": ["manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["objects", "task", "sensing"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "proxy", "robustness": "explicit", "resilience": "absent"},
+ "why": {"safety": "No direct unsafe-state criterion was verified.", "reliability": "Sim-to-real shape metrics are related to repeatable manipulation but no service failure event is defined.", "robustness": "Robot-mode interaction noise is applied and simulation error degradation measured.", "resilience": "No autonomous restoration after disruption is scored."}
+}

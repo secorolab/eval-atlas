@@ -1,0 +1,19 @@
+{
+ "id": "mqe",
+ "name": "MQE: Unleashing the Power of Interaction with Multi-agent Quadruped Environment",
+ "kind": "candidate",
+ "status": "borderline",
+ "url": "https://doi.org/10.1109/iros58592.2024.10801682",
+ "cite": "",
+ "venue": "IROS 2024, pp. 5918-5924",
+ "summary": "MQE: Twelve predefined cooperative, competitive, low-level control and high-level planning tasks; hierarchical and SOTA MARL baselines; open-source Isaac Gym environment.",
+ "numbers": "Twelve predefined cooperative, competitive, low-level control and high-level planning tasks; hierarchical and SOTA MARL baselines; open-source Isaac Gym environment.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task", "scenario"],
+ "measures": ["score", "reward", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "proxy", "reliability": "proxy", "robustness": "proxy", "resilience": "absent"},
+ "why": {"safety": "Adversarial/collision-related interactions are related to safety but are not an explicit safety criterion.", "reliability": "Learning curves and task outcomes are aggregated scores related to repeatable service.", "robustness": "Diverse collaborative/adversarial tasks are generalisation evidence, not a deliberate perturbation test.", "resilience": "No autonomous restoration of service after disruption is scored."}
+}

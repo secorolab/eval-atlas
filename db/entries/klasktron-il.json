@@ -1,0 +1,19 @@
+{
+ "id": "klasktron-il",
+ "name": "KlaskTron-IL: A Contact-Rich Adversarial Imitation Learning Benchmark with a Validated Sim-to-Real Bridge",
+ "kind": "candidate",
+ "status": "borderline",
+ "url": "https://arxiv.org/abs/2611.03091",
+ "cite": "",
+ "venue": "CoRL 2026 (accepted; published proceedings not yet confirmed)",
+ "summary": "KlaskTron-IL: 80k physical human demonstration steps, 320k symmetry-augmented steps, synthetic expert trajectories up to 5M steps, diagnostic BC/GAIL/BC+RL baselines, and zero-shot hardware execution.",
+ "numbers": "80k physical human demonstration steps, 320k symmetry-augmented steps, synthetic expert trajectories up to 5M steps, diagnostic BC/GAIL/BC+RL baselines, and zero-shot hardware execution.",
+ "domain": ["sport", "manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["task", "disturbance", "robot"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "proxy", "reliability": "proxy", "robustness": "proxy", "resilience": "proxy"},
+ "why": {"safety": "Actuator-action limits and adversarial contact are related to safe execution but are not explicit safety criteria.", "reliability": "Goal differential and aggregated IL scores are related to repeatable service.", "robustness": "Contact-rich adversarial dynamics are related to robustness but are not a deliberate perturbation test.", "resilience": "Re-engagement after losing contact is read as recovery with extra assumptions."}
+}

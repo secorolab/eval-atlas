@@ -1,0 +1,19 @@
+{
+ "id": "cognitivedrone",
+ "name": "CognitiveDrone: A VLA Model and Evaluation Benchmark for Real-Time Cognitive Task Solving and Reasoning in UAVs",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/iros61738.2026.11777558",
+ "cite": "",
+ "venue": "IROS 2026",
+ "summary": "CognitiveDroneBench: Open-source simulation benchmark with high-fidelity UAV dynamics, three cognitive-task categories, and average success rate.",
+ "numbers": "Open-source simulation benchmark with high-fidelity UAV dynamics, three cognitive-task categories, and average success rate.",
+ "domain": ["aerial_maritime"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task", "environment"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "proxy", "resilience": "absent"},
+ "why": {"safety": "No direct safety or collision criterion was verified.", "reliability": "Average success rates across benchmark samples support bounded reliability.", "robustness": "Cognitive-category variation is related to robustness but is not a perturbation test.", "resilience": "No disruption and autonomous restoration are scored."}
+}

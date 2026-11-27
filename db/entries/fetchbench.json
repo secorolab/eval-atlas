@@ -1,0 +1,19 @@
+{
+ "id": "fetchbench",
+ "name": "FetchBench: A Simulation Benchmark for Robot Fetching",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://proceedings.mlr.press/v270/han25a.html",
+ "cite": "",
+ "venue": "CoRL 2024 / PMLR 270:3053-3071",
+ "summary": "FetchBench: Procedural scenes integrating grasping and motion planning; 6k test task instances; sense-plan-act and end-to-end baselines; bottleneck analysis.",
+ "numbers": "Procedural scenes integrating grasping and motion planning; 6k test task instances; sense-plan-act and end-to-end baselines; bottleneck analysis.",
+ "domain": ["manipulation", "navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task", "objects", "environment"],
+ "measures": ["success", "collisions", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "indirect", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Collision-free planning and grasp/retrieval bottlenecks are measured for another purpose but support a safety conclusion.", "reliability": "Repeated task instances yield success/failure outcomes (best baseline about 20% success).", "robustness": "Novel complex scenes and component ablations evaluate the same service under specified changed conditions.", "resilience": "No autonomous service restoration after a disruption is scored."}
+}

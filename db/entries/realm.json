@@ -1,0 +1,19 @@
+{
+ "id": "realm",
+ "name": "REALM: A Real-to-Sim Validated Benchmark for Generalization in Robotic Manipulation",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/lra.2026.3692088",
+ "cite": "",
+ "venue": "IEEE Robotics and Automation Letters",
+ "summary": "REALM: 15 perturbation factors, seven manipulation skills, 3,500+ objects, two task sets, and real-to-sim validation.",
+ "numbers": "15 perturbation factors, seven manipulation skills, 3,500+ objects, two task sets, and real-to-sim validation.",
+ "domain": ["manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["objects", "environment", "sensing", "disturbance"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "explicit", "resilience": "absent"},
+ "why": {"safety": "No direct unsafe-state or collision criterion was verified.", "reliability": "Success outcomes across repeated manipulation tasks support bounded reliability.", "robustness": "Fifteen perturbation factors and real-to-sim validation measure degradation.", "resilience": "No autonomous restoration after disruption is scored."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "dronehub",
+ "name": "The DroneHub: a multi-environment testbed for sustainability robotics",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1038/s44182-025-00054-z",
+ "cite": "",
+ "venue": "npj Robotics 4, article 9",
+ "summary": "DroneHub: Multi-environment aerial testbed with digital twin, published experiment protocols, rosbag/environment/interaction logging, safety induction, risk assessment, hazard identification and emergency protocols.",
+ "numbers": "Multi-environment aerial testbed with digital twin, published experiment protocols, rosbag/environment/interaction logging, safety induction, risk assessment, hazard identification and emergency protocols.",
+ "domain": ["aerial_maritime", "rescue"],
+ "setting": "field",
+ "fidelity": ["field"],
+ "variation": ["environment", "weather", "scenario"],
+ "measures": ["success", "constraints", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "explicit", "reliability": "proxy", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Mandatory safety induction, risk assessments, hazard identification, emergency protocols and clearance/safety requirements are defined.", "reliability": "Structured logging and FAIR metadata support repeatable experiments but do not define a service-failure event.", "robustness": "Reconfigurable construction, biosphere and infrastructure zones are specified changed operating conditions.", "resilience": "No autonomous restoration after a disruption is scored."}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "niabench",
+ "name": "NIABench: Assistance Without Interruption",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/iros61738.2026.11777120",
+ "cite": "",
+ "venue": "IROS 2026",
+ "summary": "NIABench: AI2-THOR scripted human-task episodes, four domestic environments, per-decision and task-level metrics, plus real-world scenarios.",
+ "numbers": "AI2-THOR scripted human-task episodes, four domestic environments, per-decision and task-level metrics, plus real-world scenarios.",
+ "domain": ["service", "manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["task", "human", "environment"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "proxy", "reliability": "indirect", "robustness": "proxy", "resilience": "absent"},
+ "why": {"safety": "Avoiding harmful interruption is related to safety but no explicit harm/collision criterion was verified.", "reliability": "Per-decision and task-level outcomes provide repeated success/failure evidence.", "robustness": "Four environments and real-world scenarios are generalisation evidence.", "resilience": "No disruption followed by autonomous restoration is scored."}
+}

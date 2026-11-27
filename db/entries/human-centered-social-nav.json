@@ -1,0 +1,19 @@
+{
+ "id": "human-centered-social-nav",
+ "name": "Human-centered Benchmarking for Socially-compliant Robot Navigation",
+ "kind": "candidate",
+ "status": "borderline",
+ "url": "https://doi.org/10.1109/ecmr59166.2023.10256378",
+ "cite": "",
+ "venue": "ECMR 2023",
+ "summary": "Human-centered social navigation benchmark: End-to-end reproducible protocol, RoSAS human-centered metrics, robot-centered metrics, four navigation methods, and publicly available integration scheme.",
+ "numbers": "End-to-end reproducible protocol, RoSAS human-centered metrics, robot-centered metrics, four navigation methods, and publicly available integration scheme.",
+ "domain": ["social_navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["human", "environment"],
+ "measures": ["success", "time", "distance", "score"],
+ "criterion": "unspecified",
+ "props": {"safety": "proxy", "reliability": "proxy", "robustness": "proxy", "resilience": "absent"},
+ "why": {"safety": "High social compatibility is described as efficient, safe and socially acceptable behaviour but safety is not measured directly.", "reliability": "Extra time/distance ratios are aggregate scores related to repeatable service.", "robustness": "Comparison of four navigation methods is generalisation evidence, not a perturbation test.", "resilience": "No autonomous restoration after disruption is scored."}
+}

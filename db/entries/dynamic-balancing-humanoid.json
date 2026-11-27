@@ -1,0 +1,19 @@
+{
+ "id": "dynamic-balancing-humanoid",
+ "name": "Benchmarking Dynamic Balancing Controllers for Humanoid Robots",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.3390/robotics11050114",
+ "cite": "",
+ "venue": "Robotics 11(5), 114",
+ "summary": "Dynamic balancing benchmark: Controlled impulse and periodic disturbances with KPIs: CoM deviation, settling time, orientation, PGM, ankle torque and CoP; simulation and real robot.",
+ "numbers": "Controlled impulse and periodic disturbances with KPIs: CoM deviation, settling time, orientation, PGM, ankle torque and CoP; simulation and real robot.",
+ "domain": ["control"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["disturbance", "robot"],
+ "measures": ["success", "time", "cost", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "proxy", "reliability": "indirect", "robustness": "explicit", "resilience": "indirect"},
+ "why": {"safety": "Constraint and fall-related KPIs are related to safety but not framed as explicit safety criteria.", "reliability": "Repeated disturbance trials report settling and stability outcomes.", "robustness": "Impulsive and quasi-static periodic disturbances are applied and KPI degradation measured.", "resilience": "Recovery phases and settling time after disturbances are observed but task-service restoration is not scored."}
+}

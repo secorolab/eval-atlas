@@ -1,0 +1,19 @@
+{
+ "id": "vlabench",
+ "name": "VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/iccv51701.2025.01037",
+ "cite": "",
+ "venue": "ICCV 2025",
+ "summary": "VLABench: Large-scale language-conditioned manipulation task suite with long-horizon reasoning and generalisation-oriented splits.",
+ "numbers": "Large-scale language-conditioned manipulation task suite with long-horizon reasoning and generalisation-oriented splits.",
+ "domain": ["manipulation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task", "objects", "environment"],
+ "measures": ["success", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "proxy", "resilience": "absent"},
+ "why": {"safety": "No direct collision or unsafe-state criterion was verified.", "reliability": "Success rates over repeated manipulation tasks support bounded reliability.", "robustness": "Unseen-task generalisation is related to robustness but is not a perturbation test.", "resilience": "No autonomous restoration after disruption is scored."}
+}

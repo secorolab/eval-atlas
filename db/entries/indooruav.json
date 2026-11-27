@@ -1,0 +1,19 @@
+{
+ "id": "indooruav",
+ "name": "IndoorUAV: Benchmarking Vision-Language UAV Navigation in Continuous Indoor Environments",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1609/aaai.v40i28.39562",
+ "cite": "",
+ "venue": "AAAI 2026",
+ "summary": "IndoorUAV: 1,000+ indoor scenes, 16,000+ trajectories, VLN/VLA subsets, SR/NDTW/NE/OSR metrics, and seen/unseen splits.",
+ "numbers": "1,000+ indoor scenes, 16,000+ trajectories, VLN/VLA subsets, SR/NDTW/NE/OSR metrics, and seen/unseen splits.",
+ "domain": ["aerial_maritime", "navigation"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["environment", "task", "scenario"],
+ "measures": ["success", "distance", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "No direct collision or safety metric was found; SR is not treated as safety.", "reliability": "Repeated SR/OSR outcomes support bounded navigation reliability.", "robustness": "Seen/unseen splits and diverse indoor scenes are specified changed conditions.", "resilience": "No post-disruption autonomous restoration is scored."}
+}

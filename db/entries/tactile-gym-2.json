@@ -1,0 +1,19 @@
+{
+ "id": "tactile-gym-2",
+ "name": "Tactile Gym 2.0: Sim-to-Real Deep Reinforcement Learning for Comparing Low-cost High-Resolution Robot Touch",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/lra.2022.3195195",
+ "cite": "",
+ "venue": "IEEE Robotics and Automation Letters 7(4)",
+ "summary": "Tactile Gym 2.0: Three physically interactive tasks, three tactile sensors, sim-to-real policies, open-source gym environments, and real-world validation.",
+ "numbers": "Three physically interactive tasks, three tactile sensors, sim-to-real policies, open-source gym environments, and real-world validation.",
+ "domain": ["manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["robot", "sensing"],
+ "measures": ["success", "score", "statistics"],
+ "criterion": "unspecified",
+ "props": {"safety": "absent", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "No direct safety criterion was verified.", "reliability": "Task success outcomes are repeated across sensors and real-world trials.", "robustness": "Sim-to-real transfer and sensor differences are specified changed conditions.", "resilience": "No autonomous restoration after disruption is scored."}
+}

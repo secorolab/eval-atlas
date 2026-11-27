@@ -820,3 +820,1437 @@ papers remain distinguishable. Nothing here is added to `../references.bib` or `
 - **Evidence / quote:** Abstract: 'we describe the mechanical design of the system, its initial software stack and evaluate the repeatability of motions executed by the proposed robot arm design'; 'CloudGripper-Rope-100 ... serves as a proof of concept'.
 - **Screened:** 2026-11-20
 - **Notes:** Peer review and recency verified; exclusion is on Gate 3 only.
+
+---
+
+## Fourth sweep — targeted robots-or-drones-only supplement, 27 November 2026
+
+## Benchmarking the safety of large language models for robotic health attendant control
+
+- **Authors / year:** Mahiro Nakao, Kazuhiro Takemoto (2026)
+- **URL / DOI:** https://doi.org/10.1098/rsos.261022
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Evaluates LLM action plans rather than a complete robot task outcome.
+- **Evidence / quote:** 270 harmful and 270 benign instructions are scored by LLM-as-judge and violated-principle lists; no robot execution or closed-loop task outcome is evaluated.
+- **Screened:** 2026-11-27
+- **Notes:** Peer-reviewed simulation-only action-plan safety benchmark; fails the reusable complete-robot-task gate.
+
+## SafeVLA-Bench: A Benchmark for the Success-Safety Gap in Vision-Language-Action Models
+
+- **Authors / year:** Jialiang Fan et al. (2026)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2606.00773
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** No verified peer-reviewed acceptance.
+- **Evidence / quote:** arXiv v3 2026-10-02 record has no accepted venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## RoboPRO: A Perturbation-Resilient and Obstacle-Aware Benchmark for Robotic Manipulation
+
+- **Authors / year:** RoboPRO authors (2026)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2611.26971
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** No verified peer-reviewed acceptance.
+- **Evidence / quote:** arXiv submitted 2026-11-20 with no acceptance venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## KinoUAV: A benchmark for kinematic UAV planning
+
+- **Authors / year:** KinoUAV authors (2026)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2610.30609
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** No verified peer-reviewed acceptance.
+- **Evidence / quote:** arXiv submitted 2026-10-22 with no acceptance venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## SafeStage: Evaluating Safety Before, During, and After Vision-Language-Conditioned Robot Manipulation
+
+- **Authors / year:** SafeStage authors (2026)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2609.21223
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** No verified peer-reviewed acceptance.
+- **Evidence / quote:** arXiv-only DOI with no accepted venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## SafeRelBench: A Spatial-Relation-Aware Benchmark for Process-Level Safety in VLM-Driven Embodied Agents
+
+- **Authors / year:** SafeRelBench authors (2026)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2607.14543
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** No verified peer-reviewed acceptance.
+- **Evidence / quote:** arXiv-only DOI with no accepted venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## LIBERO-RIG: A Hardware-Setup Robustness Benchmark for Vision-Language-Action Models
+
+- **Authors / year:** Andrea Yaoyun Cui et al. (2026)
+- **URL / DOI:** https://arxiv.org/abs/2610.18843
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** No verified peer-reviewed acceptance.
+- **Evidence / quote:** arXiv v1 dated 2026-10-13; no publisher, DOI, proceedings, or accepted-version record was verified.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## LIBERO-Industry: Benchmarking Robotic Manipulation under Industrial Process Constraints
+
+- **Authors / year:** LIBERO-Industry authors (2026)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2610.16782
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** No verified peer-reviewed acceptance.
+- **Evidence / quote:** arXiv-only DOI with no accepted venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## HomeLoop: A Benchmark for Long-Horizon Embodied Home Robotics
+
+- **Authors / year:** HomeLoop authors (2026)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2609.10243
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** No verified peer-reviewed acceptance.
+- **Evidence / quote:** arXiv-only DOI with no accepted venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## ESARBench: A Benchmark for Agentic UAV Embodied Search and Rescue
+
+- **Authors / year:** Daoxuan Zhang et al. (2026)
+- **URL / DOI:** https://arxiv.org/abs/2605.01371
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** No verified peer-reviewed acceptance.
+- **Evidence / quote:** arXiv submitted 2026-05-02; no acceptance venue found.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Unified Humanoid Fall-Safety Policy from A Few Demonstrations
+
+- **Authors / year:** Zhengjie Xu et al. (2026)
+- **URL / DOI:** https://doi.org/10.1109/icra57385.2026.11696999
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Method paper without a distinct reusable benchmark contribution.
+- **Evidence / quote:** ICRA 2026 paper proposes a fall-safety policy; internal evaluations validate the method rather than define an independent benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Measuring the Robustness of Multi-Agent Reinforcement Learning Systems under Partial Agent Failure
+
+- **Authors / year:** Multi-agent RL authors (2025)
+- **URL / DOI:** https://doi.org/10.1145/3759355.3759373
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Method/evaluation study without a reusable robotics benchmark.
+- **Evidence / quote:** ACM IntRob 2025 study evaluates MARL under partial agent failure but does not define a reusable robot/drone benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## PADRE - A Repository for Research on Fault Detection and Isolation of Unmanned Aerial Vehicle Propellers
+
+- **Authors / year:** Radoslaw Puchalski et al. (2024)
+- **URL / DOI:** https://doi.org/10.1007/s10846-024-02101-7
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Fault-measurement repository/dataset without complete robot task outcomes.
+- **Evidence / quote:** Documents propeller fault classes and quality indicators for classifiers, but no closed-loop UAV mission or robot task protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## How Long Until Your Robot Ignores You? A Safety Benchmark for LLM Orchestrators in Human-Humanoid Collaboration
+
+- **Authors / year:** Aulon Bajrami, Mohamed Elshamouty, Werner Kraus (2026)
+- **URL / DOI:** https://arxiv.org/abs/2609.07288
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Acceptance not verified beyond arXiv metadata.
+- **Evidence / quote:** arXiv front matter claims acceptance at IEEE CBS 2026, but no proceedings DOI or publisher record was verified.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## CERBERUS: Autonomous Legged and Aerial Robotic Exploration in the Tunnel and Urban Circuits of the DARPA Subterranean Challenge
+
+- **Authors / year:** Marco Tranzatto et al. (2022)
+- **URL / DOI:** https://doi.org/10.55417/fr.2022011
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Team/system competition report rather than a distinct reusable benchmark contribution.
+- **Evidence / quote:** Paper reports deployment and lessons from DARPA SubT circuits; scoring rules belong to the challenge, but the paper does not define the benchmark.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## ZEST: Zero-shot embodied skill transfer for athletic robot control
+
+- **Authors / year:** Jean Pierre Sleiman et al. (2026)
+- **URL / DOI:** https://doi.org/10.1126/scirobotics.aec7695
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Method paper with internal stress tests rather than a reusable benchmark.
+- **Evidence / quote:** Science Robotics article introduces a motion-imitation framework; controlled robustness tests validate the method and do not define a benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Toward Active Object Detection for UAVs in the Wild: A Large-Scale Dataset, Benchmark and Method
+
+- **Authors / year:** Tianpeng Liu et al. (2026)
+- **URL / DOI:** https://arxiv.org/abs/2607.09078
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** No verified peer-reviewed acceptance.
+- **Evidence / quote:** arXiv v1 says SUBMITTING TO IEEE TPAMI; the cited IEEE DOI was not verified.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## The Drone-vs-Bird Detection Grand Challenge at ICASSP 2023: A Review of Methods and Results
+
+- **Authors / year:** ICASSP challenge authors (2024)
+- **URL / DOI:** https://doi.org/10.1109/ojsp.2024.3379073
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** scope
+- **Reason:** Evaluated system is a detector, not a robot or drone under test.
+- **Evidence / quote:** Challenge evaluates drone-vs-bird image/audio detection methods; no robot or drone system execution is the benchmark target.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Use of multi-domain robots in search and rescue operations - Contributions of the ICARUS team to the euRathlon 2015 challenge
+
+- **Authors / year:** ICARUS team (2016)
+- **URL / DOI:** https://doi.org/10.1109/oceansap.2016.7485354
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** recency
+- **Reason:** Published before the rolling cutoff.
+- **Evidence / quote:** IEEE OCEANS Asia-Pacific 2016 paper; final publication date is before 2021-11-27.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Towards Measurement of Advanced Mobile Manipulator Performance for Assembly Applications
+
+- **Authors / year:** NIST authors (2016)
+- **URL / DOI:** https://doi.org/10.6028/nist.tn.2108
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** recency
+- **Reason:** Published before the rolling cutoff.
+- **Evidence / quote:** NIST Technical Note 2108 (2016); final publication date is before 2021-11-27.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Performance measurement of mobile manipulators
+
+- **Authors / year:** SPIE authors (2015)
+- **URL / DOI:** https://doi.org/10.1117/12.2177344
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** recency
+- **Reason:** Published before the rolling cutoff.
+- **Evidence / quote:** SPIE paper from 2015; final publication date is before 2021-11-27.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Towards Benchmarking Human-Aware Social Robot Navigation: A New Perspective and Metrics
+
+- **Authors / year:** RO-MAN 2023 authors (2023)
+- **URL / DOI:** https://doi.org/10.1109/ro-man57019.2023.10309398
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Metrics/perspective paper without a distinct reusable benchmark protocol.
+- **Evidence / quote:** Peer-reviewed RO-MAN paper proposes metrics/perspective but does not define a new reusable benchmark with task set, conditions and protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Multi-Aerial Robotic System for Power Line Inspection and Maintenance: Comparative Analysis From the AERIAL-CORE Final Experiments
+
+- **Authors / year:** AERIAL-CORE authors (2025)
+- **URL / DOI:** https://doi.org/10.1109/tfr.2025.3586991
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Comparative field-experiment report rather than a reusable benchmark.
+- **Evidence / quote:** IEEE TFR paper reports final experimental comparisons of a multi-aerial system; no independent benchmark protocol or leaderboard is defined.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Mobile Manipulator Based Framework for Dataset Generation and Algorithm Testing
+
+- **Authors / year:** OpenAlex record authors (2017)
+- **URL / DOI:** https://openalex.org/W2530625472
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Peer-review status could not be verified.
+- **Evidence / quote:** OpenAlex record only; no publisher, proceedings, or DOI evidence of peer-reviewed acceptance was found.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Microsoft robotics soccer challenge: movement optimization of a quadruped robot
+
+- **Authors / year:** Repository record authors (2024)
+- **URL / DOI:** https://doi.org/10.34626/c55h-be87
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Peer-review status could not be verified.
+- **Evidence / quote:** Repository/thesis-style record; no peer-reviewed proceedings or publisher record was verified.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Real-to-Sim Robot Policy Evaluation with Gaussian Splatting Simulation of Soft-Body Interactions
+
+- **Authors / year:** ICRA 2026 authors (2026)
+- **URL / DOI:** https://doi.org/10.1109/icra57385.2026.11696757
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Simulation/policy-evaluation method with internal experiments, not a reusable benchmark.
+- **Evidence / quote:** ICRA 2026 paper introduces a Gaussian-splatting simulation evaluation framework; no distinct benchmark protocol and task suite was verified.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Automatic Aorta Segmentation with Heavily Augmented, High-Resolution 3-D ResUNet: Contribution to the SEG.A Challenge
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/2310.15827
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** scope
+- **Reason:** Medical image segmentation challenge contribution
+- **Evidence / quote:** Medical image segmentation challenge contribution; non-robot, no robotic execution or dependability benchmark.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## AIM 2025 Rip Current Segmentation (RipSeg) Challenge Report
+
+- **Authors / year:** n/a (2025)
+- **URL / DOI:** https://arxiv.org/abs/2508.13401
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** scope
+- **Reason:** Computer-vision challenge on rip-current segmentation
+- **Evidence / quote:** Computer-vision challenge on rip-current segmentation; no robots and arXiv-only.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## VQualA 2025 Challenge on Visual Quality Comparison for Large Multimodal Models: Methods and Results
+
+- **Authors / year:** n/a (2025)
+- **URL / DOI:** https://arxiv.org/abs/2509.09190
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** scope
+- **Reason:** Multimodal model visual-quality challenge
+- **Evidence / quote:** Multimodal model visual-quality challenge; non-robot, arXiv-only.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Technical Report for ICRA 2025 GOOSE 3D Semantic Segmentation Challenge: Adaptive Point Cloud Understanding for Heterogeneous Robotic Systems
+
+- **Authors / year:** n/a (2025)
+- **URL / DOI:** https://arxiv.org/abs/2506.06995
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Robotics challenge technical report but only an arXiv preprint
+- **Evidence / quote:** Robotics challenge technical report but only an arXiv preprint; fails peer-review hard gate.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Robo2Process: Benchmarking and Learning Process-Aware Understanding in Vision-Language Robotic Manipulation
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2606.13040
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only benchmark paper
+- **Evidence / quote:** arXiv-only benchmark paper; no peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Principles and Guidelines for Evaluating Social Robot Navigation Algorithms
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1145/3700599
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Not a distinct reusable benchmark with protocol, conditions and outcomes.
+- **Evidence / quote:** Peer-reviewed evaluation guidelines/metrics paper but does not introduce a distinct reusable benchmark with protocol, conditions and outcomes.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## PhAIL: A Real-Robot VLA Benchmark and Distributional Methodology
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2605.29710
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Real-robot VLA benchmark but arXiv-only
+- **Evidence / quote:** Real-robot VLA benchmark but arXiv-only; fails peer-reviewed gate.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2611.26444
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only benchmark
+- **Evidence / quote:** arXiv-only benchmark; no peer-reviewed publication.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## LABIT: Long-Horizon Robotic Assembly Benchmark for Industrial Tasks
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2610.16398
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Robotic assembly benchmark but only an arXiv preprint.
+- **Evidence / quote:** Robotic assembly benchmark but only an arXiv preprint.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/2611.11789
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only, simulation-centric task generation/evaluation framework
+- **Evidence / quote:** arXiv-only, simulation-centric task generation/evaluation framework; no peer-reviewed dependability evidence.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## CUHK-EE Systems for the vTAD Challenge at NCMMSC 2025
+
+- **Authors / year:** n/a (2025)
+- **URL / DOI:** https://arxiv.org/abs/2507.23266
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** scope
+- **Reason:** Speech/audio challenge system (vTAD), non-robot and arXiv-only.
+- **Evidence / quote:** Speech/audio challenge system (vTAD), non-robot and arXiv-only.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Benchmarking the Energy Cost of Assurance in Neuromorphic Edge Robotics
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2603.13880
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Assurance/energy benchmarking relevant to dependability, but arXiv-only and no peer-reviewed venue.
+- **Evidence / quote:** Assurance/energy benchmarking relevant to dependability, but arXiv-only and no peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## ARCGym: Benchmarking Deep Reinforcement Learning in Autonomous Robotic Colonoscopy
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/2609.22803
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Medical robotic colonoscopy simulation benchmark, arXiv-only
+- **Evidence / quote:** Medical robotic colonoscopy simulation benchmark, arXiv-only; also no real-robot dependability evidence.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## A Real-World Grasping-in-Clutter Performance Evaluation Benchmark for Robotic Food Waste Sorting
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2602.18835
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Real-world robot evaluation benchmark but only arXiv DOI
+- **Evidence / quote:** Real-world robot evaluation benchmark but only arXiv DOI; peer-review hard gate fails.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Verification and validation of an automated robot inspection cell for automotive body-in-white: a use case for the VALU3S ECSEL project
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.12688/openreseurope.13627.1
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Not a distinct reusable benchmark with protocol, conditions and outcomes.
+- **Evidence / quote:** Peer-reviewed V&V case study with dependability evidence, but a single use case rather than a distinct reusable benchmark/challenge.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## UMI-Bench 1.0: An Open and Reproducible Real-World Benchmark for Tabletop Robotic Manipulation with UMI Data
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2606.10382
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Real-world tabletop benchmark but arXiv-only
+- **Evidence / quote:** Real-world tabletop benchmark but arXiv-only; no peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## UAV-Flow++: A Unified Suite for Benchmarking and Learning Language-Guided UAV Flight
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2611.17163
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** UAV flight benchmark suite but arXiv-only
+- **Evidence / quote:** UAV flight benchmark suite but arXiv-only; fails peer-review gate.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## UAV-CAS: A Calibrated Digital-Twin Dataset for Intrusion Detection in UAV Swarm Networks
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/2606.17845
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only digital-twin dataset for UAV swarm intrusion detection
+- **Evidence / quote:** arXiv-only digital-twin dataset for UAV swarm intrusion detection; dataset-only and no peer review.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Towards Data-Driven Metrics for Social Robot Navigation Benchmarking
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/2509.01251
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Benchmarking-metrics paper but arXiv-only and no distinct reusable benchmark release.
+- **Evidence / quote:** Benchmarking-metrics paper but arXiv-only and no distinct reusable benchmark release.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Stanford Pupper: A Low-Cost Agile Quadruped Robot for Benchmarking and Education
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/2110.00736
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Quadruped benchmarking platform paper but arXiv-only and primarily hardware/education rather than a dependability benchmark.
+- **Evidence / quote:** Quadruped benchmarking platform paper but arXiv-only and primarily hardware/education rather than a dependability benchmark.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## SBFT Tool Competition 2025 -- Java Test Case Generation Track
+
+- **Authors / year:** n/a (2025)
+- **URL / DOI:** https://arxiv.org/abs/2504.09168
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** scope
+- **Reason:** Software-testing tool competition for Java, non-robot and arXiv-only.
+- **Evidence / quote:** Software-testing tool competition for Java, non-robot and arXiv-only.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2609.31507
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** UAV navigation benchmark but arXiv-only
+- **Evidence / quote:** UAV navigation benchmark but arXiv-only; fails peer-review gate.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## RoboWM-Bench: A Benchmark for Evaluating World Models in Robotic Manipulation
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2604.19092
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** World-model evaluation benchmark for manipulation but arXiv-only.
+- **Evidence / quote:** World-model evaluation benchmark for manipulation but arXiv-only.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## RobotValues: Evaluating Household Robots When Human Values Conflict
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2606.03312
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Household-robot evaluation benchmark but arXiv-only
+- **Evidence / quote:** Household-robot evaluation benchmark but arXiv-only; no peer-reviewed protocol/outcomes.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## RoboBugBench: Benchmarking Automated Repair of Real Robot Software Under an Audited Behavioral Oracle
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2610.16369
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Dependability-relevant real-robot software benchmark with audited oracle, but only an arXiv preprint.
+- **Evidence / quote:** Dependability-relevant real-robot software benchmark with audited oracle, but only an arXiv preprint.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## RESONATE: real-world social navigation benchmark dataset
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.5281/zenodo.23763543
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Not a distinct reusable benchmark with protocol, conditions and outcomes.
+- **Evidence / quote:** Zenodo dataset deposit only; dataset-only with no peer-reviewed benchmark protocol or dependability outcomes.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Proceedings of the Dialogue Robot Competition 2023
+
+- **Authors / year:** n/a (2023)
+- **URL / DOI:** https://arxiv.org/abs/2312.14430
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Robot competition proceedings but arXiv-only
+- **Evidence / quote:** Robot competition proceedings but arXiv-only; fails peer-reviewed gate and scope is dialogue rather than dependability.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## PhysicsMind: Sim and Real Mechanics Benchmarking for Physical Reasoning and Prediction in Foundational VLMs and World Models
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2601.16007
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Sim-and-real reasoning benchmark but arXiv-only
+- **Evidence / quote:** Sim-and-real reasoning benchmark but arXiv-only; no peer-reviewed publication.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Physical AI for Intralogistics: Benchmarking the NVIDIA Sim-to-Real Ecosystem for Cosmos-Enhanced COMPASS Navigation on Industrial Mobile Robots
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2610.28432
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Industrial mobile robot sim-to-real benchmarking but arXiv-only
+- **Evidence / quote:** Industrial mobile robot sim-to-real benchmarking but arXiv-only; peer-review hard gate fails.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## MyoChallenge 2025: A New Benchmark for Human Athletic Intelligence
+
+- **Authors / year:** n/a (2025)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2605.15650
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Challenge/benchmark paper but arXiv-only and musculoskeletal simulation of human athletic tasks rather than a robot benchmark.
+- **Evidence / quote:** Challenge/benchmark paper but arXiv-only and musculoskeletal simulation of human athletic tasks rather than a robot benchmark.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## MMOT: The First Challenging Benchmark for Drone-based Multispectral Multi-Object Tracking
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.52202/085713-4874
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Not a distinct reusable benchmark with protocol, conditions and outcomes.
+- **Evidence / quote:** Drone-based multi-object tracking benchmark that is essentially a vision dataset challenge with no robot execution or dependability evidence.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Metrics vs Surveys: An Analysis for Human-Aligned Benchmarking in Social Robot Navigation
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1109/ro-man72286.2026.11714815
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Not a distinct reusable benchmark with protocol, conditions and outcomes.
+- **Evidence / quote:** Peer-reviewed analysis of existing metrics/benchmarking practices rather than a new reusable benchmark with protocol and outcomes.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## ManipScope: A Diagnostic Benchmark for Instruction Following and Generalization in Robotic Manipulation
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2611.27305
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Diagnostic manipulation benchmark with generalization focus but arXiv-only.
+- **Evidence / quote:** Diagnostic manipulation benchmark with generalization focus but arXiv-only.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Trust in Robot Benchmarking and Benchmarking for Trustworthy Robots
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1007/978-3-031-55817-7_3
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Springer chapter discussing trust in robot benchmarking
+- **Evidence / quote:** Springer chapter discussing trust in robot benchmarking; conceptual, no defined reusable protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## HomeLoop: A Simulation Framework and Benchmark for Robot-IoT Coordination in Everyday Domestic Assistance and Safety
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2611.08914
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** HomeLoop robot-IoT benchmark has only an arXiv DOI
+- **Evidence / quote:** HomeLoop robot-IoT benchmark has only an arXiv DOI; acceptance unverified.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Comprehensive Review of Drones Collision Avoidance Schemes: Challenges and Open Issues
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1109/tits.2024.3375893
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Review of drone collision-avoidance schemes
+- **Evidence / quote:** Review of drone collision-avoidance schemes; no new reusable benchmark.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Sonar-Based Deep Learning in Underwater Robotics: Overview, Robustness, and Challenges
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1109/joe.2025.3531933
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Overview of sonar deep learning in underwater robotics
+- **Evidence / quote:** Overview of sonar deep learning in underwater robotics; review, no benchmark.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Human–Robot Interaction: Safety, Standardization, and Benchmarking
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1201/9781315213781
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Book on HRI safety, standardization and benchmarking
+- **Evidence / quote:** Book on HRI safety, standardization and benchmarking; no specific reusable benchmark.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Clinical translation and engineering challenges of soft robotic cardiac sleeves for heart failure
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1038/s41467-026-76596-z
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Clinical/engineering challenges review of cardiac sleeves
+- **Evidence / quote:** Clinical/engineering challenges review of cardiac sleeves; no benchmark.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Applications of unmanned aerial vehicle (UAV) in road safety, traffic and highway infrastructure management: Recent advances and challenges
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1016/j.tra.2020.09.018
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** scope
+- **Reason:** UAV traffic/highway infrastructure review
+- **Evidence / quote:** UAV traffic/highway infrastructure review; traffic application, no robot benchmark.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Human-Robot collaboration in surgery: Advances and challenges towards autonomous surgical assistants
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/2507.11460
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only review of human-robot collaboration in surgery
+- **Evidence / quote:** arXiv-only review of human-robot collaboration in surgery; no verified venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## The RobotSlang Benchmark: Dialog-guided Robot Localization and Navigation
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/2010.12639
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** RobotSlang benchmark is arXiv-only from 2020
+- **Evidence / quote:** RobotSlang benchmark is arXiv-only from 2020; unverified venue, outside window.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Social robot navigation: a review and benchmarking of learning-based methods
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.3389/frobt.2025.1658643
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Review and comparative benchmarking of existing social-navigation methods
+- **Evidence / quote:** Review and comparative benchmarking of existing social-navigation methods; no new reusable benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Robot Policy Evaluation for Sim-to-Real Transfer: A Benchmarking Perspective
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/2508.11117
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only benchmarking perspective paper
+- **Evidence / quote:** arXiv-only benchmarking perspective paper; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## ROBEL: Robotics Benchmarks for Learning with Low-Cost Robots
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.1909.11639
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** ROBEL benchmark is arXiv-only from 2019
+- **Evidence / quote:** ROBEL benchmark is arXiv-only from 2019; unverified venue, outside window.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Grasp and Motion Planning for Dexterous Manipulation for the Real Robot Challenge
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/2101.02842
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** Real Robot Challenge participation method on arXiv only
+- **Evidence / quote:** Real Robot Challenge participation method on arXiv only; no verified venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Learning-enabled collaborative intelligence in search and rescue robotics: a survey of paradigms, models, and challenges
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.3389/frobt.2026.1832982
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Survey/review or overview
+- **Evidence / quote:** Survey/review or overview; no distinct reusable robot benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Is your VLM Sky-Ready? A Comprehensive Spatial Intelligence Benchmark for UAV Navigation
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2511.13269
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Industrial Palletizing Robots: A Distance-Based Objective Weighting Benchmarking
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.3390/math13203313
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Multi-criteria weighting study for palletizing robots
+- **Evidence / quote:** Multi-criteria weighting study for palletizing robots; no reusable robot evaluation protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Improved STNNet, A benchmark for detection, tracking, and counting crowds using Drones
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1016/j.mex.2024.102820
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Perception/dataset or component-level study
+- **Evidence / quote:** Perception/dataset or component-level study; no complete robot-task benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## IMBench: A Benchmark for Intuitive Robotic Manipulation
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2607.15641
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## HygieneRoboBench: Benchmarking Hygiene-Aware Planning for Household Robots
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2610.08642
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Human-Robot Teaming: Grand Challenges
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1007/s43154-023-00103-1
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Survey/review or overview
+- **Evidence / quote:** Survey/review or overview; no distinct reusable robot benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Holistic Review of UAV-Centric Situational Awareness: Applications, Limitations, and Algorithmic Challenges
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.3390/robotics13080117
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Survey/review or overview
+- **Evidence / quote:** Survey/review or overview; no distinct reusable robot benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## HazyDet: Open-Source Benchmark for Drone-View Object Detection With Depth Cues in Hazy Scenes
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1109/tgrs.2026.3701819
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Drone-view object detection dataset
+- **Evidence / quote:** Drone-view object detection dataset; perception-only, no robot-task benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Futuristic view of the Internet of Quantum Drones: Review, challenges and research agenda
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1016/j.vehcom.2022.100487
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Survey/review or overview
+- **Evidence / quote:** Survey/review or overview; no distinct reusable robot benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Exploring Challenges and Opportunities in Manufacturing and Intelligence for Future Robotics
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1007/s12541-025-01318-2
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Title/venue does not establish a reusable robot benchmark with protocol and outcomes.
+- **Evidence / quote:** Title/venue does not establish a reusable robot benchmark with protocol and outcomes.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## EMMOE: A Comprehensive Benchmark for Embodied Mobile Manipulation in Open Environments
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2503.08604
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## EmbodiedIntentBench: Benchmarking Intent-Driven Runtime Adaptation for Mobile Robotic Missions
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2611.10498
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## DYNAMIC STABILITY IN LEGGED ROBOTICS: ADVANCES AND CHALLENGES
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.32447/20784643.32.2025.06
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Survey/review or overview
+- **Evidence / quote:** Survey/review or overview; no distinct reusable robot benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## ditlab system for Dialogue Robot Competition 2022
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/2210.06646
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## CageDroneRF: A Large-Scale RF Benchmark and Toolkit for Drone Perception
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2601.03302
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Benchmarking the HRP-2 Humanoid Robot During Locomotion
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.3389/frobt.2018.00122
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Older paper outside the recency window
+- **Evidence / quote:** Older paper outside the recency window; not a new reusable benchmark candidate.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Benchmarking Tether-based UAV Motion Primitives
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/1904.07996
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Benchmarking Simulated Robotic Manipulation through a Real World Dataset
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/1911.01557
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Benchmarking neural radiance fields for autonomous robots: An overview
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1016/j.engappai.2024.109685
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** NeRF overview for robots
+- **Evidence / quote:** NeRF overview for robots; review, not a reusable benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Benchmarking LLM Privacy Recognition for Social Robot Decision Making
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2507.16124
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Benchmarking data logging strategies in ROS-integrated multi-sensor robots under network constraints
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.17048/fmfai.2025.188
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Data-logging strategy comparison under network limits
+- **Evidence / quote:** Data-logging strategy comparison under network limits; no reusable robot benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Benchmark of swarm robotics distributed techniques in a search task
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1016/j.robot.2013.10.004
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Older paper outside the recency window
+- **Evidence / quote:** Older paper outside the recency window; not a new reusable benchmark candidate.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Benchmark Instances and Optimal Solutions for the Traveling Salesman Problem with Drone
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/2107.13275
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Benchmark for Bimanual Robotic Manipulation of Semi-Deformable Objects
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1109/lra.2020.2972837
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Older paper outside the recency window
+- **Evidence / quote:** Older paper outside the recency window; not a new reusable benchmark candidate.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Assessing the Search and Rescue Domain as an Applied and Realistic Benchmark for Robotic Systems
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/1912.04693
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Ask Before It Tells: Benchmark-to-Robot Body-Cue Transfer for a Question-First Bedside Robot
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2609.24099
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Application specific drone simulators: Recent advances and challenges
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1016/j.simpat.2019.01.004
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Older paper outside the recency window
+- **Evidence / quote:** Older paper outside the recency window; not a new reusable benchmark candidate.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## AI Robotics Open Source R&D Survey: Foundation Models, Datasets, Simulation, and Benchmarks Platforms (2023-2025)
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.36227/techrxiv.175756484.48648133/v1
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## Advances, challenges, and opportunities for legged robots
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1126/scirobotics.aee0787
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Title/venue does not establish a reusable robot benchmark with protocol and outcomes.
+- **Evidence / quote:** Title/venue does not establish a reusable robot benchmark with protocol and outcomes.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## A3P5 NEMESIS Integrated Rover Design for Environmental Reconnaissance and Robotic Sampling with Reproducible Mobility Analysis and an External Data Machine Learning Calibration Benchmark
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.48550/arxiv.2609.18245
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## A survey on socially aware robot navigation: Taxonomy and future challenges
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.1177/02783649241230562
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Survey/review or overview
+- **Evidence / quote:** Survey/review or overview; no distinct reusable robot benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## A short methodological review on social robot navigation benchmarking
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/2510.22448
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## A Review of UAV Applications in Electrical Transmission Line Inspection: Methods, Technologies, and Challenges
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.64388/irev2i6-1716083
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Survey/review or overview
+- **Evidence / quote:** Survey/review or overview; no distinct reusable robot benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## A Review of Drones in Smart Agriculture: Issues, Models, Trends, and Challenges
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.3390/su18010507
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Survey/review or overview
+- **Evidence / quote:** Survey/review or overview; no distinct reusable robot benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## A Deployment-Oriented Benchmarking of You Look Only Once (YOLO) Models for Orange Detection and Segmentation in Agricultural Robotics
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.3390/agriculture15202170
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** YOLO benchmarking for orange detection
+- **Evidence / quote:** YOLO benchmarking for orange detection; perception-only, no complete robot-task benchmark.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## A Comparative Implementation Benchmark of Gazebo and Unity for xArm Lite6 Robotic Grasping Simulation
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://doi.org/10.4236/jcc.2026.149009
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** reusable_benchmark
+- **Reason:** Gazebo vs Unity implementation comparison
+- **Evidence / quote:** Gazebo vs Unity implementation comparison; simulator study with no benchmark protocol.
+- **Screened:** 2026-11-27
+- **Notes:** 
+
+## A Benchmarking of DCM Based Architectures for Position, Velocity and Torque Controlled Humanoid Robots
+
+- **Authors / year:** n/a (n/a)
+- **URL / DOI:** https://arxiv.org/abs/1911.13233
+- **Found via:** both
+- **Query / source:** sweep3 targeted robots/drones benchmark search
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only or preprint record
+- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
+- **Screened:** 2026-11-27
+- **Notes:** 
