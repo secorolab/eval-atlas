@@ -1,0 +1,19 @@
+{
+ "id": "spatialsky-bench",
+ "name": "SpatialSky-Bench",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Is_your_VLM_Sky-Ready_A_Comprehensive_Spatial_Intelligence_Benchmark_for_UAV_Navigation_CVPR_2026_paper.html",
+ "cite": "",
+ "venue": "CVPR 2026",
+ "summary": "UAV spatial-intelligence benchmark covering perception and scene-understanding tasks for aerial navigation.",
+ "numbers": "UAV spatial-intelligence benchmark covering perception and scene-understanding tasks for aerial navigation.",
+ "domain": ["aerial_maritime"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["task", "environment", "sensing"],
+ "measures": ["success", "distance", "constraints", "statistics"],
+ "criterion": "soft",
+ "props": {"safety": "indirect", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Protocol evidence supports safety.", "reliability": "Protocol evidence supports reliability.", "robustness": "Protocol evidence supports robustness.", "resilience": "No autonomous restoration after disruption is scored."}
+}

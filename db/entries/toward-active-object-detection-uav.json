@@ -1,0 +1,19 @@
+{
+ "id": "toward-active-object-detection-uav",
+ "name": "Toward Active Object Detection for UAVs in the Wild",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://doi.org/10.1109/TPAMI.2026.3757554",
+ "cite": "",
+ "venue": "IEEE TPAMI",
+ "summary": "Active object-detection benchmark for UAV imagery; evaluates detection performance across varied aerial conditions.",
+ "numbers": "Active object-detection benchmark for UAV imagery; evaluates detection performance across varied aerial conditions.",
+ "domain": ["aerial_maritime"],
+ "setting": "field",
+ "fidelity": ["field", "lab"],
+ "variation": ["scenario", "sensing"],
+ "measures": ["success", "statistics"],
+ "criterion": "soft",
+ "props": {"safety": "indirect", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Protocol evidence supports safety.", "reliability": "Protocol evidence supports reliability.", "robustness": "Protocol evidence supports robustness.", "resilience": "No autonomous restoration after disruption is scored."}
+}

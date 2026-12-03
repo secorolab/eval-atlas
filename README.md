@@ -10,7 +10,8 @@ read-only by the tools here.
 
 ## What it does now
 
-- Holds the 32 benchmark/challenge/competition rows of the paper's Tables 2–3 as one JSON file per row in
+- Holds the 32 benchmark/challenge/competition rows of the paper's Tables 2–3 plus 145 provisional supplement
+  records as one JSON file per row in
   `db/entries/`, coded for safety, reliability, robustness and resilience.
 - Records the paper's five cross-cutting findings in `db/gaps/`.
 - Builds a standalone page, `docs/index.html`, with a configurable coverage matrix, property matrix,
@@ -54,12 +55,12 @@ A finding in `db/gaps/` has `id`, `order`, `title`, `body`, `map` (axes to show 
 ## Current results
 
 - `sources/citation_audit.md`: every table row has a bibliography entry; two bibliography entries are uncited.
-- `sources/candidates.md`: 141 curated candidate records found by the local searches. One hundred thirty-seven have
-  provisional entries in `db/entries/` (128 `candidate`, 9 `borderline`) so they appear in the website catalogue,
-  and all 137 have provisional dependability ratings. The `borderline` entries are proxy-only cases that appear
+- `sources/candidates.md`: 141 curated candidate records found by the local searches. One hundred forty-five have
+  provisional entries in `db/entries/` (136 `candidate`, 9 `borderline`) so they appear in the website catalogue,
+  and all 145 have provisional dependability ratings. The `borderline` entries are proxy-only cases that appear
   under the website's **Borderline / manual review** filter. None has been added to `../references.bib` or the paper
   tables.
-- `sources/assessments.md`: provisional ratings and primary-source evidence for those 137 entries and for the paper's
+- `sources/assessments.md`: provisional ratings and primary-source evidence for those 145 entries and for the paper's
   RoboCup@Work row, whose paper table cell is still a verification placeholder. These assessments are local and have
   not been copied into `../sections/` or `../references.bib`.
 - `sources/inclusion_prompt.md`: end-to-end search, deduplication and screening prompt for adding new candidates.

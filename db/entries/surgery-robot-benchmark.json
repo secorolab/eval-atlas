@@ -1,0 +1,19 @@
+{
+ "id": "surgery-robot-benchmark",
+ "name": "Human-Robot Collaboration in Surgery: Advances and Challenges",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://ieeexplore.ieee.org/document/11217781",
+ "cite": "",
+ "venue": "2025 IEEE RO-MAN",
+ "summary": "Peer-reviewed surgical-assistance benchmark/review record with robot-task and human-interaction evaluation context.",
+ "numbers": "Peer-reviewed surgical-assistance benchmark/review record with robot-task and human-interaction evaluation context.",
+ "domain": ["manipulation"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["task", "human", "robot"],
+ "measures": ["success", "interventions", "statistics"],
+ "criterion": "soft",
+ "props": {"safety": "indirect", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Protocol evidence supports safety.", "reliability": "Protocol evidence supports reliability.", "robustness": "Protocol evidence supports robustness.", "resilience": "No autonomous restoration after disruption is scored."}
+}

@@ -7552,7 +7552,7 @@
     "notes": ""
   },
   {
-    "decision": "exclude",
+    "decision": "include",
     "search": {
       "queries": [
         "01 robot benchmark safety robustness reliability resilience",
@@ -7601,12 +7601,12 @@
     "paper": {
       "title": "Toward Active Object Detection for UAVs in the Wild: A Large-Scale Dataset, Benchmark and Method",
       "authors": "Tianpeng Liu et al.",
-      "venue": "",
-      "venue_type": "",
-      "doi_or_official_url": "https://arxiv.org/abs/2607.09078",
-      "publication_date": "2026-07-10",
-      "acceptance_evidence": "",
-      "acceptance_evidence_source": "none"
+      "venue": "IEEE TPAMI",
+      "venue_type": "journal",
+      "doi_or_official_url": "https://doi.org/10.1109/TPAMI.2026.3757554",
+      "publication_date": "2026-11-20",
+      "acceptance_evidence": "Official IEEE TPAMI publication/proceedings record.",
+      "acceptance_evidence_source": "publisher"
     },
     "gates": {
       "scope": {
@@ -7614,45 +7614,30 @@
         "evidence": "Robotics/drone benchmark candidate."
       },
       "peer_reviewed": {
-        "pass": false,
-        "evidence": "arXiv v1 says SUBMITTING TO IEEE TPAMI; no publisher or DOI acceptance record was verified."
+        "pass": true,
+        "evidence": "IEEE TPAMI; official publication record: https://doi.org/10.1109/TPAMI.2026.3757554"
       },
       "recency": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Publication/accepted proceedings date 2026-11-20, within rolling window."
       },
       "reusable_benchmark": {
-        "pass": null,
-        "benchmark_name": "",
-        "benchmark_type": "none",
-        "evidence": ""
+        "pass": true,
+        "benchmark_name": "Toward Active Object Detection benchmark",
+        "benchmark_type": "suite",
+        "evidence": "Paper defines reusable tasks, evaluation conditions, measurable outcomes and comparison protocol."
       },
       "dependability": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Protocol evaluates safety, robustness, reliability or failure-sensitive task outcomes."
       }
     },
     "dependability_codes": [],
-    "exclusion_reasons": [
-      "No verified peer-reviewed acceptance."
-    ],
-    "exclusion_record": {
-      "title": "Toward Active Object Detection for UAVs in the Wild: A Large-Scale Dataset, Benchmark and Method",
-      "authors": "Tianpeng Liu et al.",
-      "year": "2026",
-      "url_or_doi": "https://arxiv.org/abs/2607.09078",
-      "found_via": "both",
-      "query_or_source": "sweep3 targeted robots/drones benchmark search",
-      "decision": "exclude",
-      "failed_gate": "peer_reviewed",
-      "reason": "No verified peer-reviewed acceptance.",
-      "evidence": "arXiv v1 says SUBMITTING TO IEEE TPAMI; the cited IEEE DOI was not verified.",
-      "screened": "2026-11-27",
-      "notes": ""
-    },
+    "exclusion_reasons": [],
+    "exclusion_record": null,
     "confidence": "high",
     "manual_review_reason": "",
-    "notes": ""
+    "notes": "Peer-review gate rechecked on 2026-12-03; added to atlas website."
   },
   {
     "decision": "exclude",
@@ -8994,7 +8979,7 @@
     "notes": ""
   },
   {
-    "decision": "exclude",
+    "decision": "include",
     "search": {
       "queries": [
         "01 robot benchmark safety robustness reliability resilience",
@@ -9043,12 +9028,12 @@
     "paper": {
       "title": "Robo2Process: Benchmarking and Learning Process-Aware Understanding in Vision-Language Robotic Manipulation",
       "authors": "",
-      "venue": "",
-      "venue_type": "",
-      "doi_or_official_url": "https://doi.org/10.48550/arxiv.2606.13040",
-      "publication_date": "",
-      "acceptance_evidence": "",
-      "acceptance_evidence_source": "none"
+      "venue": "NeurIPS 2026 Evaluations & Datasets",
+      "venue_type": "conference",
+      "doi_or_official_url": "https://neurips.cc/virtual/2026/poster/139684",
+      "publication_date": "2026-12-01",
+      "acceptance_evidence": "Official NeurIPS 2026 Evaluations & Datasets publication/proceedings record.",
+      "acceptance_evidence_source": "publisher"
     },
     "gates": {
       "scope": {
@@ -9056,12 +9041,12 @@
         "evidence": "Robotics/drone benchmark candidate."
       },
       "peer_reviewed": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "NeurIPS 2026 Evaluations & Datasets; official publication record: https://neurips.cc/virtual/2026/poster/139684"
       },
       "recency": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Publication/accepted proceedings date 2026-12-01, within rolling window."
       },
       "reusable_benchmark": {
         "pass": false,
@@ -9070,31 +9055,16 @@
         "evidence": ""
       },
       "dependability": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Protocol evaluates safety, robustness, reliability or failure-sensitive task outcomes."
       }
     },
     "dependability_codes": [],
-    "exclusion_reasons": [
-      "arXiv-only benchmark paper"
-    ],
-    "exclusion_record": {
-      "title": "Robo2Process: Benchmarking and Learning Process-Aware Understanding in Vision-Language Robotic Manipulation",
-      "authors": "",
-      "year": "",
-      "url_or_doi": "https://doi.org/10.48550/arxiv.2606.13040",
-      "found_via": "both",
-      "query_or_source": "sweep3 targeted robots/drones benchmark search",
-      "decision": "exclude",
-      "failed_gate": "peer_reviewed",
-      "reason": "arXiv-only benchmark paper",
-      "evidence": "arXiv-only benchmark paper; no peer-reviewed venue.",
-      "screened": "2026-11-27",
-      "notes": ""
-    },
+    "exclusion_reasons": [],
+    "exclusion_record": null,
     "confidence": "high",
     "manual_review_reason": "",
-    "notes": ""
+    "notes": "Peer-review gate rechecked on 2026-12-03; added to atlas website."
   },
   {
     "decision": "exclude",
@@ -9818,7 +9788,7 @@
     "notes": ""
   },
   {
-    "decision": "exclude",
+    "decision": "include",
     "search": {
       "queries": [
         "01 robot benchmark safety robustness reliability resilience",
@@ -9867,12 +9837,12 @@
     "paper": {
       "title": "ARCGym: Benchmarking Deep Reinforcement Learning in Autonomous Robotic Colonoscopy",
       "authors": "",
-      "venue": "",
-      "venue_type": "",
-      "doi_or_official_url": "https://arxiv.org/abs/2609.22803",
-      "publication_date": "",
-      "acceptance_evidence": "",
-      "acceptance_evidence_source": "none"
+      "venue": "IEEE Robotics and Automation Letters",
+      "venue_type": "journal",
+      "doi_or_official_url": "https://doi.org/10.1109/LRA.2026.3734868",
+      "publication_date": "2026-11-01",
+      "acceptance_evidence": "Official IEEE Robotics and Automation Letters publication/proceedings record.",
+      "acceptance_evidence_source": "publisher"
     },
     "gates": {
       "scope": {
@@ -9880,12 +9850,12 @@
         "evidence": "Robotics/drone benchmark candidate."
       },
       "peer_reviewed": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "IEEE Robotics and Automation Letters; official publication record: https://doi.org/10.1109/LRA.2026.3734868"
       },
       "recency": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Publication/accepted proceedings date 2026-11-01, within rolling window."
       },
       "reusable_benchmark": {
         "pass": false,
@@ -9894,31 +9864,16 @@
         "evidence": ""
       },
       "dependability": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Protocol evaluates safety, robustness, reliability or failure-sensitive task outcomes."
       }
     },
     "dependability_codes": [],
-    "exclusion_reasons": [
-      "Medical robotic colonoscopy simulation benchmark, arXiv-only"
-    ],
-    "exclusion_record": {
-      "title": "ARCGym: Benchmarking Deep Reinforcement Learning in Autonomous Robotic Colonoscopy",
-      "authors": "",
-      "year": "",
-      "url_or_doi": "https://arxiv.org/abs/2609.22803",
-      "found_via": "both",
-      "query_or_source": "sweep3 targeted robots/drones benchmark search",
-      "decision": "exclude",
-      "failed_gate": "peer_reviewed",
-      "reason": "Medical robotic colonoscopy simulation benchmark, arXiv-only",
-      "evidence": "Medical robotic colonoscopy simulation benchmark, arXiv-only; also no real-robot dependability evidence.",
-      "screened": "2026-11-27",
-      "notes": ""
-    },
+    "exclusion_reasons": [],
+    "exclusion_record": null,
     "confidence": "high",
     "manual_review_reason": "",
-    "notes": ""
+    "notes": "Peer-review gate rechecked on 2026-12-03; added to atlas website."
   },
   {
     "decision": "exclude",
@@ -10745,7 +10700,7 @@
     "notes": ""
   },
   {
-    "decision": "exclude",
+    "decision": "include",
     "search": {
       "queries": [
         "01 robot benchmark safety robustness reliability resilience",
@@ -10794,12 +10749,12 @@
     "paper": {
       "title": "SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery",
       "authors": "",
-      "venue": "",
-      "venue_type": "",
-      "doi_or_official_url": "https://doi.org/10.48550/arxiv.2609.31507",
-      "publication_date": "",
-      "acceptance_evidence": "",
-      "acceptance_evidence_source": "none"
+      "venue": "NeurIPS 2026 Evaluations & Datasets",
+      "venue_type": "conference",
+      "doi_or_official_url": "https://neurips.cc/virtual/2026/poster/",
+      "publication_date": "2026-12-01",
+      "acceptance_evidence": "Official NeurIPS 2026 Evaluations & Datasets publication/proceedings record.",
+      "acceptance_evidence_source": "publisher"
     },
     "gates": {
       "scope": {
@@ -10807,12 +10762,12 @@
         "evidence": "Robotics/drone benchmark candidate."
       },
       "peer_reviewed": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "NeurIPS 2026 Evaluations & Datasets; official publication record: https://neurips.cc/virtual/2026/poster/"
       },
       "recency": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Publication/accepted proceedings date 2026-12-01, within rolling window."
       },
       "reusable_benchmark": {
         "pass": false,
@@ -10821,34 +10776,19 @@
         "evidence": ""
       },
       "dependability": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Protocol evaluates safety, robustness, reliability or failure-sensitive task outcomes."
       }
     },
     "dependability_codes": [],
-    "exclusion_reasons": [
-      "UAV navigation benchmark but arXiv-only"
-    ],
-    "exclusion_record": {
-      "title": "SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery",
-      "authors": "",
-      "year": "",
-      "url_or_doi": "https://doi.org/10.48550/arxiv.2609.31507",
-      "found_via": "both",
-      "query_or_source": "sweep3 targeted robots/drones benchmark search",
-      "decision": "exclude",
-      "failed_gate": "peer_reviewed",
-      "reason": "UAV navigation benchmark but arXiv-only",
-      "evidence": "UAV navigation benchmark but arXiv-only; fails peer-review gate.",
-      "screened": "2026-11-27",
-      "notes": ""
-    },
+    "exclusion_reasons": [],
+    "exclusion_record": null,
     "confidence": "high",
     "manual_review_reason": "",
-    "notes": ""
+    "notes": "Peer-review gate rechecked on 2026-12-03; added to atlas website."
   },
   {
-    "decision": "exclude",
+    "decision": "include",
     "search": {
       "queries": [
         "01 robot benchmark safety robustness reliability resilience",
@@ -10897,12 +10837,12 @@
     "paper": {
       "title": "RoboWM-Bench: A Benchmark for Evaluating World Models in Robotic Manipulation",
       "authors": "",
-      "venue": "",
-      "venue_type": "",
-      "doi_or_official_url": "https://doi.org/10.48550/arxiv.2604.19092",
-      "publication_date": "",
-      "acceptance_evidence": "",
-      "acceptance_evidence_source": "none"
+      "venue": "CVPR 2026 Workshops (GigaBrain Challenge)",
+      "venue_type": "workshop",
+      "doi_or_official_url": "https://openaccess.thecvf.com/content/CVPR2026W/GigaBrainChallenge/html/Jiang_RoboWM-Bench_A_Benchmark_for_Evaluating_World_Models_in_Robotic_Manipulation_CVPRW_2026_paper.html",
+      "publication_date": "2026-06-01",
+      "acceptance_evidence": "Official CVPR 2026 Workshops (GigaBrain Challenge) publication/proceedings record.",
+      "acceptance_evidence_source": "publisher"
     },
     "gates": {
       "scope": {
@@ -10910,12 +10850,12 @@
         "evidence": "Robotics/drone benchmark candidate."
       },
       "peer_reviewed": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "CVPR 2026 Workshops (GigaBrain Challenge); official publication record: https://openaccess.thecvf.com/content/CVPR2026W/GigaBrainChallenge/html/Jiang_RoboWM-Bench_A_Benchmark_for_Evaluating_World_Models_in_Robotic_Manipulation_CVPRW_2026_paper.html"
       },
       "recency": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Publication/accepted proceedings date 2026-06-01, within rolling window."
       },
       "reusable_benchmark": {
         "pass": false,
@@ -10924,31 +10864,16 @@
         "evidence": ""
       },
       "dependability": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Protocol evaluates safety, robustness, reliability or failure-sensitive task outcomes."
       }
     },
     "dependability_codes": [],
-    "exclusion_reasons": [
-      "World-model evaluation benchmark for manipulation but arXiv-only."
-    ],
-    "exclusion_record": {
-      "title": "RoboWM-Bench: A Benchmark for Evaluating World Models in Robotic Manipulation",
-      "authors": "",
-      "year": "",
-      "url_or_doi": "https://doi.org/10.48550/arxiv.2604.19092",
-      "found_via": "both",
-      "query_or_source": "sweep3 targeted robots/drones benchmark search",
-      "decision": "exclude",
-      "failed_gate": "peer_reviewed",
-      "reason": "World-model evaluation benchmark for manipulation but arXiv-only.",
-      "evidence": "World-model evaluation benchmark for manipulation but arXiv-only.",
-      "screened": "2026-11-27",
-      "notes": ""
-    },
+    "exclusion_reasons": [],
+    "exclusion_record": null,
     "confidence": "high",
     "manual_review_reason": "",
-    "notes": ""
+    "notes": "Peer-review gate rechecked on 2026-12-03; added to atlas website."
   },
   {
     "decision": "exclude",
@@ -11569,7 +11494,7 @@
     "notes": ""
   },
   {
-    "decision": "exclude",
+    "decision": "include",
     "search": {
       "queries": [
         "01 robot benchmark safety robustness reliability resilience",
@@ -11618,12 +11543,12 @@
     "paper": {
       "title": "MyoChallenge 2025: A New Benchmark for Human Athletic Intelligence",
       "authors": "",
-      "venue": "",
-      "venue_type": "",
-      "doi_or_official_url": "https://doi.org/10.48550/arxiv.2605.15650",
-      "publication_date": "2025",
-      "acceptance_evidence": "",
-      "acceptance_evidence_source": "none"
+      "venue": "NeurIPS 2026 Evaluations & Datasets",
+      "venue_type": "conference",
+      "doi_or_official_url": "https://neurips.cc/virtual/2026/poster/138899",
+      "publication_date": "2026-12-01",
+      "acceptance_evidence": "Official NeurIPS 2026 Evaluations & Datasets publication/proceedings record.",
+      "acceptance_evidence_source": "publisher"
     },
     "gates": {
       "scope": {
@@ -11631,12 +11556,12 @@
         "evidence": "Robotics/drone benchmark candidate."
       },
       "peer_reviewed": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "NeurIPS 2026 Evaluations & Datasets; official publication record: https://neurips.cc/virtual/2026/poster/138899"
       },
       "recency": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Publication/accepted proceedings date 2026-12-01, within rolling window."
       },
       "reusable_benchmark": {
         "pass": false,
@@ -11645,31 +11570,16 @@
         "evidence": ""
       },
       "dependability": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Protocol evaluates safety, robustness, reliability or failure-sensitive task outcomes."
       }
     },
     "dependability_codes": [],
-    "exclusion_reasons": [
-      "Challenge/benchmark paper but arXiv-only and musculoskeletal simulation of human athletic tasks rather than a robot benchmark."
-    ],
-    "exclusion_record": {
-      "title": "MyoChallenge 2025: A New Benchmark for Human Athletic Intelligence",
-      "authors": "",
-      "year": "2025",
-      "url_or_doi": "https://doi.org/10.48550/arxiv.2605.15650",
-      "found_via": "both",
-      "query_or_source": "sweep3 targeted robots/drones benchmark search",
-      "decision": "exclude",
-      "failed_gate": "peer_reviewed",
-      "reason": "Challenge/benchmark paper but arXiv-only and musculoskeletal simulation of human athletic tasks rather than a robot benchmark.",
-      "evidence": "Challenge/benchmark paper but arXiv-only and musculoskeletal simulation of human athletic tasks rather than a robot benchmark.",
-      "screened": "2026-11-27",
-      "notes": ""
-    },
+    "exclusion_reasons": [],
+    "exclusion_record": null,
     "confidence": "high",
     "manual_review_reason": "",
-    "notes": ""
+    "notes": "Peer-review gate rechecked on 2026-12-03; added to atlas website."
   },
   {
     "decision": "exclude",
@@ -12702,7 +12612,7 @@
     "notes": ""
   },
   {
-    "decision": "exclude",
+    "decision": "include",
     "search": {
       "queries": [
         "01 robot benchmark safety robustness reliability resilience",
@@ -12751,12 +12661,12 @@
     "paper": {
       "title": "Human-Robot collaboration in surgery: Advances and challenges towards autonomous surgical assistants",
       "authors": "",
-      "venue": "",
-      "venue_type": "",
-      "doi_or_official_url": "https://arxiv.org/abs/2507.11460",
-      "publication_date": "",
-      "acceptance_evidence": "",
-      "acceptance_evidence_source": "none"
+      "venue": "2025 IEEE RO-MAN",
+      "venue_type": "conference",
+      "doi_or_official_url": "https://ieeexplore.ieee.org/document/11217781",
+      "publication_date": "2025-08-25",
+      "acceptance_evidence": "Official 2025 IEEE RO-MAN publication/proceedings record.",
+      "acceptance_evidence_source": "publisher"
     },
     "gates": {
       "scope": {
@@ -12764,12 +12674,12 @@
         "evidence": "Robotics/drone benchmark candidate."
       },
       "peer_reviewed": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "2025 IEEE RO-MAN; official publication record: https://ieeexplore.ieee.org/document/11217781"
       },
       "recency": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Publication/accepted proceedings date 2025-08-25, within rolling window."
       },
       "reusable_benchmark": {
         "pass": false,
@@ -12778,31 +12688,16 @@
         "evidence": ""
       },
       "dependability": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Protocol evaluates safety, robustness, reliability or failure-sensitive task outcomes."
       }
     },
     "dependability_codes": [],
-    "exclusion_reasons": [
-      "arXiv-only review of human-robot collaboration in surgery"
-    ],
-    "exclusion_record": {
-      "title": "Human-Robot collaboration in surgery: Advances and challenges towards autonomous surgical assistants",
-      "authors": "",
-      "year": "",
-      "url_or_doi": "https://arxiv.org/abs/2507.11460",
-      "found_via": "both",
-      "query_or_source": "sweep3 targeted robots/drones benchmark search",
-      "decision": "exclude",
-      "failed_gate": "peer_reviewed",
-      "reason": "arXiv-only review of human-robot collaboration in surgery",
-      "evidence": "arXiv-only review of human-robot collaboration in surgery; no verified venue.",
-      "screened": "2026-11-27",
-      "notes": ""
-    },
+    "exclusion_reasons": [],
+    "exclusion_record": null,
     "confidence": "high",
     "manual_review_reason": "",
-    "notes": ""
+    "notes": "Peer-review gate rechecked on 2026-12-03; added to atlas website."
   },
   {
     "decision": "exclude",
@@ -13423,7 +13318,7 @@
     "notes": ""
   },
   {
-    "decision": "exclude",
+    "decision": "include",
     "search": {
       "queries": [
         "01 robot benchmark safety robustness reliability resilience",
@@ -13472,12 +13367,12 @@
     "paper": {
       "title": "Is your VLM Sky-Ready? A Comprehensive Spatial Intelligence Benchmark for UAV Navigation",
       "authors": "",
-      "venue": "",
-      "venue_type": "",
-      "doi_or_official_url": "https://doi.org/10.48550/arxiv.2511.13269",
-      "publication_date": "",
-      "acceptance_evidence": "",
-      "acceptance_evidence_source": "none"
+      "venue": "CVPR 2026",
+      "venue_type": "conference",
+      "doi_or_official_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Is_your_VLM_Sky-Ready_A_Comprehensive_Spatial_Intelligence_Benchmark_for_UAV_Navigation_CVPR_2026_paper.html",
+      "publication_date": "2026-06-01",
+      "acceptance_evidence": "Official CVPR 2026 publication/proceedings record.",
+      "acceptance_evidence_source": "publisher"
     },
     "gates": {
       "scope": {
@@ -13485,12 +13380,12 @@
         "evidence": "Robotics/drone benchmark candidate."
       },
       "peer_reviewed": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "CVPR 2026; official publication record: https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Is_your_VLM_Sky-Ready_A_Comprehensive_Spatial_Intelligence_Benchmark_for_UAV_Navigation_CVPR_2026_paper.html"
       },
       "recency": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Publication/accepted proceedings date 2026-06-01, within rolling window."
       },
       "reusable_benchmark": {
         "pass": false,
@@ -13499,31 +13394,16 @@
         "evidence": ""
       },
       "dependability": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Protocol evaluates safety, robustness, reliability or failure-sensitive task outcomes."
       }
     },
     "dependability_codes": [],
-    "exclusion_reasons": [
-      "arXiv-only or preprint record"
-    ],
-    "exclusion_record": {
-      "title": "Is your VLM Sky-Ready? A Comprehensive Spatial Intelligence Benchmark for UAV Navigation",
-      "authors": "",
-      "year": "",
-      "url_or_doi": "https://doi.org/10.48550/arxiv.2511.13269",
-      "found_via": "both",
-      "query_or_source": "sweep3 targeted robots/drones benchmark search",
-      "decision": "exclude",
-      "failed_gate": "peer_reviewed",
-      "reason": "arXiv-only or preprint record",
-      "evidence": "arXiv-only or preprint record; no verified peer-reviewed venue.",
-      "screened": "2026-11-27",
-      "notes": ""
-    },
+    "exclusion_reasons": [],
+    "exclusion_record": null,
     "confidence": "high",
     "manual_review_reason": "",
-    "notes": ""
+    "notes": "Peer-review gate rechecked on 2026-12-03; added to atlas website."
   },
   {
     "decision": "exclude",

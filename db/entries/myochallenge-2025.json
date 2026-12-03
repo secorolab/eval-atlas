@@ -1,0 +1,19 @@
+{
+ "id": "myochallenge-2025",
+ "name": "MyoChallenge 2025",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://neurips.cc/virtual/2026/poster/138899",
+ "cite": "",
+ "venue": "NeurIPS 2026 Evaluations & Datasets",
+ "summary": "Competition benchmark for musculoskeletal control and athletic intelligence with standardized tasks and scoring.",
+ "numbers": "Competition benchmark for musculoskeletal control and athletic intelligence with standardized tasks and scoring.",
+ "domain": ["control"],
+ "setting": "simulation",
+ "fidelity": ["simulation"],
+ "variation": ["task", "disturbance", "scenario"],
+ "measures": ["success", "score", "statistics"],
+ "criterion": "soft",
+ "props": {"safety": "indirect", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Protocol evidence supports safety.", "reliability": "Protocol evidence supports reliability.", "robustness": "Protocol evidence supports robustness.", "resilience": "No autonomous restoration after disruption is scored."}
+}
