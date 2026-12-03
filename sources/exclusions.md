@@ -1033,19 +1033,6 @@ papers remain distinguishable. Nothing here is added to `../references.bib` or `
 - **Screened:** 2026-11-27
 - **Notes:** 
 
-## Toward Active Object Detection for UAVs in the Wild: A Large-Scale Dataset, Benchmark and Method
-
-- **Authors / year:** Tianpeng Liu et al. (2026)
-- **URL / DOI:** https://arxiv.org/abs/2607.09078
-- **Found via:** both
-- **Query / source:** sweep3 targeted robots/drones benchmark search
-- **Decision:** exclude
-- **Failed gate:** peer_reviewed
-- **Reason:** No verified peer-reviewed acceptance.
-- **Evidence / quote:** arXiv v1 says SUBMITTING TO IEEE TPAMI; the cited IEEE DOI was not verified.
-- **Screened:** 2026-11-27
-- **Notes:** 
-
 ## The Drone-vs-Bird Detection Grand Challenge at ICASSP 2023: A Review of Methods and Results
 
 - **Authors / year:** ICASSP challenge authors (2024)
@@ -1215,19 +1202,6 @@ papers remain distinguishable. Nothing here is added to `../references.bib` or `
 - **Screened:** 2026-11-27
 - **Notes:** 
 
-## Robo2Process: Benchmarking and Learning Process-Aware Understanding in Vision-Language Robotic Manipulation
-
-- **Authors / year:** n/a (n/a)
-- **URL / DOI:** https://doi.org/10.48550/arxiv.2606.13040
-- **Found via:** both
-- **Query / source:** sweep3 targeted robots/drones benchmark search
-- **Decision:** exclude
-- **Failed gate:** peer_reviewed
-- **Reason:** arXiv-only benchmark paper
-- **Evidence / quote:** arXiv-only benchmark paper; no peer-reviewed venue.
-- **Screened:** 2026-11-27
-- **Notes:** 
-
 ## Principles and Guidelines for Evaluating Social Robot Navigation Algorithms
 
 - **Authors / year:** n/a (n/a)
@@ -1316,19 +1290,6 @@ papers remain distinguishable. Nothing here is added to `../references.bib` or `
 - **Failed gate:** peer_reviewed
 - **Reason:** Assurance/energy benchmarking relevant to dependability, but arXiv-only and no peer-reviewed venue.
 - **Evidence / quote:** Assurance/energy benchmarking relevant to dependability, but arXiv-only and no peer-reviewed venue.
-- **Screened:** 2026-11-27
-- **Notes:** 
-
-## ARCGym: Benchmarking Deep Reinforcement Learning in Autonomous Robotic Colonoscopy
-
-- **Authors / year:** n/a (n/a)
-- **URL / DOI:** https://arxiv.org/abs/2609.22803
-- **Found via:** both
-- **Query / source:** sweep3 targeted robots/drones benchmark search
-- **Decision:** exclude
-- **Failed gate:** peer_reviewed
-- **Reason:** Medical robotic colonoscopy simulation benchmark, arXiv-only
-- **Evidence / quote:** Medical robotic colonoscopy simulation benchmark, arXiv-only; also no real-robot dependability evidence.
 - **Screened:** 2026-11-27
 - **Notes:** 
 
@@ -1436,32 +1397,6 @@ papers remain distinguishable. Nothing here is added to `../references.bib` or `
 - **Screened:** 2026-11-27
 - **Notes:** 
 
-## SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery
-
-- **Authors / year:** n/a (n/a)
-- **URL / DOI:** https://doi.org/10.48550/arxiv.2609.31507
-- **Found via:** both
-- **Query / source:** sweep3 targeted robots/drones benchmark search
-- **Decision:** exclude
-- **Failed gate:** peer_reviewed
-- **Reason:** UAV navigation benchmark but arXiv-only
-- **Evidence / quote:** UAV navigation benchmark but arXiv-only; fails peer-review gate.
-- **Screened:** 2026-11-27
-- **Notes:** 
-
-## RoboWM-Bench: A Benchmark for Evaluating World Models in Robotic Manipulation
-
-- **Authors / year:** n/a (n/a)
-- **URL / DOI:** https://doi.org/10.48550/arxiv.2604.19092
-- **Found via:** both
-- **Query / source:** sweep3 targeted robots/drones benchmark search
-- **Decision:** exclude
-- **Failed gate:** peer_reviewed
-- **Reason:** World-model evaluation benchmark for manipulation but arXiv-only.
-- **Evidence / quote:** World-model evaluation benchmark for manipulation but arXiv-only.
-- **Screened:** 2026-11-27
-- **Notes:** 
-
 ## RobotValues: Evaluating Household Robots When Human Values Conflict
 
 - **Authors / year:** n/a (n/a)
@@ -1537,19 +1472,6 @@ papers remain distinguishable. Nothing here is added to `../references.bib` or `
 - **Failed gate:** peer_reviewed
 - **Reason:** Industrial mobile robot sim-to-real benchmarking but arXiv-only
 - **Evidence / quote:** Industrial mobile robot sim-to-real benchmarking but arXiv-only; peer-review hard gate fails.
-- **Screened:** 2026-11-27
-- **Notes:** 
-
-## MyoChallenge 2025: A New Benchmark for Human Athletic Intelligence
-
-- **Authors / year:** n/a (2025)
-- **URL / DOI:** https://doi.org/10.48550/arxiv.2605.15650
-- **Found via:** both
-- **Query / source:** sweep3 targeted robots/drones benchmark search
-- **Decision:** exclude
-- **Failed gate:** peer_reviewed
-- **Reason:** Challenge/benchmark paper but arXiv-only and musculoskeletal simulation of human athletic tasks rather than a robot benchmark.
-- **Evidence / quote:** Challenge/benchmark paper but arXiv-only and musculoskeletal simulation of human athletic tasks rather than a robot benchmark.
 - **Screened:** 2026-11-27
 - **Notes:** 
 
@@ -1683,19 +1605,6 @@ papers remain distinguishable. Nothing here is added to `../references.bib` or `
 - **Screened:** 2026-11-27
 - **Notes:** 
 
-## Human-Robot collaboration in surgery: Advances and challenges towards autonomous surgical assistants
-
-- **Authors / year:** n/a (n/a)
-- **URL / DOI:** https://arxiv.org/abs/2507.11460
-- **Found via:** both
-- **Query / source:** sweep3 targeted robots/drones benchmark search
-- **Decision:** exclude
-- **Failed gate:** peer_reviewed
-- **Reason:** arXiv-only review of human-robot collaboration in surgery
-- **Evidence / quote:** arXiv-only review of human-robot collaboration in surgery; no verified venue.
-- **Screened:** 2026-11-27
-- **Notes:** 
-
 ## The RobotSlang Benchmark: Dialog-guided Robot Localization and Navigation
 
 - **Authors / year:** n/a (n/a)
@@ -1771,19 +1680,6 @@ papers remain distinguishable. Nothing here is added to `../references.bib` or `
 - **Failed gate:** reusable_benchmark
 - **Reason:** Survey/review or overview
 - **Evidence / quote:** Survey/review or overview; no distinct reusable robot benchmark protocol.
-- **Screened:** 2026-11-27
-- **Notes:** 
-
-## Is your VLM Sky-Ready? A Comprehensive Spatial Intelligence Benchmark for UAV Navigation
-
-- **Authors / year:** n/a (n/a)
-- **URL / DOI:** https://doi.org/10.48550/arxiv.2511.13269
-- **Found via:** both
-- **Query / source:** sweep3 targeted robots/drones benchmark search
-- **Decision:** exclude
-- **Failed gate:** peer_reviewed
-- **Reason:** arXiv-only or preprint record
-- **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
 - **Screened:** 2026-11-27
 - **Notes:** 
 
