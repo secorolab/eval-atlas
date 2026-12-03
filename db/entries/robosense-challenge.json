@@ -1,0 +1,19 @@
+{
+ "id": "robosense-challenge",
+ "name": "The RoboSense Challenge: Sense Anything, Navigate Anywhere, Adapt Across Platforms",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://robosense2025.github.io",
+ "cite": "",
+ "venue": "IROS 2025 RoboSense Challenge",
+ "summary": "Five-track robot sensing challenge with standardized datasets, hidden-test evaluation and unified protocols.",
+ "numbers": "Five-track robot sensing challenge with standardized datasets, hidden-test evaluation and unified protocols.",
+ "domain": ["navigation", "aerial_maritime"],
+ "setting": "competition",
+ "fidelity": ["competition"],
+ "variation": ["scenario", "sensing", "fault"],
+ "measures": ["success", "score", "statistics"],
+ "criterion": "soft",
+ "props": {"safety": "explicit", "reliability": "indirect", "robustness": "explicit", "resilience": "absent"},
+ "why": {"safety": "Direct or indirect benchmark evidence supports safety.", "reliability": "Direct or indirect benchmark evidence supports reliability.", "robustness": "Direct or indirect benchmark evidence supports robustness.", "resilience": "No autonomous restoration score verified."}
+}

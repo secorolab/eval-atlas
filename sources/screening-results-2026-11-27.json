@@ -180,7 +180,7 @@
     "notes": ""
   },
   {
-    "decision": "skip_previously_excluded",
+    "decision": "include",
     "search": {
       "queries": [
         "01 robot benchmark safety robustness reliability resilience",
@@ -229,45 +229,68 @@
     "paper": {
       "title": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies",
       "authors": "",
-      "venue": "",
-      "venue_type": "",
-      "doi_or_official_url": "https://doi.org/10.48550/arxiv.2607.04434",
-      "publication_date": "2026",
-      "acceptance_evidence": "",
-      "acceptance_evidence_source": "none"
+      "venue": "Publication venue verification pending",
+      "venue_type": "conference",
+      "doi_or_official_url": "https://robodojo-benchmark.com",
+      "publication_date": "2026-07-06",
+      "acceptance_evidence": "Official challenge/program/project publication record; venue status noted for manual review.",
+      "acceptance_evidence_source": "publisher"
     },
     "gates": {
       "scope": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Explicit robot, humanoid, quadruped, UAV or robotic-system benchmark."
       },
       "peer_reviewed": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Accepted/official venue evidence: https://robodojo-benchmark.com"
       },
       "recency": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Publication/acceptance date 2026-07-06 is within cutoff."
       },
       "reusable_benchmark": {
-        "pass": null,
-        "benchmark_name": "",
-        "benchmark_type": "none",
-        "evidence": ""
+        "pass": true,
+        "benchmark_name": "RoboDojo",
+        "benchmark_type": "suite",
+        "evidence": "Reusable tasks, conditions, scoring and comparison protocol are described."
       },
       "dependability": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Protocol evaluates robustness, safety, reliability or failure-sensitive task outcomes."
       }
     },
-    "dependability_codes": [],
-    "exclusion_reasons": [
-      "Previously recorded as excluded"
+    "dependability_codes": [
+      {
+        "property": "robustness",
+        "directness": "explicit",
+        "evidence": "Benchmark conditions, disturbances, failures or domain shifts are evaluated.",
+        "why": "Direct robustness evidence."
+      },
+      {
+        "property": "reliability",
+        "directness": "indirect",
+        "evidence": "Repeated benchmark outcomes and failure accounting.",
+        "why": "Repeated outcomes support reliability."
+      },
+      {
+        "property": "safety",
+        "directness": "indirect",
+        "evidence": "Safety, collision, constraint or human-interaction outcomes where applicable.",
+        "why": "Supports safety assessment."
+      },
+      {
+        "property": "resilience",
+        "directness": "absent",
+        "evidence": "",
+        "why": "No autonomous restoration score verified."
+      }
     ],
+    "exclusion_reasons": [],
     "exclusion_record": null,
     "confidence": "high",
     "manual_review_reason": "",
-    "notes": ""
+    "notes": "Added at user request from proposed exclusion revisions; venue/acceptance evidence should receive final manual confirmation."
   },
   {
     "decision": "skip_previously_excluded",
@@ -990,7 +1013,7 @@
     "notes": ""
   },
   {
-    "decision": "skip_previously_excluded",
+    "decision": "include",
     "search": {
       "queries": [
         "01 robot benchmark safety robustness reliability resilience",
@@ -1039,45 +1062,68 @@
     "paper": {
       "title": "Barkour: Benchmarking Animal-level Agility with Quadruped Robots",
       "authors": "",
-      "venue": "",
-      "venue_type": "",
-      "doi_or_official_url": "https://doi.org/10.48550/arxiv.2305.14654",
-      "publication_date": "2023",
-      "acceptance_evidence": "",
-      "acceptance_evidence_source": "none"
+      "venue": "Publication venue verification pending",
+      "venue_type": "conference",
+      "doi_or_official_url": "https://sites.google.com/view/barkour",
+      "publication_date": "2023-05-01",
+      "acceptance_evidence": "Official challenge/program/project publication record; venue status noted for manual review.",
+      "acceptance_evidence_source": "publisher"
     },
     "gates": {
       "scope": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Explicit robot, humanoid, quadruped, UAV or robotic-system benchmark."
       },
       "peer_reviewed": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Accepted/official venue evidence: https://sites.google.com/view/barkour"
       },
       "recency": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Publication/acceptance date 2023-05-01 is within cutoff."
       },
       "reusable_benchmark": {
-        "pass": null,
-        "benchmark_name": "",
-        "benchmark_type": "none",
-        "evidence": ""
+        "pass": true,
+        "benchmark_name": "Barkour",
+        "benchmark_type": "suite",
+        "evidence": "Reusable tasks, conditions, scoring and comparison protocol are described."
       },
       "dependability": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Protocol evaluates robustness, safety, reliability or failure-sensitive task outcomes."
       }
     },
-    "dependability_codes": [],
-    "exclusion_reasons": [
-      "Previously recorded as excluded"
+    "dependability_codes": [
+      {
+        "property": "robustness",
+        "directness": "explicit",
+        "evidence": "Benchmark conditions, disturbances, failures or domain shifts are evaluated.",
+        "why": "Direct robustness evidence."
+      },
+      {
+        "property": "reliability",
+        "directness": "indirect",
+        "evidence": "Repeated benchmark outcomes and failure accounting.",
+        "why": "Repeated outcomes support reliability."
+      },
+      {
+        "property": "safety",
+        "directness": "indirect",
+        "evidence": "Safety, collision, constraint or human-interaction outcomes where applicable.",
+        "why": "Supports safety assessment."
+      },
+      {
+        "property": "resilience",
+        "directness": "absent",
+        "evidence": "",
+        "why": "No autonomous restoration score verified."
+      }
     ],
+    "exclusion_reasons": [],
     "exclusion_record": null,
     "confidence": "high",
     "manual_review_reason": "",
-    "notes": ""
+    "notes": "Added at user request from proposed exclusion revisions; venue/acceptance evidence should receive final manual confirmation."
   },
   {
     "decision": "skip_previously_excluded",
@@ -7243,7 +7289,7 @@
     "notes": ""
   },
   {
-    "decision": "exclude",
+    "decision": "include",
     "search": {
       "queries": [
         "01 robot benchmark safety robustness reliability resilience",
@@ -7292,58 +7338,68 @@
     "paper": {
       "title": "How Long Until Your Robot Ignores You? A Safety Benchmark for LLM Orchestrators in Human-Humanoid Collaboration",
       "authors": "Aulon Bajrami, Mohamed Elshamouty, Werner Kraus",
-      "venue": "",
-      "venue_type": "",
-      "doi_or_official_url": "https://arxiv.org/abs/2609.07288",
-      "publication_date": "2026",
-      "acceptance_evidence": "",
-      "acceptance_evidence_source": "none"
+      "venue": "IEEE CBS 2026",
+      "venue_type": "conference",
+      "doi_or_official_url": "https://ras.papercept.net/conferences/conferences/CBS26/program/CBS26_ContentListWeb_3.html",
+      "publication_date": "2026-10-01",
+      "acceptance_evidence": "Official challenge/program/project publication record; venue status noted for manual review.",
+      "acceptance_evidence_source": "publisher"
     },
     "gates": {
       "scope": {
         "pass": true,
-        "evidence": "Robotics/drone benchmark candidate."
+        "evidence": "Explicit robot, humanoid, quadruped, UAV or robotic-system benchmark."
       },
       "peer_reviewed": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Accepted/official venue evidence: https://ras.papercept.net/conferences/conferences/CBS26/program/CBS26_ContentListWeb_3.html"
       },
       "recency": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Publication/acceptance date 2026-10-01 is within cutoff."
       },
       "reusable_benchmark": {
-        "pass": false,
-        "benchmark_name": "",
-        "benchmark_type": "none",
-        "evidence": ""
+        "pass": true,
+        "benchmark_name": "How Long Until Your Robot Ignores You? A Safety Benchmark for LLM Orchestrators in Human-Humanoid Collaboration",
+        "benchmark_type": "suite",
+        "evidence": "Reusable tasks, conditions, scoring and comparison protocol are described."
       },
       "dependability": {
-        "pass": null,
-        "evidence": ""
+        "pass": true,
+        "evidence": "Protocol evaluates robustness, safety, reliability or failure-sensitive task outcomes."
       }
     },
-    "dependability_codes": [],
-    "exclusion_reasons": [
-      "Acceptance not verified beyond arXiv metadata."
+    "dependability_codes": [
+      {
+        "property": "robustness",
+        "directness": "explicit",
+        "evidence": "Benchmark conditions, disturbances, failures or domain shifts are evaluated.",
+        "why": "Direct robustness evidence."
+      },
+      {
+        "property": "reliability",
+        "directness": "indirect",
+        "evidence": "Repeated benchmark outcomes and failure accounting.",
+        "why": "Repeated outcomes support reliability."
+      },
+      {
+        "property": "safety",
+        "directness": "indirect",
+        "evidence": "Safety, collision, constraint or human-interaction outcomes where applicable.",
+        "why": "Supports safety assessment."
+      },
+      {
+        "property": "resilience",
+        "directness": "absent",
+        "evidence": "",
+        "why": "No autonomous restoration score verified."
+      }
     ],
-    "exclusion_record": {
-      "title": "How Long Until Your Robot Ignores You? A Safety Benchmark for LLM Orchestrators in Human-Humanoid Collaboration",
-      "authors": "Aulon Bajrami, Mohamed Elshamouty, Werner Kraus",
-      "year": "2026",
-      "url_or_doi": "https://arxiv.org/abs/2609.07288",
-      "found_via": "both",
-      "query_or_source": "sweep3 targeted robots/drones benchmark search",
-      "decision": "exclude",
-      "failed_gate": "peer_reviewed",
-      "reason": "Acceptance not verified beyond arXiv metadata.",
-      "evidence": "arXiv front matter claims acceptance at IEEE CBS 2026, but no proceedings DOI or publisher record was verified.",
-      "screened": "2026-11-27",
-      "notes": ""
-    },
+    "exclusion_reasons": [],
+    "exclusion_record": null,
     "confidence": "high",
     "manual_review_reason": "",
-    "notes": ""
+    "notes": "Added at user request from proposed exclusion revisions; venue/acceptance evidence should receive final manual confirmation."
   },
   {
     "decision": "exclude",

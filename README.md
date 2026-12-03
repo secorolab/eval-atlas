@@ -10,7 +10,7 @@ read-only by the tools here.
 
 ## What it does now
 
-- Holds the 32 benchmark/challenge/competition rows of the paper's Tables 2–3 plus 145 provisional supplement
+- Holds the 32 benchmark/challenge/competition rows of the paper's Tables 2–3 plus 149 provisional supplement
   records as one JSON file per row in
   `db/entries/`, coded for safety, reliability, robustness and resilience.
 - Records the paper's five cross-cutting findings in `db/gaps/`.
@@ -55,18 +55,18 @@ A finding in `db/gaps/` has `id`, `order`, `title`, `body`, `map` (axes to show 
 ## Current results
 
 - `sources/citation_audit.md`: every table row has a bibliography entry; two bibliography entries are uncited.
-- `sources/candidates.md`: 141 curated candidate records found by the local searches. One hundred forty-five have
-  provisional entries in `db/entries/` (136 `candidate`, 9 `borderline`) so they appear in the website catalogue,
-  and all 145 have provisional dependability ratings. The `borderline` entries are proxy-only cases that appear
+- `sources/candidates.md`: 141 curated candidate records found by the local searches. One hundred forty-nine have
+  provisional entries in `db/entries/` (140 `candidate`, 9 `borderline`) so they appear in the website catalogue,
+  and all 149 have provisional dependability ratings. The `borderline` entries are proxy-only cases that appear
   under the website's **Borderline / manual review** filter. None has been added to `../references.bib` or the paper
   tables.
-- `sources/assessments.md`: provisional ratings and primary-source evidence for those 145 entries and for the paper's
+- `sources/assessments.md`: provisional ratings and primary-source evidence for those 149 entries and for the paper's
   RoboCup@Work row, whose paper table cell is still a verification placeholder. These assessments are local and have
   not been copied into `../sections/` or `../references.bib`.
 - `sources/inclusion_prompt.md`: end-to-end search, deduplication and screening prompt for adding new candidates.
   It covers robots and drones only; autonomous-driving-only papers are excluded by the scope gate.
-- `sources/exclusions.md`: audit log of searched papers that were rejected, currently 163 records after removing
-  eight records whose peer-reviewed venues were subsequently verified
+- `sources/exclusions.md`: audit log of searched papers that were rejected, currently 159 records after removing
+  twelve records whose peer-reviewed venues or acceptance records were subsequently verified
   from the screening runs, with the failed gate and evidence for each decision.
 - `sources/screening-results-2026-11-27.json`: full machine-readable result of the targeted robots/drones-only
   supplement search, including accepted, borderline, excluded, duplicate and previously excluded records. `atlas.py export` embeds these

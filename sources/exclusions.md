@@ -119,32 +119,6 @@ papers remain distinguishable. Nothing here is added to `../references.bib` or `
 - **Screened:** 2026-11-20
 - **Notes:** Strong reliability and robustness evidence; would be include-worthy if peer-reviewed.
 
-## The RoboSense Challenge: Sense Anything, Navigate Anywhere, Adapt Across Platforms
-
-- **Authors / year:** Lingdong Kong et al. (2026)
-- **URL / DOI:** https://arxiv.org/abs/2601.05014
-- **Found via:** find_benchmarks.py
-- **Query / source:** robot challenge competition leaderboard collision safety benchmark
-- **Decision:** exclude
-- **Failed gate:** peer_reviewed
-- **Reason:** Acceptance of the exact challenge report could not be verified.
-- **Evidence / quote:** An official challenge website and IROS digest were found, but no proceedings DOI or publisher record for the report exists.
-- **Screened:** 2026-11-20
-- **Notes:** IROS challenge presence does not establish peer-reviewed publication of the report.
-
-## RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies
-
-- **Authors / year:** Tianxing Chen et al. (2026)
-- **URL / DOI:** https://arxiv.org/abs/2607.04434
-- **Found via:** find_benchmarks.py
-- **Query / source:** robot fault injection benchmark sensor degradation manipulation
-- **Decision:** exclude
-- **Failed gate:** peer_reviewed
-- **Reason:** No verified peer-reviewed acceptance.
-- **Evidence / quote:** arXiv metadata and the project page provide no proceedings or DOI; the citation remains an eprint.
-- **Screened:** 2026-11-20
-- **Notes:** Would be include-worthy if a peer-reviewed version appears.
-
 ## A Remote Sim2real Aerial Competition: Fostering Reproducibility and Solutions' Diversity in Robotics Challenges
 
 - **Authors / year:** Spencer Teetaert et al. (2023)
@@ -339,19 +313,6 @@ papers remain distinguishable. Nothing here is added to `../references.bib` or `
 - **Evidence / quote:** arXiv metadata has no journal-ref; OpenAlex classifies the exact work as a preprint.
 - **Screened:** 2026-11-20
 - **Notes:** Also referred to internally as ASIMOV; no accepted venue was verified.
-
-## Barkour: Benchmarking Animal-level Agility with Quadruped Robots
-
-- **Authors / year:** Ken Caluwaerts et al. (2023)
-- **URL / DOI:** https://doi.org/10.48550/arxiv.2305.14654
-- **Found via:** both
-- **Query / source:** robot safety benchmark challenge peer-reviewed
-- **Decision:** exclude
-- **Failed gate:** peer_reviewed
-- **Reason:** No accepted or published peer-reviewed venue could be verified.
-- **Evidence / quote:** OpenAlex classifies the exact work as a preprint; no proceedings or journal record was found.
-- **Screened:** 2026-11-20
-- **Notes:** Obstacle-course evidence is not used after the peer-review gate fails. Superseded for this rerun by the peer-reviewed IROS 2024 paper DOI 10.1109/IROS58592.2024.10801377.
 
 ## Attacking Autonomous Driving Agents with Adversarial Machine Learning
 
@@ -991,19 +952,6 @@ papers remain distinguishable. Nothing here is added to `../references.bib` or `
 - **Failed gate:** reusable_benchmark
 - **Reason:** Fault-measurement repository/dataset without complete robot task outcomes.
 - **Evidence / quote:** Documents propeller fault classes and quality indicators for classifiers, but no closed-loop UAV mission or robot task protocol.
-- **Screened:** 2026-11-27
-- **Notes:** 
-
-## How Long Until Your Robot Ignores You? A Safety Benchmark for LLM Orchestrators in Human-Humanoid Collaboration
-
-- **Authors / year:** Aulon Bajrami, Mohamed Elshamouty, Werner Kraus (2026)
-- **URL / DOI:** https://arxiv.org/abs/2609.07288
-- **Found via:** both
-- **Query / source:** sweep3 targeted robots/drones benchmark search
-- **Decision:** exclude
-- **Failed gate:** peer_reviewed
-- **Reason:** Acceptance not verified beyond arXiv metadata.
-- **Evidence / quote:** arXiv front matter claims acceptance at IEEE CBS 2026, but no proceedings DOI or publisher record was verified.
 - **Screened:** 2026-11-27
 - **Notes:** 
 

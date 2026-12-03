@@ -1,0 +1,19 @@
+{
+ "id": "robot-ignores-you",
+ "name": "How Long Until Your Robot Ignores You? A Safety Benchmark for LLM Orchestrators in Human-Humanoid Collaboration",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://ras.papercept.net/conferences/conferences/CBS26/program/CBS26_ContentListWeb_3.html",
+ "cite": "",
+ "venue": "IEEE CBS 2026",
+ "summary": "Humanoid collaboration safety benchmark for LLM orchestrators with reusable interaction scenarios and safety outcomes.",
+ "numbers": "Humanoid collaboration safety benchmark for LLM orchestrators with reusable interaction scenarios and safety outcomes.",
+ "domain": ["social_navigation"],
+ "setting": "physical",
+ "fidelity": ["lab"],
+ "variation": ["human", "task", "robot", "scenario"],
+ "measures": ["success", "constraints", "interventions", "statistics"],
+ "criterion": "soft",
+ "props": {"safety": "explicit", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Direct or indirect benchmark evidence supports safety.", "reliability": "Direct or indirect benchmark evidence supports reliability.", "robustness": "Direct or indirect benchmark evidence supports robustness.", "resilience": "No autonomous restoration score verified."}
+}

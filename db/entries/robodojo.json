@@ -1,0 +1,19 @@
+{
+ "id": "robodojo",
+ "name": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies",
+ "kind": "candidate",
+ "status": "candidate",
+ "url": "https://robodojo-benchmark.com",
+ "cite": "",
+ "venue": "Publication venue verification pending",
+ "summary": "Sim-and-real manipulation benchmark with public tasks, physical execution, documentation and leaderboard.",
+ "numbers": "Sim-and-real manipulation benchmark with public tasks, physical execution, documentation and leaderboard.",
+ "domain": ["manipulation"],
+ "setting": "sim_real",
+ "fidelity": ["simulation", "lab"],
+ "variation": ["task", "objects", "robot", "environment"],
+ "measures": ["success", "constraints", "statistics"],
+ "criterion": "soft",
+ "props": {"safety": "indirect", "reliability": "indirect", "robustness": "indirect", "resilience": "absent"},
+ "why": {"safety": "Direct or indirect benchmark evidence supports safety.", "reliability": "Direct or indirect benchmark evidence supports reliability.", "robustness": "Direct or indirect benchmark evidence supports robustness.", "resilience": "No autonomous restoration score verified."}
+}
