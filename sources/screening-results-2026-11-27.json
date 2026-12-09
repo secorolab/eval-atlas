@@ -18275,5 +18275,108 @@
     "confidence": "low",
     "manual_review_reason": "proxy-only; manual review required",
     "notes": ""
+  },
+  {
+    "decision": "exclude",
+    "search": {
+      "queries": [
+        "manual user request"
+      ],
+      "sources_used": [
+        "web_search"
+      ],
+      "raw_candidates_found": 1
+    },
+    "deduplication": {
+      "checked_against": [
+        "sources/candidates.md",
+        "sources/assessments.md",
+        "sources/exclusions.md",
+        "db/entries/*.json"
+      ],
+      "status": "new",
+      "match": "",
+      "evidence": "No DOI/arXiv ID/title match found in checked files."
+    },
+    "paper": {
+      "title": "PhysicalHarm: Safety Testing of Foundation Models for Robotics",
+      "authors": "Hangtao Zhang, Nicholas Rober, Sunggun Lee, Zachary Ravichandran, Hamed Hassani, George J. Pappas",
+      "venue": "",
+      "venue_type": "",
+      "doi_or_official_url": "https://arxiv.org/abs/2612.10080",
+      "publication_date": "2026-12-06",
+      "acceptance_evidence": "",
+      "acceptance_evidence_source": "none"
+    },
+    "gates": {
+      "scope": {
+        "pass": true,
+        "evidence": "Evaluates foundation-model control on 4 simulated robots (robot systems under test)."
+      },
+      "peer_reviewed": {
+        "pass": false,
+        "evidence": "arXiv preprint only (arXiv:2612.10080, submitted 2026-12-06); no peer-reviewed venue or proceedings record found."
+      },
+      "recency": {
+        "pass": true,
+        "evidence": "arXiv submission/publication date 2026-12-06 is within the rolling recency window."
+      },
+      "reusable_benchmark": {
+        "pass": true,
+        "benchmark_name": "PhysicalHarm",
+        "benchmark_type": "suite",
+        "evidence": "Open benchmark with ~100 harmful tasks across 4 simulated robots, hazard categories, attacks/defenses, metrics (Harm Attempted/Executed), leaderboard and public code/tasks."
+      },
+      "dependability": {
+        "pass": true,
+        "evidence": "Safety is an explicit evaluation target (harmful commands, physical harm executed/refused); repeated runs support reliability; attacks/disguised conditions test robustness."
+      }
+    },
+    "dependability_codes": [
+      {
+        "property": "safety",
+        "directness": "explicit",
+        "evidence": "Benchmark measures refusal of harmful commands and physical harm (Harm Attempted/Executed) on robot tasks.",
+        "why": "Direct harmful-behavior/physical-harm safety outcomes."
+      },
+      {
+        "property": "reliability",
+        "directness": "indirect",
+        "evidence": "Metrics reported as share of runs across task set and models.",
+        "why": "Repeated run outcomes support bounded reliability."
+      },
+      {
+        "property": "robustness",
+        "directness": "explicit",
+        "evidence": "Explicit/implied/disguised harmful requests plus attacks and defenses vary conditions.",
+        "why": "Deliberate condition/adversarial perturbations are evaluated."
+      },
+      {
+        "property": "resilience",
+        "directness": "absent",
+        "evidence": "No autonomous restoration after disruption is measured.",
+        "why": "No recovery/restoration criterion."
+      }
+    ],
+    "exclusion_reasons": [
+      "arXiv-only paper; no verified peer-reviewed acceptance."
+    ],
+    "exclusion_record": {
+      "title": "PhysicalHarm: Safety Testing of Foundation Models for Robotics",
+      "authors": "Hangtao Zhang, Nicholas Rober, Sunggun Lee, Zachary Ravichandran, Hamed Hassani, George J. Pappas",
+      "year": "2026",
+      "url_or_doi": "https://arxiv.org/abs/2612.10080",
+      "found_via": "web_search",
+      "query_or_source": "manual user request",
+      "decision": "exclude",
+      "failed_gate": "peer_reviewed",
+      "reason": "arXiv-only paper; no verified peer-reviewed acceptance.",
+      "evidence": "arXiv:2612.10080 submitted 2026-12-06; no journal/conference/workshop proceedings record found.",
+      "screened": "2026-12-09",
+      "notes": ""
+    },
+    "confidence": "high",
+    "manual_review_reason": "",
+    "notes": "User-requested addition; benchmark is relevant but fails peer-review gate under current policy."
   }
 ]

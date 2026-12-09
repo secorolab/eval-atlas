@@ -2097,4 +2097,17 @@ papers remain distinguishable. Nothing here is added to `../references.bib` or `
 - **Reason:** arXiv-only or preprint record
 - **Evidence / quote:** arXiv-only or preprint record; no verified peer-reviewed venue.
 - **Screened:** 2026-11-27
-- **Notes:** 
+- **Notes:**
+
+## PhysicalHarm: Safety Testing of Foundation Models for Robotics
+
+- **Authors / year:** Hangtao Zhang, Nicholas Rober, Sunggun Lee, Zachary Ravichandran, Hamed Hassani, George J. Pappas (2026)
+- **URL / DOI:** https://arxiv.org/abs/2612.10080
+- **Found via:** web_search
+- **Query / source:** manual user request
+- **Decision:** exclude
+- **Failed gate:** peer_reviewed
+- **Reason:** arXiv-only paper; no verified peer-reviewed acceptance.
+- **Evidence / quote:** arXiv:2612.10080 submitted 2026-12-06; no journal/conference/workshop proceedings record found.
+- **Screened:** 2026-12-09
+- **Notes:** Relevant robot-safety benchmark; can be re-screened if peer-reviewed acceptance is verified.

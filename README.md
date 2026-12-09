@@ -65,8 +65,8 @@ A finding in `db/gaps/` has `id`, `order`, `title`, `body`, `map` (axes to show 
   not been copied into `../sections/` or `../references.bib`.
 - `sources/inclusion_prompt.md`: end-to-end search, deduplication and screening prompt for adding new candidates.
   It covers robots and drones only; autonomous-driving-only papers are excluded by the scope gate.
-- `sources/exclusions.md`: audit log of searched papers that were rejected, currently 159 records after removing
-  twelve records whose peer-reviewed venues or acceptance records were subsequently verified
+- `sources/exclusions.md`: audit log of searched papers that were rejected, currently 160 records (including
+  twelve prior records removed after peer-reviewed venues or acceptance records were verified)
   from the screening runs, with the failed gate and evidence for each decision.
 - `sources/screening-results-2026-11-27.json`: full machine-readable result of the targeted robots/drones-only
   supplement search, including accepted, borderline, excluded, duplicate and previously excluded records. `atlas.py export` embeds these
